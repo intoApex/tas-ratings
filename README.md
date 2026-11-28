@@ -2,10 +2,10 @@
 
 Open data from [TradingAgentStack](https://tradingagentstack.com). One question drives every score: **if a tool, or an AI agent using it, is wrong, hacked or prompt-injected, how much money can it lose?**
 
-- **185 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
+- **188 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
 - **29 incidents** from official disclosures
 
-Generated 2026-11-25 from the live site. Updated automatically on every site release; do not edit by hand.
+Generated 2026-11-27 from the live site. Updated automatically on every site release; do not edit by hand.
 
 ## Files
 
@@ -91,6 +91,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [Surmount](https://tradingagentstack.com/tool/surmount/#safety) | 50% | none |
 | [WunderTrading](https://tradingagentstack.com/tool/wundertrading/#safety) | 50% | none |
 | [Amaltash](https://tradingagentstack.com/tool/amaltash/#safety) | 44% (partial) | withdraw, keys |
+| [Gold Snap](https://tradingagentstack.com/tool/gold-snap/#safety) | 44% (partial) | withdraw, keys |
 | [tread.fi](https://tradingagentstack.com/tool/tread-fi/#safety) | 40% (partial) | paper, withdraw |
 | [Capitalise.ai](https://tradingagentstack.com/tool/capitalise-ai/#safety) | 33% (partial) | withdraw, keys |
 | [DeskBot for TopstepX](https://tradingagentstack.com/tool/deskbot-for-topstepx/#safety) | 33% (partial) | withdraw, keys |
@@ -159,6 +160,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [moomoo MCP](https://tradingagentstack.com/tool/moomoo-mcp/#safety) | 58% | none |
 | [Tradier MCP Server](https://tradingagentstack.com/tool/tradier-mcp-server/#safety) | 50% | none |
 | [B2Trader MCP (B2PRIME)](https://tradingagentstack.com/tool/b2trader-mcp-b2prime/#safety) | 40% (partial) | paper, withdraw |
+| [Aries MCP Server](https://tradingagentstack.com/tool/aries-mcp-server/#safety) | 33% (partial) | withdraw, keys |
 | [Public Hosted MCP Server](https://tradingagentstack.com/tool/public-hosted-mcp-server/#safety) | 28% (partial) | keys |
 
 ### Copy trading & strategy marketplaces
@@ -206,6 +208,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [yfinance](https://tradingagentstack.com/tool/yfinance/#safety) | 100% | none |
 | [Alpha Vantage API](https://tradingagentstack.com/tool/alpha-vantage-api/#safety) | 90% | none |
 | [Bitpont Developer API](https://tradingagentstack.com/tool/bitpont-developer-api/#safety) | 90% | none |
+| [Clometrix](https://tradingagentstack.com/tool/clometrix/#safety) | 90% | none |
 | [CoinBoss API](https://tradingagentstack.com/tool/coinboss-api/#safety) | 90% | none |
 | [CrowdWisdomTrading Setups API](https://tradingagentstack.com/tool/crowdwisdomtrading-setups-api/#safety) | 90% | none |
 | [Databento](https://tradingagentstack.com/tool/databento/#safety) | 90% | none |

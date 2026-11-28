@@ -5,8 +5,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "TradingAgentStack (tradingagentstack.com)",
-  "generated": "2026-11-25",
-  "count": 185,
+  "generated": "2026-11-27",
+  "count": 188,
   "safety_formula": "https://tradingagentstack.com/safety-score/",
   "safety_model": "One Safety score since 2026-11-01 (the Agent Risk Score v2 is merged in; risk_v2 is a deprecated alias equal to it)",
   "safety_inputs": [
@@ -319,7 +319,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/lightning-agent-tools/#safety",
-   "last_checked": "2026-11-16"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "coinbase-agentic-wallet",
@@ -1424,7 +1424,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/meridian-engine/#safety",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "prospero-ai",
@@ -2937,6 +2937,74 @@
    "last_checked": "2026-11-23"
   },
   {
+   "slug": "gold-snap",
+   "name": "Gold Snap",
+   "category": "ai_bot_platform",
+   "category_label": "AI trading bot platforms",
+   "safety_score_pct": 44,
+   "points": 33,
+   "max": 75,
+   "partial": true,
+   "missing_inputs": [
+    "withdraw",
+    "keys"
+   ],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 0,
+     "max": 25,
+     "note": "Can place live orders with no documented approval step",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 8,
+     "max": 15,
+     "note": "Only limits or read-only modes, no per-order approval",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Paper, demo or testnet mode available",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": null,
+     "max": 15,
+     "note": "Missing: not documented",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": null,
+     "max": 10,
+     "note": "Missing: not documented",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/gold-snap/#safety",
+   "last_checked": "2026-11-27"
+  },
+  {
    "slug": "tread-fi",
    "name": "tread.fi",
    "category": "ai_bot_platform",
@@ -4003,7 +4071,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/virtuals-acp-acp-cli/#safety",
-   "last_checked": "2026-11-16"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "olas-pearl",
@@ -4072,7 +4140,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/olas-pearl/#safety",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "backtesting-py",
@@ -4600,7 +4668,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/interactive-brokers-api/#safety",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "tradier-brokerage-api",
@@ -4667,7 +4735,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/tradier-brokerage-api/#safety",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "schwab-trader-api",
@@ -4801,7 +4869,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/tastytrade-mcp-server/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "primexbt-mcp",
@@ -4866,7 +4934,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/primexbt-mcp/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "etoro-mcp-connectors",
@@ -4931,7 +4999,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/etoro-mcp-connectors/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "webull-cloud-mcp-server",
@@ -5131,7 +5199,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/ccxt-mcp-server/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "axi-mcp-mt5",
@@ -5196,7 +5264,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/axi-mcp-mt5/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "interactive-brokers-ai-integration-mcp",
@@ -5395,7 +5463,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/alpaca-mcp-server/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "longbridge-mcp",
@@ -5460,7 +5528,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/longbridge-mcp/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "ctrader-ai-agent-connect-mcp",
@@ -5528,7 +5596,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/ctrader-ai-agent-connect-mcp/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "ninjatrader-mcp",
@@ -5723,7 +5791,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/tradier-mcp-server/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "b2trader-mcp-b2prime",
@@ -5791,7 +5859,75 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/b2trader-mcp-b2prime/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-11-27"
+  },
+  {
+   "slug": "aries-mcp-server",
+   "name": "Aries MCP Server",
+   "category": "broker_mcp",
+   "category_label": "Broker MCP servers",
+   "safety_score_pct": 33,
+   "points": 25,
+   "max": 75,
+   "partial": true,
+   "missing_inputs": [
+    "withdraw",
+    "keys"
+   ],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 0,
+     "max": 25,
+     "note": "Can place live orders with no documented approval step",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 0,
+     "max": 15,
+     "note": "No approval or limit option in our listing",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Paper, demo or testnet mode available",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": null,
+     "max": 15,
+     "note": "Missing: not documented",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": null,
+     "max": 10,
+     "note": "Missing: not documented",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/aries-mcp-server/#safety",
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "public-hosted-mcp-server",
@@ -5858,7 +5994,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/public-hosted-mcp-server/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "darwinex-zero",
@@ -7727,7 +7863,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/openbb/#safety",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "yfinance",
@@ -7792,7 +7928,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/yfinance/#safety",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "alpha-vantage-api",
@@ -7857,7 +7993,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/alpha-vantage-api/#safety",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "bitpont-developer-api",
@@ -7923,6 +8059,71 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bitpont-developer-api/#safety",
    "last_checked": "2026-11-16"
+  },
+  {
+   "slug": "clometrix",
+   "name": "Clometrix",
+   "category": "data_api",
+   "category_label": "Market data APIs",
+   "safety_score_pct": 90,
+   "points": 90,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 25,
+     "max": 25,
+     "note": "Cannot place real-money orders (listing: data only)",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/clometrix/#safety",
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "coinboss-api",
@@ -8117,7 +8318,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/databento/#safety",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "financial-datasets",
@@ -8702,7 +8903,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/massive-formerly-polygon-mcp/#safety",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "pulse-verity",
@@ -10996,7 +11197,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/kalshi-api/#safety",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "polymarket-agents",
@@ -11203,7 +11404,7 @@
     }
    ],
    "page": "https://tradingagentstack.com/tool/polymarket-api/#safety",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-11-27"
   },
   {
    "slug": "agent-market-arena-ama",
