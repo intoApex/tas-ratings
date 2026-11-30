@@ -5,7 +5,7 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "TradingAgentStack (tradingagentstack.com)",
-  "generated": "2026-11-27",
+  "generated": "2026-11-30",
   "count": 52,
   "safety_formula": "https://tradingagentstack.com/safety-score/",
   "safety_model": "One Safety score since 2026-11-01 (the Agent Risk Score v2 is merged in; risk_v2 is a deprecated alias equal to it)",
@@ -114,7 +114,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/agent-payments-protocol-ap2/#safety",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-11-30"
   },
   {
    "slug": "link-agent-wallet",
@@ -466,7 +466,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/gloam/#safety",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-11-30"
   },
   {
    "slug": "safe-smart-account",
@@ -988,7 +988,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/mangrove/#safety",
-   "last_checked": "2026-11-18"
+   "last_checked": "2026-11-30"
   },
   {
    "slug": "heyanon",
@@ -1106,7 +1106,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bitget-wallet-skill/#safety",
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-11-30"
   },
   {
    "slug": "tria-agentic-trading",
@@ -1164,7 +1164,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/tria-agentic-trading/#safety",
-   "last_checked": "2026-11-18"
+   "last_checked": "2026-11-30"
   },
   {
    "slug": "okx-agentic-wallet",
@@ -1222,7 +1222,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/okx-agentic-wallet/#safety",
-   "last_checked": "2026-11-16"
+   "last_checked": "2026-11-30"
   },
   {
    "slug": "virtuals-acp-acp-cli",
@@ -2707,7 +2707,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/hashlock-markets/#safety",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-11-30"
   },
   {
    "slug": "0x-swap-api",

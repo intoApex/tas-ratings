@@ -2,10 +2,10 @@
 
 Open data from [TradingAgentStack](https://tradingagentstack.com). One question drives every score: **if a tool, or an AI agent using it, is wrong, hacked or prompt-injected, how much money can it lose?**
 
-- **188 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
+- **190 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
 - **29 incidents** from official disclosures
 
-Generated 2026-11-27 from the live site. Updated automatically on every site release; do not edit by hand.
+Generated 2026-11-30 from the live site. Updated automatically on every site release; do not edit by hand.
 
 ## Files
 
@@ -228,6 +228,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [Massive (formerly Polygon) MCP](https://tradingagentstack.com/tool/massive-formerly-polygon-mcp/#safety) | 100% | none |
 | [Pulse Verity](https://tradingagentstack.com/tool/pulse-verity/#safety) | 100% | none |
 | [SiftingIO MCP](https://tradingagentstack.com/tool/siftingio-mcp/#safety) | 100% | none |
+| [Bitcoin.com Explorer API and MCP](https://tradingagentstack.com/tool/bitcoin-com-explorer-api-and-mcp/#safety) | 90% | none |
 | [CryptoQuant MCP Server](https://tradingagentstack.com/tool/cryptoquant-mcp-server/#safety) | 90% | none |
 | [DEBYKO MCP](https://tradingagentstack.com/tool/debyko-mcp/#safety) | 90% | none |
 | [Lava MCP (A-share news heat)](https://tradingagentstack.com/tool/lava-mcp-a-share-news-heat/#safety) | 90% | none |
@@ -292,6 +293,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [Alpaca Paper Trading](https://tradingagentstack.com/tool/alpaca-paper-trading/#safety) | 90% | none |
 | [Canopii Trust Index](https://tradingagentstack.com/tool/canopii-trust-index/#safety) | 90% | none |
 | [IBKR Paper Trading Account](https://tradingagentstack.com/tool/ibkr-paper-trading-account/#safety) | 90% | none |
+| [Insight](https://tradingagentstack.com/tool/insight/#safety) | 90% | none |
 | [TradingView Paper Trading](https://tradingagentstack.com/tool/tradingview-paper-trading/#safety) | 90% | none |
 
 ### VPS & hosting for bots
