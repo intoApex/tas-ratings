@@ -5,8 +5,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "TradingAgentStack (tradingagentstack.com)",
-  "generated": "2026-11-30",
-  "count": 52,
+  "generated": "2026-12-02",
+  "count": 53,
   "safety_formula": "https://tradingagentstack.com/safety-score/",
   "safety_model": "One Safety score since 2026-11-01 (the Agent Risk Score v2 is merged in; risk_v2 is a deprecated alias equal to it)",
   "safety_inputs": [
@@ -933,6 +933,66 @@
    "last_checked": "2026-11-25"
   },
   {
+   "slug": "circuit",
+   "name": "Circuit",
+   "category": "ai_trading_agent",
+   "category_label": "AI trading agents",
+   "agent_risk_score_pct": 65,
+   "points": 55,
+   "max": 85,
+   "partial": true,
+   "missing_inputs": [
+    "withdraw"
+   ],
+   "inputs": {
+    "custody": {
+     "points": 5,
+     "max": 10,
+     "note": "Mixed: each wallet's key is created or sealed inside attested hardware enclaves that Circuit's staff can't read, every wallet operation needs your passkey and you can export the key, but an agent you start signs trades for 30 days through Circuit, and exchange API secrets sit in Circuit's key management service (official docs)",
+     "source": "https://docs.circuit.org/agent-users/wallets-and-security"
+    },
+    "limits": {
+     "points": 15,
+     "max": 15,
+     "note": "Approval/confirmation step documented",
+     "source": "https://docs.circuit.org/agent-users/wallets-and-security"
+    },
+    "approval": {
+     "points": 10,
+     "max": 25,
+     "note": "Optional: trades you ask for in chat need your confirmation each time unless Auto-approve is on (up to an hour), but one passkey signature starts an agent for 30 days and it then trades without asking again (official docs)",
+     "source": "https://circuit.org/articles/safety"
+    },
+    "withdraw": {
+     "points": null,
+     "max": 15,
+     "note": "Missing: not documented",
+     "source": null
+    },
+    "preview": {
+     "points": 15,
+     "max": 15,
+     "note": "Paper, demo or testnet mode available",
+     "source": "https://docs.circuit.org/agent-users/wallets-and-security"
+    },
+    "open": {
+     "points": 0,
+     "max": 10,
+     "note": "The agent SDK is proprietary and no audit report was found (official docs)",
+     "source": "https://pypi.org/project/circuit-agent-sdk/"
+    },
+    "record": {
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": "https://tradingagentstack.com/incidents/"
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/circuit/#safety",
+   "last_checked": "2026-12-02"
+  },
+  {
    "slug": "mangrove",
    "name": "Mangrove",
    "category": "ai_trading_agent",
@@ -1048,7 +1108,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/heyanon/#safety",
-   "last_checked": "2026-11-16"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "bitget-wallet-skill",

@@ -5,8 +5,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "TradingAgentStack (tradingagentstack.com)",
-  "generated": "2026-11-30",
-  "count": 190,
+  "generated": "2026-12-02",
+  "count": 192,
   "safety_formula": "https://tradingagentstack.com/safety-score/",
   "safety_model": "One Safety score since 2026-11-01 (the Agent Risk Score v2 is merged in; risk_v2 is a deprecated alias equal to it)",
   "safety_inputs": [
@@ -1687,6 +1687,73 @@
    "last_checked": "2026-11-25"
   },
   {
+   "slug": "circuit",
+   "name": "Circuit",
+   "category": "ai_trading_agent",
+   "category_label": "AI trading agents",
+   "safety_score_pct": 65,
+   "points": 55,
+   "max": 85,
+   "partial": true,
+   "missing_inputs": [
+    "withdraw"
+   ],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 10,
+     "max": 25,
+     "note": "Optional: trades you ask for in chat need your confirmation each time unless Auto-approve is on (up to an hour), but one passkey signature starts an agent for 30 days and it then trades without asking again (official docs)",
+     "source": "https://circuit.org/articles/safety"
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Approval/confirmation step documented",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Paper, demo or testnet mode available",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": null,
+     "max": 15,
+     "note": "Missing: not documented",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 5,
+     "max": 10,
+     "note": "Mixed: each wallet's key is created or sealed inside attested hardware enclaves that Circuit's staff can't read, every wallet operation needs your passkey and you can export the key, but an agent you start signs trades for 30 days through Circuit, and exchange API secrets sit in Circuit's key management service (official docs)",
+     "source": "https://docs.circuit.org/agent-users/wallets-and-security"
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "The agent SDK is proprietary and no audit report was found (official docs)",
+     "source": "https://pypi.org/project/circuit-agent-sdk/"
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/circuit/#safety",
+   "last_checked": "2026-12-02"
+  },
+  {
    "slug": "mangrove",
    "name": "Mangrove",
    "category": "ai_trading_agent",
@@ -1816,7 +1883,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/heyanon/#safety",
-   "last_checked": "2026-11-16"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "bitget-wallet-skill",
@@ -2146,6 +2213,71 @@
    "last_checked": "2026-11-23"
   },
   {
+   "slug": "autoview",
+   "name": "Autoview",
+   "category": "ai_bot_platform",
+   "category_label": "AI trading bot platforms",
+   "safety_score_pct": 58,
+   "points": 58,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 0,
+     "max": 25,
+     "note": "Every MCP call is a dry run by default, but an agent holding a token switched to Live places live orders with no per-order human approval (with a live-enabled token the agent can set live itself)",
+     "source": "https://autoview.com/mcp/"
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 8,
+     "max": 15,
+     "note": "No per-order approval; only limits: a token can't place live orders until both a maximum order size and a daily USD limit are set, live agent orders are limit orders on USD or stablecoin-quoted markets (not futures), and the tokens page has a pause switch (official docs)",
+     "source": "https://autoview.com/mcp/"
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "A sandbox that needs no account and never places a real order, plus free testnet and demo venues; MCP tokens start in dry-run (official docs)",
+     "source": "https://autoview.com/mcp/"
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Autoview asks for an exchange key with trade and read permission only and says it never needs withdrawal permission to place trades (official docs)",
+     "source": "https://autoview.com/security/"
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Trades go through an API key you create on your own exchange, scoped to trade and read; Autoview encrypts each saved key with AES under its own key, and the Chrome extension keeps keys on your computer (official docs)",
+     "source": "https://autoview.com/security/"
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/autoview/#safety",
+   "last_checked": "2026-12-02"
+  },
+  {
    "slug": "tradeture",
    "name": "Tradeture",
    "category": "ai_bot_platform",
@@ -2340,7 +2472,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/nova-trading-app/#safety",
-   "last_checked": "2026-10-31"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "option-alpha",
@@ -2474,7 +2606,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/nyria/#safety",
-   "last_checked": "2026-11-18"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "tritonix",
@@ -2541,7 +2673,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/tritonix/#safety",
-   "last_checked": "2026-11-17"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "bitsgap",
@@ -4205,7 +4337,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/backtesting-py/#safety",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "vectorbt",
@@ -4270,7 +4402,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/vectorbt/#safety",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "vesper",
@@ -4536,7 +4668,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/tactfolio/#safety",
-   "last_checked": "2026-11-16"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "alpaca-trading-api",
@@ -4869,7 +5001,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/tastytrade-mcp-server/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "primexbt-mcp",
@@ -4934,7 +5066,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/primexbt-mcp/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "etoro-mcp-connectors",
@@ -4999,7 +5131,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/etoro-mcp-connectors/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "webull-cloud-mcp-server",
@@ -5066,7 +5198,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/webull-cloud-mcp-server/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "tradestation-mcp",
@@ -5134,7 +5266,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/tradestation-mcp/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "ccxt-mcp-server",
@@ -5199,7 +5331,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/ccxt-mcp-server/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "axi-mcp-mt5",
@@ -5264,7 +5396,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/axi-mcp-mt5/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "interactive-brokers-ai-integration-mcp",
@@ -5331,7 +5463,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/interactive-brokers-ai-integration-mcp/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "robinhood-trading-mcp",
@@ -5398,7 +5530,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/robinhood-trading-mcp/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "alpaca-mcp-server",
@@ -5463,7 +5595,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/alpaca-mcp-server/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "longbridge-mcp",
@@ -5528,7 +5660,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/longbridge-mcp/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "ctrader-ai-agent-connect-mcp",
@@ -5596,7 +5728,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/ctrader-ai-agent-connect-mcp/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "ninjatrader-mcp",
@@ -5661,7 +5793,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/ninjatrader-mcp/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "moomoo-mcp",
@@ -5726,7 +5858,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/moomoo-mcp/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "tradier-mcp-server",
@@ -5791,7 +5923,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/tradier-mcp-server/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "b2trader-mcp-b2prime",
@@ -5859,7 +5991,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/b2trader-mcp-b2prime/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "aries-mcp-server",
@@ -5927,7 +6059,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/aries-mcp-server/#safety",
-   "last_checked": "2026-11-27"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "public-hosted-mcp-server",
@@ -5994,7 +6126,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/public-hosted-mcp-server/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "darwinex-zero",
@@ -8188,7 +8320,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/coinboss-api/#safety",
-   "last_checked": "2026-11-18"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "crowdwisdomtrading-setups-api",
@@ -8708,7 +8840,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/alpha-vantage-mcp/#safety",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-02"
   },
   {
    "slug": "databento-mcp-servers-dbn-go",
