@@ -5,7 +5,7 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "TradingAgentStack (tradingagentstack.com)",
-  "generated": "2026-12-02",
+  "generated": "2026-12-09",
   "count": 53,
   "safety_formula": "https://tradingagentstack.com/safety-score/",
   "safety_model": "One Safety score since 2026-11-01 (the Agent Risk Score v2 is merged in; risk_v2 is a deprecated alias equal to it)",
@@ -172,7 +172,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/link-agent-wallet/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "x402",
@@ -232,7 +232,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/x402/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "lightning-agent-tools",
@@ -292,7 +292,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/lightning-agent-tools/#safety",
-   "last_checked": "2026-11-27"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "coinbase-agentic-wallet",
@@ -350,7 +350,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/coinbase-agentic-wallet/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "stripe-issuing-for-agents",
@@ -408,7 +408,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/stripe-issuing-for-agents/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "gloam",
@@ -524,7 +524,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/safe-smart-account/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "zerodev",
@@ -582,7 +582,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/zerodev/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "coinbase-agentkit",
@@ -640,7 +640,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/coinbase-agentkit/#safety",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "privy-server-wallets",
@@ -698,7 +698,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/privy-server-wallets/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "turnkey",
@@ -756,7 +756,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/turnkey/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "crossmint-agent-wallets",
@@ -814,7 +814,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/crossmint-agent-wallets/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "coinbase-cdp-server-wallets",
@@ -872,7 +872,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/coinbase-cdp-server-wallets/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "binance-agentic-wallet",
@@ -930,7 +930,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/binance-agentic-wallet/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "circuit",
@@ -1340,7 +1340,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/virtuals-acp-acp-cli/#safety",
-   "last_checked": "2026-11-27"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "olas-pearl",
@@ -1402,7 +1402,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/olas-pearl/#safety",
-   "last_checked": "2026-11-27"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "bitget",
@@ -1460,7 +1460,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bitget/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "bybit",
@@ -1518,7 +1518,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bybit/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "kraken",
@@ -1576,7 +1576,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/kraken/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "okx",
@@ -1634,7 +1634,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/okx/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "coinbase-advanced",
@@ -1692,7 +1692,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/coinbase-advanced/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "gmx",
@@ -1750,7 +1750,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/gmx/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "paradex",
@@ -1808,7 +1808,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/paradex/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "veranta-mcp-formerly-avantis",
@@ -1866,7 +1866,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/veranta-mcp-formerly-avantis/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "dydx",
@@ -1924,7 +1924,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/dydx/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "arcus",
@@ -2054,7 +2054,7 @@
     }
    ],
    "page": "https://tradingagentstack.com/tool/lighter/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "pacifica",
@@ -2114,7 +2114,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/pacifica/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "gemini",
@@ -2172,7 +2172,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/gemini/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "aster",
@@ -2230,7 +2230,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/aster/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "hyperliquid",
@@ -2288,7 +2288,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/hyperliquid/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "binance",
@@ -2353,7 +2353,7 @@
     }
    ],
    "page": "https://tradingagentstack.com/tool/binance/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "markets-xyz",
@@ -2411,7 +2411,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/markets-xyz/#safety",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "extended",
@@ -2469,7 +2469,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/extended/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "bydfi",
@@ -2530,7 +2530,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bydfi/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "edgex",
@@ -2591,7 +2591,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/edgex/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "craic-hub-exchange",
@@ -2649,7 +2649,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/craic-hub-exchange/#safety",
-   "last_checked": "2026-11-20"
+   "last_checked": "2026-12-04"
   },
   {
    "slug": "1inch-swap-api",
@@ -2709,7 +2709,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/1inch-swap-api/#safety",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "hashlock-markets",
@@ -2827,7 +2827,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/0x-swap-api/#safety",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "jupiter-api",
@@ -2887,7 +2887,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/jupiter-api/#safety",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "solana-agent-kit",
@@ -2945,7 +2945,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/solana-agent-kit/#safety",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-07"
   },
   {
    "slug": "bonkbot",
@@ -3005,7 +3005,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bonkbot/#safety",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "banana-gun",
@@ -3065,7 +3065,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/banana-gun/#safety",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "maestro",
@@ -3088,13 +3088,13 @@
      "points": 0,
      "max": 15,
      "note": "No approval or limit option in our listing",
-     "source": "https://docs.maestrobots.com/sniper/faq/fees"
+     "source": "https://docs.maestro.trade/monetization.md"
     },
     "approval": {
      "points": 0,
      "max": 25,
      "note": "Can place live orders with no documented approval step",
-     "source": "https://docs.maestrobots.com/sniper/faq/fees"
+     "source": "https://docs.maestro.trade/monetization.md"
     },
     "withdraw": {
      "points": 0,
@@ -3106,13 +3106,13 @@
      "points": 0,
      "max": 15,
      "note": "Live only, no paper or demo mode",
-     "source": "https://docs.maestrobots.com/sniper/faq/fees"
+     "source": "https://docs.maestro.trade/monetization.md"
     },
     "open": {
      "points": 0,
      "max": 10,
      "note": "No public source code in our listing",
-     "source": "https://docs.maestrobots.com/sniper/faq/fees"
+     "source": "https://docs.maestro.trade/monetization.md"
     },
     "record": {
      "points": 10,
@@ -3123,7 +3123,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/maestro/#safety",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "trojan",
@@ -3181,7 +3181,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/trojan/#safety",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-09"
   }
  ]
 }
