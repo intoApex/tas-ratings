@@ -2738,7 +2738,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bitsgap/#safety",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "coinrule",
@@ -2998,7 +2998,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/wundertrading/#safety",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "amaltash",
@@ -6191,7 +6191,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/darwinex-zero/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "bybit-copy-trading",
@@ -6258,7 +6258,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bybit-copy-trading/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "etoro-copytrader",
@@ -6325,7 +6325,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/etoro-copytrader/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "zulutrade",
@@ -6458,7 +6458,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/mql5-signals/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "collective2",
@@ -6593,7 +6593,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bitget-copy-trading/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "bitget",
@@ -7178,7 +7178,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/dydx/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "arcus",
@@ -7250,7 +7250,7 @@
     }
    ],
    "page": "https://tradingagentstack.com/tool/arcus/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "lighter",
@@ -10802,7 +10802,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/freqtrade/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "hummingbot",
@@ -10867,7 +10867,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/hummingbot/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "octobot",
@@ -10997,7 +10997,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/superalgos/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "jesse",
@@ -11131,7 +11131,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/lumibot/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "limitless-exchange",
@@ -12446,7 +12446,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/aws-lightsail/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "chocoping",
@@ -12511,7 +12511,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/chocoping/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "digitalocean-droplets",
@@ -12576,7 +12576,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/digitalocean-droplets/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "forexvps-net",
@@ -12641,7 +12641,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/forexvps-net/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "hetzner-cloud",
@@ -12706,7 +12706,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/hetzner-cloud/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "quantvps",
@@ -12771,7 +12771,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/quantvps/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "vultr",
@@ -12836,7 +12836,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/vultr/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-09"
   }
  ]
 }
