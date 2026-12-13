@@ -1518,7 +1518,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bybit/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-13"
   },
   {
    "slug": "kraken",
@@ -1634,7 +1634,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/okx/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-13"
   },
   {
    "slug": "coinbase-advanced",
@@ -1692,7 +1692,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/coinbase-advanced/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-13"
   },
   {
    "slug": "gmx",
@@ -1750,7 +1750,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/gmx/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-13"
   },
   {
    "slug": "paradex",
@@ -1808,7 +1808,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/paradex/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-13"
   },
   {
    "slug": "veranta-mcp-formerly-avantis",
@@ -2114,7 +2114,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/pacifica/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-13"
   },
   {
    "slug": "gemini",
@@ -2172,7 +2172,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/gemini/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-13"
   },
   {
    "slug": "aster",
@@ -2230,7 +2230,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/aster/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-13"
   },
   {
    "slug": "hyperliquid",
@@ -2288,7 +2288,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/hyperliquid/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-13"
   },
   {
    "slug": "binance",
@@ -2469,7 +2469,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/extended/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-13"
   },
   {
    "slug": "bydfi",
@@ -2530,7 +2530,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bydfi/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-13"
   },
   {
    "slug": "edgex",
