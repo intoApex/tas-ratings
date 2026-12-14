@@ -5,8 +5,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "TradingAgentStack (tradingagentstack.com)",
-  "generated": "2026-12-09",
-  "count": 53,
+  "generated": "2026-12-14",
+  "count": 56,
   "safety_formula": "https://tradingagentstack.com/safety-score/",
   "safety_model": "One Safety score since 2026-11-01 (the Agent Risk Score v2 is merged in; risk_v2 is a deprecated alias equal to it)",
   "safety_inputs": [
@@ -114,7 +114,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/agent-payments-protocol-ap2/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-14"
   },
   {
    "slug": "link-agent-wallet",
@@ -466,7 +466,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/gloam/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-14"
   },
   {
    "slug": "safe-smart-account",
@@ -990,7 +990,65 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/circuit/#safety",
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-14"
+  },
+  {
+   "slug": "farao-orus",
+   "name": "Farao Orus",
+   "category": "ai_trading_agent",
+   "category_label": "AI trading agents",
+   "agent_risk_score_pct": 60,
+   "points": 60,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "custody": {
+     "points": 10,
+     "max": 10,
+     "note": "Orus holds no keys: the AI client's connection holds only the scopes you approved in the app, and funds stay in your self-custodial Farao wallet (official docs)",
+     "source": "https://docs.getfarao.com/permissions"
+    },
+    "limits": {
+     "points": 15,
+     "max": 15,
+     "note": "Limits you sign in the Farao app (share of the account per trade, max leverage, daily cap, blocked assets) are enforced by the server, not the agent; every position uses isolated margin and the agent can't raise its own limits or add scopes (official docs)",
+     "source": "https://docs.getfarao.com/"
+    },
+    "approval": {
+     "points": 10,
+     "max": 25,
+     "note": "Optional: manual mode needs your approval in the Farao app for every trade, but autonomous mode trades without asking inside the limits you signed (official docs)",
+     "source": "https://docs.getfarao.com/"
+    },
+    "withdraw": {
+     "points": 15,
+     "max": 15,
+     "note": "No scope exists to withdraw or transfer funds, so no client can be granted it (official docs)",
+     "source": "https://docs.getfarao.com/permissions"
+    },
+    "preview": {
+     "points": 0,
+     "max": 15,
+     "note": "Live only: Orus trades perpetual futures on Hyperliquid mainnet with your own funds, and the docs say there is no testnet (official docs)",
+     "source": "https://docs.getfarao.com/"
+    },
+    "open": {
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": "https://docs.getfarao.com/permissions"
+    },
+    "record": {
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": "https://tradingagentstack.com/incidents/"
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/farao-orus/#safety",
+   "last_checked": "2026-12-14"
   },
   {
    "slug": "mangrove",
@@ -1048,7 +1106,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/mangrove/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-14"
   },
   {
    "slug": "heyanon",
@@ -1108,7 +1166,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/heyanon/#safety",
-   "last_checked": "2026-12-02"
+   "last_checked": "2026-12-14"
   },
   {
    "slug": "bitget-wallet-skill",
@@ -1166,7 +1224,65 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bitget-wallet-skill/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-14"
+  },
+  {
+   "slug": "rxn",
+   "name": "RXN",
+   "category": "ai_trading_agent",
+   "category_label": "AI trading agents",
+   "agent_risk_score_pct": 48,
+   "points": 48,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "custody": {
+     "points": 10,
+     "max": 10,
+     "note": "Your own Hyperliquid account: RXN never holds the funds, and the agent key can trade but not withdraw or transfer (official docs)",
+     "source": "https://rxn.gg/about"
+    },
+    "limits": {
+     "points": 8,
+     "max": 15,
+     "note": "No per-order approval; the limit is the budget you sign for each bot or agent, which it can't trade beyond (official docs)",
+     "source": "https://rxn.gg/about"
+    },
+    "approval": {
+     "points": 0,
+     "max": 25,
+     "note": "A bot or AI agent trades with its own agent key and no per-order approval, only inside the budget you signed",
+     "source": "https://rxn.gg/about"
+    },
+    "withdraw": {
+     "points": 15,
+     "max": 15,
+     "note": "The agent key a bot or agent trades with cannot withdraw or transfer funds (official docs)",
+     "source": "https://rxn.gg/docs/security"
+    },
+    "preview": {
+     "points": 5,
+     "max": 15,
+     "note": "Demo mode in the app trades $10,000 of play money; RXN's agents.md says paper mode for agents is built but not released yet (official docs)",
+     "source": "https://rxn.gg/agents.md"
+    },
+    "open": {
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": "https://rxn.gg/about"
+    },
+    "record": {
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": "https://tradingagentstack.com/incidents/"
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/rxn/#safety",
+   "last_checked": "2026-12-14"
   },
   {
    "slug": "tria-agentic-trading",
@@ -1224,7 +1340,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/tria-agentic-trading/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-14"
   },
   {
    "slug": "okx-agentic-wallet",
@@ -1282,7 +1398,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/okx-agentic-wallet/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-14"
   },
   {
    "slug": "virtuals-acp-acp-cli",
@@ -2594,6 +2710,64 @@
    "last_checked": "2026-12-07"
   },
   {
+   "slug": "bitpont-bot",
+   "name": "Bitpont Bot",
+   "category": "defi_agent",
+   "category_label": "On-chain & DeFi trading agents",
+   "agent_risk_score_pct": 85,
+   "points": 85,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "custody": {
+     "points": 10,
+     "max": 10,
+     "note": "The bot holds no wallet of yours: each trade is signed in your own wallet from a private authorization link (official docs)",
+     "source": "https://www.bitpont.com/help/telegram/wallet-and-orders/"
+    },
+    "limits": {
+     "points": 15,
+     "max": 15,
+     "note": "Approval/confirmation step documented",
+     "source": "https://www.bitpont.com/telegram/"
+    },
+    "approval": {
+     "points": 25,
+     "max": 25,
+     "note": "You review and sign the exact transaction in your own wallet, then choose Confirm and submit in the bot before it is sent (official docs)",
+     "source": "https://www.bitpont.com/help/telegram/wallet-and-orders/"
+    },
+    "withdraw": {
+     "points": 15,
+     "max": 15,
+     "note": "Nothing moves without a transaction you sign in your own wallet; token allowances are separate approvals you sign (official docs)",
+     "source": "https://www.bitpont.com/help/telegram/wallet-and-orders/"
+    },
+    "preview": {
+     "points": 10,
+     "max": 15,
+     "note": "Every private order shows the exact transaction (amounts, minimum output, fees, receiving address) for review before you sign (official docs)",
+     "source": "https://www.bitpont.com/help/telegram/wallet-and-orders/"
+    },
+    "open": {
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": "https://www.bitpont.com/telegram/"
+    },
+    "record": {
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": "https://tradingagentstack.com/incidents/"
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/bitpont-bot/#safety",
+   "last_checked": "2026-12-14"
+  },
+  {
    "slug": "craic-hub-exchange",
    "name": "Craic Hub Exchange",
    "category": "defi_agent",
@@ -2767,7 +2941,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/hashlock-markets/#safety",
-   "last_checked": "2026-11-30"
+   "last_checked": "2026-12-14"
   },
   {
    "slug": "0x-swap-api",

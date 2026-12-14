@@ -2,10 +2,10 @@
 
 Open data from [TradingAgentStack](https://tradingagentstack.com). One question drives every score: **if a tool, or an AI agent using it, is wrong, hacked or prompt-injected, how much money can it lose?**
 
-- **194 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
+- **197 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
 - **29 incidents** from official disclosures
 
-Generated 2026-12-09 from the live site. Updated automatically on every site release; do not edit by hand.
+Generated 2026-12-14 from the live site. Updated automatically on every site release; do not edit by hand.
 
 ## Files
 
@@ -68,9 +68,11 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 |---|---|---|
 | [Binance Agentic Wallet](https://tradingagentstack.com/tool/binance-agentic-wallet/#safety) | 65% | none |
 | [Circuit](https://tradingagentstack.com/tool/circuit/#safety) | 65% (partial) | withdraw |
+| [Farao Orus](https://tradingagentstack.com/tool/farao-orus/#safety) | 60% | none |
 | [Mangrove](https://tradingagentstack.com/tool/mangrove/#safety) | 58% | none |
 | [HeyAnon](https://tradingagentstack.com/tool/heyanon/#safety) | 56% (partial) | keys |
 | [Bitget Wallet Skill](https://tradingagentstack.com/tool/bitget-wallet-skill/#safety) | 55% | none |
+| [RXN](https://tradingagentstack.com/tool/rxn/#safety) | 48% | none |
 | [Tria Agentic Trading](https://tradingagentstack.com/tool/tria-agentic-trading/#safety) | 35% | none |
 | [OKX Agentic Wallet](https://tradingagentstack.com/tool/okx-agentic-wallet/#safety) | 25% | none |
 
@@ -248,6 +250,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 
 | Tool | Safety score | Missing inputs |
 |---|---|---|
+| [Bitpont Bot](https://tradingagentstack.com/tool/bitpont-bot/#safety) | 85% | none |
 | [Craic Hub Exchange](https://tradingagentstack.com/tool/craic-hub-exchange/#safety) | 80% | none |
 | [1inch Swap API](https://tradingagentstack.com/tool/1inch-swap-api/#safety) | 71% (partial) | paper |
 | [Hashlock Markets](https://tradingagentstack.com/tool/hashlock-markets/#safety) | 70% | none |
