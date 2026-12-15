@@ -2,7 +2,7 @@
 
 Open data from [TradingAgentStack](https://tradingagentstack.com). One question drives every score: **if a tool, or an AI agent using it, is wrong, hacked or prompt-injected, how much money can it lose?**
 
-- **197 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
+- **198 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
 - **29 incidents** from official disclosures
 
 Generated 2026-12-14 from the live site. Updated automatically on every site release; do not edit by hand.
@@ -139,6 +139,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 
 | Tool | Safety score | Missing inputs |
 |---|---|---|
+| [FxSocket](https://tradingagentstack.com/tool/fxsocket/#safety) | 58% | none |
 | [Alpaca Trading API](https://tradingagentstack.com/tool/alpaca-trading-api/#safety) | 50% | none |
 | [Interactive Brokers API](https://tradingagentstack.com/tool/interactive-brokers-api/#safety) | 41% (partial) | withdraw |
 | [Tradier Brokerage API](https://tradingagentstack.com/tool/tradier-brokerage-api/#safety) | 41% (partial) | withdraw |
