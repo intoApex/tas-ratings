@@ -5,8 +5,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "TradingAgentStack (tradingagentstack.com)",
-  "generated": "2026-12-14",
-  "count": 198,
+  "generated": "2026-12-16",
+  "count": 200,
   "safety_formula": "https://tradingagentstack.com/safety-score/",
   "safety_model": "One Safety score since 2026-11-01 (the Agent Risk Score v2 is merged in; risk_v2 is a deprecated alias equal to it)",
   "safety_inputs": [
@@ -1099,7 +1099,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/intellectia/#safety",
-   "last_checked": "2026-11-25"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "kaito",
@@ -2081,6 +2081,71 @@
    "last_checked": "2026-12-14"
   },
   {
+   "slug": "milo",
+   "name": "milo",
+   "category": "ai_trading_agent",
+   "category_label": "AI trading agents",
+   "safety_score_pct": 45,
+   "points": 45,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 10,
+     "max": 25,
+     "note": "Optional: swaps, sends and orders you ask for in chat wait for your yes, but agents trade without asking each time (official docs)",
+     "source": "https://docs.andmilo.com/help/security-and-custody"
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Approval/confirmation step documented",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 5,
+     "max": 15,
+     "note": "Stock agents run on an Alpaca paper account only; crypto agents trade live from your own Solana wallet (official docs)",
+     "source": "https://docs.andmilo.com/"
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 0,
+     "max": 15,
+     "note": "milo's delegated signing permission also covers transfers it carries out for you, and milo API keys have full access including transfers (official docs)",
+     "source": "https://docs.andmilo.com/help/security-and-custody"
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 5,
+     "max": 10,
+     "note": "Mixed: the wallet sits in your own Turnkey organization, its keys stay in Turnkey's secure hardware and you can export the key, but milo holds a delegated permission to sign trades and the transfers you ask for (official docs)",
+     "source": "https://docs.andmilo.com/help/security-and-custody"
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/milo/#safety",
+   "last_checked": "2026-12-16"
+  },
+  {
    "slug": "tria-agentic-trading",
    "name": "Tria Agentic Trading",
    "category": "ai_trading_agent",
@@ -2672,6 +2737,73 @@
    "last_checked": "2026-12-14"
   },
   {
+   "slug": "qotify",
+   "name": "Qotify",
+   "category": "ai_bot_platform",
+   "category_label": "AI trading bot platforms",
+   "safety_score_pct": 53,
+   "points": 48,
+   "max": 90,
+   "partial": true,
+   "missing_inputs": [
+    "keys"
+   ],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 0,
+     "max": 25,
+     "note": "Live bots place orders without asking you to confirm each one; AI-assistant and TradingView requests to a live bot skip confirmation unless you turned on approval for that key or alert URL",
+     "source": "https://www.qotify.io/en/legal/risk"
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 8,
+     "max": 15,
+     "note": "No per-trade approval on live bots; only limits set per bot (maximum capital, trade size 1 to 15% of it, a daily loss amount that pauses the bot) and a kill switch (official docs)",
+     "source": "https://www.qotify.io/en/legal/risk"
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Every bot starts on paper and live trading is off by default; live is switched on bot by bot after you confirm the risks and set limits (official docs)",
+     "source": "https://www.qotify.io/en/legal/risk"
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Can't withdraw or move your funds (you sign or withdrawals stay off)",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": null,
+     "max": 10,
+     "note": "Missing: not documented",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/qotify/#safety",
+   "last_checked": "2026-12-16"
+  },
+  {
    "slug": "nyria",
    "name": "Nyria",
    "category": "ai_bot_platform",
@@ -3063,7 +3195,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/surmount/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "wundertrading",
@@ -3673,7 +3805,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/deskbot-for-robinhood/#safety",
-   "last_checked": "2026-11-23"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "composer",
@@ -4995,7 +5127,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/interactive-brokers-api/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "tradier-brokerage-api",
@@ -5062,7 +5194,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/tradier-brokerage-api/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "schwab-trader-api",
@@ -5196,7 +5328,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/tastytrade-mcp-server/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "primexbt-mcp",
@@ -5261,7 +5393,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/primexbt-mcp/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "etoro-mcp-connectors",
@@ -5326,7 +5458,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/etoro-mcp-connectors/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "webull-cloud-mcp-server",
@@ -5393,7 +5525,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/webull-cloud-mcp-server/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "tradestation-mcp",
@@ -5461,7 +5593,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/tradestation-mcp/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "ccxt-mcp-server",
@@ -5526,7 +5658,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/ccxt-mcp-server/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "axi-mcp-mt5",
@@ -5591,7 +5723,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/axi-mcp-mt5/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "interactive-brokers-ai-integration-mcp",
@@ -5658,7 +5790,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/interactive-brokers-ai-integration-mcp/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "robinhood-trading-mcp",
@@ -5725,7 +5857,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/robinhood-trading-mcp/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "alpaca-mcp-server",
@@ -5790,7 +5922,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/alpaca-mcp-server/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "longbridge-mcp",
@@ -5855,7 +5987,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/longbridge-mcp/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "ctrader-ai-agent-connect-mcp",
@@ -5923,7 +6055,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/ctrader-ai-agent-connect-mcp/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "ninjatrader-mcp",
@@ -5988,7 +6120,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/ninjatrader-mcp/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "moomoo-mcp",
@@ -6053,7 +6185,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/moomoo-mcp/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "tradier-mcp-server",
@@ -6118,7 +6250,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/tradier-mcp-server/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "b2trader-mcp-b2prime",
@@ -6186,7 +6318,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/b2trader-mcp-b2prime/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "aries-mcp-server",
@@ -6254,7 +6386,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/aries-mcp-server/#safety",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "public-hosted-mcp-server",
@@ -6321,7 +6453,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/public-hosted-mcp-server/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "darwinex-zero",
@@ -6853,7 +6985,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bitget/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "bybit",
@@ -6983,7 +7115,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/kraken/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "okx",
@@ -7859,7 +7991,7 @@
     }
    ],
    "page": "https://tradingagentstack.com/tool/binance/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "markets-xyz",
@@ -8190,7 +8322,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/openbb/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "yfinance",
@@ -8255,7 +8387,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/yfinance/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "alpha-vantage-api",
@@ -8320,7 +8452,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/alpha-vantage-api/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "bitpont-developer-api",
@@ -8645,7 +8777,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/databento/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "financial-datasets",
@@ -8775,7 +8907,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/massive-polygon-api/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "poly-research-robotics",
@@ -9230,7 +9362,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/massive-formerly-polygon-mcp/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "pulse-verity",
@@ -9880,7 +10012,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/redstone-mcp/#safety",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "reslyce-flow-mcp",
@@ -10335,7 +10467,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/craic-hub-exchange/#safety",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "1inch-swap-api",
@@ -11192,7 +11324,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/octobot/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "superalgos",
@@ -11324,7 +11456,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/jesse/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "lumibot",
@@ -12446,7 +12578,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/canopii-trust-index/#safety",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "ibkr-paper-trading-account",

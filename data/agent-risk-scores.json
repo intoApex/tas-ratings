@@ -5,8 +5,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "TradingAgentStack (tradingagentstack.com)",
-  "generated": "2026-12-14",
-  "count": 56,
+  "generated": "2026-12-16",
+  "count": 57,
   "safety_formula": "https://tradingagentstack.com/safety-score/",
   "safety_model": "One Safety score since 2026-11-01 (the Agent Risk Score v2 is merged in; risk_v2 is a deprecated alias equal to it)",
   "safety_inputs": [
@@ -1285,6 +1285,64 @@
    "last_checked": "2026-12-14"
   },
   {
+   "slug": "milo",
+   "name": "milo",
+   "category": "ai_trading_agent",
+   "category_label": "AI trading agents",
+   "agent_risk_score_pct": 45,
+   "points": 45,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "custody": {
+     "points": 5,
+     "max": 10,
+     "note": "Mixed: the wallet sits in your own Turnkey organization, its keys stay in Turnkey's secure hardware and you can export the key, but milo holds a delegated permission to sign trades and the transfers you ask for (official docs)",
+     "source": "https://docs.andmilo.com/help/security-and-custody"
+    },
+    "limits": {
+     "points": 15,
+     "max": 15,
+     "note": "Approval/confirmation step documented",
+     "source": "https://docs.andmilo.com/help/security-and-custody"
+    },
+    "approval": {
+     "points": 10,
+     "max": 25,
+     "note": "Optional: swaps, sends and orders you ask for in chat wait for your yes, but agents trade without asking each time (official docs)",
+     "source": "https://docs.andmilo.com/help/security-and-custody"
+    },
+    "withdraw": {
+     "points": 0,
+     "max": 15,
+     "note": "milo's delegated signing permission also covers transfers it carries out for you, and milo API keys have full access including transfers (official docs)",
+     "source": "https://docs.andmilo.com/help/security-and-custody"
+    },
+    "preview": {
+     "points": 5,
+     "max": 15,
+     "note": "Stock agents run on an Alpaca paper account only; crypto agents trade live from your own Solana wallet (official docs)",
+     "source": "https://docs.andmilo.com/"
+    },
+    "open": {
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": "https://docs.andmilo.com/help/security-and-custody"
+    },
+    "record": {
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": "https://tradingagentstack.com/incidents/"
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/milo/#safety",
+   "last_checked": "2026-12-16"
+  },
+  {
    "slug": "tria-agentic-trading",
    "name": "Tria Agentic Trading",
    "category": "ai_trading_agent",
@@ -1576,7 +1634,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bitget/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "bybit",
@@ -1692,7 +1750,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/kraken/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "okx",
@@ -2469,7 +2527,7 @@
     }
    ],
    "page": "https://tradingagentstack.com/tool/binance/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "markets-xyz",
@@ -2823,7 +2881,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/craic-hub-exchange/#safety",
-   "last_checked": "2026-12-04"
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "1inch-swap-api",

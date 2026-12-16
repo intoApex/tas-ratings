@@ -2,10 +2,10 @@
 
 Open data from [TradingAgentStack](https://tradingagentstack.com). One question drives every score: **if a tool, or an AI agent using it, is wrong, hacked or prompt-injected, how much money can it lose?**
 
-- **198 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
+- **200 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
 - **29 incidents** from official disclosures
 
-Generated 2026-12-14 from the live site. Updated automatically on every site release; do not edit by hand.
+Generated 2026-12-16 from the live site. Updated automatically on every site release; do not edit by hand.
 
 ## Files
 
@@ -73,6 +73,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [HeyAnon](https://tradingagentstack.com/tool/heyanon/#safety) | 56% (partial) | keys |
 | [Bitget Wallet Skill](https://tradingagentstack.com/tool/bitget-wallet-skill/#safety) | 55% | none |
 | [RXN](https://tradingagentstack.com/tool/rxn/#safety) | 48% | none |
+| [milo](https://tradingagentstack.com/tool/milo/#safety) | 45% | none |
 | [Tria Agentic Trading](https://tradingagentstack.com/tool/tria-agentic-trading/#safety) | 35% | none |
 | [OKX Agentic Wallet](https://tradingagentstack.com/tool/okx-agentic-wallet/#safety) | 25% | none |
 
@@ -87,6 +88,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [Trend0x](https://tradingagentstack.com/tool/trend0x/#safety) | 58% | none |
 | [Nova Trading App](https://tradingagentstack.com/tool/nova-trading-app/#safety) | 53% (partial) | keys |
 | [Option Alpha](https://tradingagentstack.com/tool/option-alpha/#safety) | 53% (partial) | keys |
+| [Qotify](https://tradingagentstack.com/tool/qotify/#safety) | 53% (partial) | keys |
 | [Nyria](https://tradingagentstack.com/tool/nyria/#safety) | 51% (partial) | withdraw |
 | [Tritonix](https://tradingagentstack.com/tool/tritonix/#safety) | 51% (partial) | paper |
 | [Bitsgap](https://tradingagentstack.com/tool/bitsgap/#safety) | 50% | none |
