@@ -647,71 +647,6 @@
    "last_checked": "2026-12-07"
   },
   {
-   "slug": "coinbase-agentkit",
-   "name": "Coinbase AgentKit",
-   "category": "agent_wallet",
-   "category_label": "AI agent wallets",
-   "safety_score_pct": 65,
-   "points": 65,
-   "max": 100,
-   "partial": false,
-   "missing_inputs": [],
-   "inputs": {
-    "unattended": {
-     "label": "Human approval",
-     "points": 10,
-     "max": 25,
-     "note": "Optional: not built in; the README points to LangChain middleware and a guardrails example that adds human approval for transfers in your agent code (official docs)",
-     "source": "https://github.com/coinbase/agentkit"
-    },
-    "approval": {
-     "label": "Guardrails outside the agent",
-     "points": 15,
-     "max": 15,
-     "note": "Approval/confirmation step documented",
-     "source": null
-    },
-    "paper": {
-     "label": "Test before real money",
-     "points": 15,
-     "max": 15,
-     "note": "Paper, demo or testnet mode available",
-     "source": null
-    },
-    "withdraw": {
-     "label": "Sending funds out",
-     "points": 0,
-     "max": 15,
-     "note": "The README says AgentKit does not allowlist destinations; transfer actions can send anywhere (official docs)",
-     "source": "https://github.com/coinbase/agentkit"
-    },
-    "keys": {
-     "label": "Who holds the keys",
-     "points": 5,
-     "max": 10,
-     "note": "Wallet providers include CDP and Privy server wallets, where keys stay in the provider's secure environment (a local Viem key is also possible) (official docs)",
-     "source": "https://github.com/coinbase/agentkit"
-    },
-    "open": {
-     "label": "Open source or audited",
-     "points": 10,
-     "max": 10,
-     "note": "Open source",
-     "source": null
-    },
-    "record": {
-     "label": "Incident record (last 12 months)",
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": null
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/coinbase-agentkit/#safety",
-   "last_checked": "2026-12-07"
-  },
-  {
    "slug": "privy-server-wallets",
    "name": "Privy server wallets",
    "category": "agent_wallet",
@@ -972,6 +907,71 @@
    "last_checked": "2026-12-07"
   },
   {
+   "slug": "coinbase-agentkit",
+   "name": "Coinbase AgentKit",
+   "category": "agent_wallet",
+   "category_label": "AI agent wallets",
+   "safety_score_pct": 50,
+   "points": 50,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 10,
+     "max": 25,
+     "note": "Optional: not built in; the README points to LangChain middleware and a guardrails example that adds human approval for transfers in your agent code (official docs)",
+     "source": "https://github.com/coinbase/agentkit"
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 0,
+     "max": 15,
+     "note": "The README says AgentKit does not enforce spend caps or allowlist destinations (official docs)",
+     "source": "https://github.com/coinbase/agentkit"
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Paper, demo or testnet mode available",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 0,
+     "max": 15,
+     "note": "The README says AgentKit does not allowlist destinations; transfer actions can send anywhere (official docs)",
+     "source": "https://github.com/coinbase/agentkit"
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 5,
+     "max": 10,
+     "note": "Wallet providers include CDP and Privy server wallets, where keys stay in the provider's secure environment (a local Viem key is also possible) (official docs)",
+     "source": "https://github.com/coinbase/agentkit"
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 10,
+     "max": 10,
+     "note": "Open source",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/coinbase-agentkit/#safety",
+   "last_checked": "2026-12-07"
+  },
+  {
    "slug": "danelfin",
    "name": "Danelfin",
    "category": "ai_signals",
@@ -1035,71 +1035,6 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/danelfin/#safety",
    "last_checked": "2026-12-14"
-  },
-  {
-   "slug": "intellectia",
-   "name": "Intellectia",
-   "category": "ai_signals",
-   "category_label": "AI signals & research copilots",
-   "safety_score_pct": 90,
-   "points": 90,
-   "max": 100,
-   "partial": false,
-   "missing_inputs": [],
-   "inputs": {
-    "unattended": {
-     "label": "Human approval",
-     "points": 25,
-     "max": 25,
-     "note": "Cannot place real-money orders (listing: research only)",
-     "source": null
-    },
-    "approval": {
-     "label": "Guardrails outside the agent",
-     "points": 15,
-     "max": 15,
-     "note": "Not applicable: no real-money orders",
-     "source": null
-    },
-    "paper": {
-     "label": "Test before real money",
-     "points": 15,
-     "max": 15,
-     "note": "Not applicable: no real-money orders",
-     "source": null
-    },
-    "withdraw": {
-     "label": "Sending funds out",
-     "points": 15,
-     "max": 15,
-     "note": "Not applicable: no real-money orders",
-     "source": null
-    },
-    "keys": {
-     "label": "Who holds the keys",
-     "points": 10,
-     "max": 10,
-     "note": "Not applicable: no real-money orders",
-     "source": null
-    },
-    "open": {
-     "label": "Open source or audited",
-     "points": 0,
-     "max": 10,
-     "note": "No public source code in our listing",
-     "source": null
-    },
-    "record": {
-     "label": "Incident record (last 12 months)",
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": null
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/intellectia/#safety",
-   "last_checked": "2026-12-16"
   },
   {
    "slug": "kaito",
@@ -1622,6 +1557,71 @@
    "last_checked": "2026-12-14"
   },
   {
+   "slug": "circuit",
+   "name": "Circuit",
+   "category": "ai_trading_agent",
+   "category_label": "AI trading agents",
+   "safety_score_pct": 70,
+   "points": 70,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 10,
+     "max": 25,
+     "note": "Optional: trades you ask for in chat need your confirmation each time unless Auto-approve is on (up to an hour), but one passkey signature starts an agent for 30 days and it then trades without asking again (official docs)",
+     "source": "https://circuit.org/articles/safety"
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Approval/confirmation step documented",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Paper, demo or testnet mode available",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Funds leave a Circuit wallet only through a transfer card you confirm each time (or by exporting your key); wallet-bound venues return funds only to the account's own wallet, and connected exchange keys can't withdraw through Circuit, except Kraken with its optional Withdraw permission and only to addresses already verified in Kraken (official docs)",
+     "source": "https://docs.circuit.org/agent-users/wallets-and-security"
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 5,
+     "max": 10,
+     "note": "Mixed: each wallet's key is created or sealed inside attested hardware enclaves that Circuit's staff can't read, every wallet operation needs your passkey and you can export the key, but an agent you start signs trades for 30 days through Circuit, and exchange API secrets sit in Circuit's key management service (official docs)",
+     "source": "https://docs.circuit.org/agent-users/wallets-and-security"
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "The agent SDK is proprietary and no audit report was found (official docs)",
+     "source": "https://pypi.org/project/circuit-agent-sdk/"
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/circuit/#safety",
+   "last_checked": "2026-12-14"
+  },
+  {
    "slug": "binance-agentic-wallet",
    "name": "Binance Agentic Wallet",
    "category": "ai_trading_agent",
@@ -1687,31 +1687,29 @@
    "last_checked": "2026-12-07"
   },
   {
-   "slug": "circuit",
-   "name": "Circuit",
+   "slug": "mangrove",
+   "name": "Mangrove",
    "category": "ai_trading_agent",
    "category_label": "AI trading agents",
-   "safety_score_pct": 65,
-   "points": 55,
-   "max": 85,
-   "partial": true,
-   "missing_inputs": [
-    "withdraw"
-   ],
+   "safety_score_pct": 63,
+   "points": 63,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
    "inputs": {
     "unattended": {
      "label": "Human approval",
-     "points": 10,
+     "points": 0,
      "max": 25,
-     "note": "Optional: trades you ask for in chat need your confirmation each time unless Auto-approve is on (up to an hour), but one passkey signature starts an agent for 30 days and it then trades without asking again (official docs)",
-     "source": "https://circuit.org/articles/safety"
+     "note": "Live swaps and strategy activation take confirm=true from the agent, not a human; Robinhood orders run without approval unless your Robinhood approval setting requires it",
+     "source": "https://github.com/MangroveTechnologies/mangrove-agent/blob/main/docs/robinhood-execution.md"
     },
     "approval": {
      "label": "Guardrails outside the agent",
-     "points": 15,
+     "points": 8,
      "max": 15,
-     "note": "Approval/confirmation step documented",
-     "source": null
+     "note": "No per-order approval from Mangrove; only limits: a per-order cap and limit prices within 0.25% of Mangrove's evaluation price on Robinhood, and deterministic risk gates run on MangroveAI (official docs)",
+     "source": "https://github.com/MangroveTechnologies/mangrove-agent/blob/main/docs/robinhood-execution.md"
     },
     "paper": {
      "label": "Test before real money",
@@ -1722,24 +1720,24 @@
     },
     "withdraw": {
      "label": "Sending funds out",
-     "points": null,
+     "points": 10,
      "max": 15,
-     "note": "Missing: not documented",
-     "source": null
+     "note": "Local swap signing is limited to 1inch router calls and their approvals, and live swaps need a backup-confirmed wallet; the check is in local code the machine owner can change (official docs)",
+     "source": "https://github.com/MangroveTechnologies/mangrove-agent"
     },
     "keys": {
      "label": "Who holds the keys",
-     "points": 5,
+     "points": 10,
      "max": 10,
-     "note": "Mixed: each wallet's key is created or sealed inside attested hardware enclaves that Circuit's staff can't read, every wallet operation needs your passkey and you can export the key, but an agent you start signs trades for 30 days through Circuit, and exchange API secrets sit in Circuit's key management service (official docs)",
-     "source": "https://docs.circuit.org/agent-users/wallets-and-security"
+     "note": "Isolated custody: wallet creation and signing run under a separate OS identity, the agent holds only public wallet metadata and talks to a socket, and the old key-reveal and import endpoints are gone (official docs)",
+     "source": "https://github.com/MangroveTechnologies/mangrove-agent/blob/main/docs/custody.md"
     },
     "open": {
      "label": "Open source or audited",
-     "points": 0,
+     "points": 10,
      "max": 10,
-     "note": "The agent SDK is proprietary and no audit report was found (official docs)",
-     "source": "https://pypi.org/project/circuit-agent-sdk/"
+     "note": "The local agent is open source (MIT); the hosted MangroveAI service is not, and no audit report was found (official docs)",
+     "source": "https://github.com/MangroveTechnologies/mangrove-agent"
     },
     "record": {
      "label": "Incident record (last 12 months)",
@@ -1750,7 +1748,7 @@
     }
    },
    "incidents": [],
-   "page": "https://tradingagentstack.com/tool/circuit/#safety",
+   "page": "https://tradingagentstack.com/tool/mangrove/#safety",
    "last_checked": "2026-12-14"
   },
   {
@@ -1816,71 +1814,6 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/farao-orus/#safety",
-   "last_checked": "2026-12-14"
-  },
-  {
-   "slug": "mangrove",
-   "name": "Mangrove",
-   "category": "ai_trading_agent",
-   "category_label": "AI trading agents",
-   "safety_score_pct": 58,
-   "points": 58,
-   "max": 100,
-   "partial": false,
-   "missing_inputs": [],
-   "inputs": {
-    "unattended": {
-     "label": "Human approval",
-     "points": 0,
-     "max": 25,
-     "note": "Live swaps and strategy activation take confirm=true from the agent, not a human; Robinhood orders run without approval unless your Robinhood approval setting requires it",
-     "source": "https://github.com/MangroveTechnologies/mangrove-agent/blob/main/docs/robinhood-execution.md"
-    },
-    "approval": {
-     "label": "Guardrails outside the agent",
-     "points": 8,
-     "max": 15,
-     "note": "No per-order approval from Mangrove; only limits: a per-order cap and limit prices within 0.25% of Mangrove's evaluation price on Robinhood, and deterministic risk gates run on MangroveAI (official docs)",
-     "source": "https://github.com/MangroveTechnologies/mangrove-agent/blob/main/docs/robinhood-execution.md"
-    },
-    "paper": {
-     "label": "Test before real money",
-     "points": 15,
-     "max": 15,
-     "note": "Paper, demo or testnet mode available",
-     "source": null
-    },
-    "withdraw": {
-     "label": "Sending funds out",
-     "points": 10,
-     "max": 15,
-     "note": "Local swap signing is limited to 1inch router calls and their approvals, and live swaps need a backup-confirmed wallet; the check is in local code the machine owner can change (official docs)",
-     "source": "https://github.com/MangroveTechnologies/mangrove-agent"
-    },
-    "keys": {
-     "label": "Who holds the keys",
-     "points": 5,
-     "max": 10,
-     "note": "Mixed: DEX swaps are signed by an encrypted wallet the local agent decrypts on your machine; with keyless Kraken OAuth the Mangrove platform holds the grant and places orders; Robinhood uses broker OAuth (official docs)",
-     "source": "https://github.com/MangroveTechnologies/mangrove-agent"
-    },
-    "open": {
-     "label": "Open source or audited",
-     "points": 10,
-     "max": 10,
-     "note": "The local agent is open source (MIT); the hosted MangroveAI service is not, and no audit report was found (official docs)",
-     "source": "https://github.com/MangroveTechnologies/mangrove-agent"
-    },
-    "record": {
-     "label": "Incident record (last 12 months)",
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": null
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/mangrove/#safety",
    "last_checked": "2026-12-14"
   },
   {
@@ -2473,6 +2406,201 @@
    "last_checked": "2026-12-14"
   },
   {
+   "slug": "coinrule",
+   "name": "Coinrule",
+   "category": "ai_bot_platform",
+   "category_label": "AI trading bot platforms",
+   "safety_score_pct": 58,
+   "points": 58,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 0,
+     "max": 25,
+     "note": "Can place live orders with no documented approval step",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 8,
+     "max": 15,
+     "note": "No per-trade confirmation through the MCP; the guardrail is a read-only OAuth scope you can choose instead of Read + Write, and access can be revoked (official docs)",
+     "source": "https://coinrule.com/mcp/"
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Paper trading on virtual accounts, available on the Free plan (official docs)",
+     "source": "https://cloud.coinrule.com/docs/paper-vs-live/paper-trading-explained"
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Withdrawal not needed: No. Never enable withdraw or transfer",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "IP whitelisting: Strongly recommended; Binance Link (OAuth) needs none",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/coinrule/#safety",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "slug": "cryptohopper",
+   "name": "Cryptohopper",
+   "category": "ai_bot_platform",
+   "category_label": "AI trading bot platforms",
+   "safety_score_pct": 58,
+   "points": 58,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 0,
+     "max": 25,
+     "note": "Can place live orders with no documented approval step",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 8,
+     "max": 15,
+     "note": "No per-order approval (an AI app that runs tools without asking can make both preview and confirm calls); the guardrails are a real-money switch that is off by default and a daily limit on real-money orders (official docs)",
+     "source": "https://docs.cryptohopper.com/docs/cryptohopper-mcp/setup-overview"
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Paper, demo or testnet mode available",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Withdrawal not needed: No. Docs say keep it disabled",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "IP whitelisting: Mandatory on almost all exchanges",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/cryptohopper/#safety",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "slug": "nyria",
+   "name": "Nyria",
+   "category": "ai_bot_platform",
+   "category_label": "AI trading bot platforms",
+   "safety_score_pct": 58,
+   "points": 58,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 0,
+     "max": 25,
+     "note": "nyria_send_alert makes every active bot on the strategy act, and live bots place real orders at the broker with no per-alert confirmation; the preview tool is something the agent calls, not a human approval",
+     "source": "https://docs.nyria.io/alerts/mcp"
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 8,
+     "max": 15,
+     "note": "No per-alert approval; only limits: size comes from each bot's settings, the strategy's allowed instruments, trading window and direction rules apply, duplicates are ignored and bursts refused (official docs)",
+     "source": "https://docs.nyria.io/alerts/mcp"
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Free paper trading on Nyria Paper, Alpaca Paper or Tradier Sandbox, up to 10 paper bots (official docs)",
+     "source": "https://nyria.io/pricing"
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Broker keys are trading permission only, never withdrawal (official docs)",
+     "source": "https://nyria.io/facts"
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Each MCP token works for one strategy only and can be rotated on the Integration tab, cutting off the old one (official docs)",
+     "source": "https://docs.nyria.io/alerts/mcp"
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/nyria/#safety",
+   "last_checked": "2026-12-14"
+  },
+  {
    "slug": "tradeture",
    "name": "Tradeture",
    "category": "ai_bot_platform",
@@ -2600,6 +2728,138 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/trend0x/#safety",
+   "last_checked": "2026-12-07"
+  },
+  {
+   "slug": "tritonix",
+   "name": "Tritonix",
+   "category": "ai_bot_platform",
+   "category_label": "AI trading bot platforms",
+   "safety_score_pct": 58,
+   "points": 58,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 0,
+     "max": 25,
+     "note": "No per-order approval documented: the Swing Trade Bot is deployed once to your broker account and its daily process handles entries and exits, and Copy Trade keeps the account aligned on scheduled rebalances after you review the starting allocation; Tritonix confirmed by email to TradingAgentStack (2026-11-17) that per-order approval isn't documented",
+     "source": "https://tritonix.ai/help/swing-trade-bot"
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 8,
+     "max": 15,
+     "note": "Only limits or read-only modes, no per-order approval",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "When you deploy the Swing Trade Bot you choose a connected brokerage account, paper or live (official docs)",
+     "source": "https://tritonix.ai/help/swing-trade-bot"
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Tritonix is not granted withdrawal permission on connected broker accounts (Tritonix, email to TradingAgentStack, 2026-11-17); its site says it does not hold or control client assets",
+     "source": "https://tritonix.ai/about"
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Scoped access (scopes, read-only mode, dedicated or separate account)",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/tritonix/#safety",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "slug": "amaltash",
+   "name": "Amaltash",
+   "category": "ai_bot_platform",
+   "category_label": "AI trading bot platforms",
+   "safety_score_pct": 53,
+   "points": 48,
+   "max": 90,
+   "partial": true,
+   "missing_inputs": [
+    "keys"
+   ],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 0,
+     "max": 25,
+     "note": "Can place live orders with no documented approval step",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 8,
+     "max": 15,
+     "note": "Only limits or read-only modes, no per-order approval",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Paper, demo or testnet mode available",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Amaltash's terms say it does not itself custody, hold, or have the ability to withdraw customer funds or securities (its advisory fee is still taken from the Alpaca account) (official docs)",
+     "source": "https://amaltash.com/terms"
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": null,
+     "max": 10,
+     "note": "Missing: not documented",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/amaltash/#safety",
    "last_checked": "2026-12-07"
   },
   {
@@ -2804,140 +3064,6 @@
    "last_checked": "2026-12-16"
   },
   {
-   "slug": "nyria",
-   "name": "Nyria",
-   "category": "ai_bot_platform",
-   "category_label": "AI trading bot platforms",
-   "safety_score_pct": 51,
-   "points": 43,
-   "max": 85,
-   "partial": true,
-   "missing_inputs": [
-    "withdraw"
-   ],
-   "inputs": {
-    "unattended": {
-     "label": "Human approval",
-     "points": 0,
-     "max": 25,
-     "note": "nyria_send_alert makes every active bot on the strategy act, and live bots place real orders at the broker with no per-alert confirmation; the preview tool is something the agent calls, not a human approval",
-     "source": "https://docs.nyria.io/alerts/mcp"
-    },
-    "approval": {
-     "label": "Guardrails outside the agent",
-     "points": 8,
-     "max": 15,
-     "note": "No per-alert approval; only limits: size comes from each bot's settings, the strategy's allowed instruments, trading window and direction rules apply, duplicates are ignored and bursts refused (official docs)",
-     "source": "https://docs.nyria.io/alerts/mcp"
-    },
-    "paper": {
-     "label": "Test before real money",
-     "points": 15,
-     "max": 15,
-     "note": "Free paper trading on Nyria Paper, Alpaca Paper or Tradier Sandbox, up to 10 paper bots (official docs)",
-     "source": "https://nyria.io/pricing"
-    },
-    "withdraw": {
-     "label": "Sending funds out",
-     "points": null,
-     "max": 15,
-     "note": "Missing: not documented",
-     "source": null
-    },
-    "keys": {
-     "label": "Who holds the keys",
-     "points": 10,
-     "max": 10,
-     "note": "Each MCP token works for one strategy only and can be rotated on the Integration tab, cutting off the old one (official docs)",
-     "source": "https://docs.nyria.io/alerts/mcp"
-    },
-    "open": {
-     "label": "Open source or audited",
-     "points": 0,
-     "max": 10,
-     "note": "No public source code in our listing",
-     "source": null
-    },
-    "record": {
-     "label": "Incident record (last 12 months)",
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": null
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/nyria/#safety",
-   "last_checked": "2026-12-14"
-  },
-  {
-   "slug": "tritonix",
-   "name": "Tritonix",
-   "category": "ai_bot_platform",
-   "category_label": "AI trading bot platforms",
-   "safety_score_pct": 51,
-   "points": 43,
-   "max": 85,
-   "partial": true,
-   "missing_inputs": [
-    "paper"
-   ],
-   "inputs": {
-    "unattended": {
-     "label": "Human approval",
-     "points": 0,
-     "max": 25,
-     "note": "No per-order approval documented: the Swing Trade Bot is deployed once to your broker account and its daily process handles entries and exits, and Copy Trade keeps the account aligned on scheduled rebalances after you review the starting allocation; Tritonix confirmed by email to TradingAgentStack (2026-11-17) that per-order approval isn't documented",
-     "source": "https://tritonix.ai/help/swing-trade-bot"
-    },
-    "approval": {
-     "label": "Guardrails outside the agent",
-     "points": 8,
-     "max": 15,
-     "note": "Only limits or read-only modes, no per-order approval",
-     "source": null
-    },
-    "paper": {
-     "label": "Test before real money",
-     "points": null,
-     "max": 15,
-     "note": "Missing: not documented",
-     "source": null
-    },
-    "withdraw": {
-     "label": "Sending funds out",
-     "points": 15,
-     "max": 15,
-     "note": "Tritonix is not granted withdrawal permission on connected broker accounts (Tritonix, email to TradingAgentStack, 2026-11-17); its site says it does not hold or control client assets",
-     "source": "https://tritonix.ai/about"
-    },
-    "keys": {
-     "label": "Who holds the keys",
-     "points": 10,
-     "max": 10,
-     "note": "Scoped access (scopes, read-only mode, dedicated or separate account)",
-     "source": null
-    },
-    "open": {
-     "label": "Open source or audited",
-     "points": 0,
-     "max": 10,
-     "note": "No public source code in our listing",
-     "source": null
-    },
-    "record": {
-     "label": "Incident record (last 12 months)",
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": null
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/tritonix/#safety",
-   "last_checked": "2026-12-14"
-  },
-  {
    "slug": "bitsgap",
    "name": "Bitsgap",
    "category": "ai_bot_platform",
@@ -3001,136 +3127,6 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bitsgap/#safety",
    "last_checked": "2026-12-09"
-  },
-  {
-   "slug": "coinrule",
-   "name": "Coinrule",
-   "category": "ai_bot_platform",
-   "category_label": "AI trading bot platforms",
-   "safety_score_pct": 50,
-   "points": 50,
-   "max": 100,
-   "partial": false,
-   "missing_inputs": [],
-   "inputs": {
-    "unattended": {
-     "label": "Human approval",
-     "points": 0,
-     "max": 25,
-     "note": "Can place live orders with no documented approval step",
-     "source": null
-    },
-    "approval": {
-     "label": "Guardrails outside the agent",
-     "points": 0,
-     "max": 15,
-     "note": "No approval or limit option in our listing",
-     "source": null
-    },
-    "paper": {
-     "label": "Test before real money",
-     "points": 15,
-     "max": 15,
-     "note": "Paper trading on virtual accounts, available on the Free plan (official docs)",
-     "source": "https://cloud.coinrule.com/docs/paper-vs-live/paper-trading-explained"
-    },
-    "withdraw": {
-     "label": "Sending funds out",
-     "points": 15,
-     "max": 15,
-     "note": "Withdrawal not needed: No. Never enable withdraw or transfer",
-     "source": null
-    },
-    "keys": {
-     "label": "Who holds the keys",
-     "points": 10,
-     "max": 10,
-     "note": "IP whitelisting: Strongly recommended; Binance Link (OAuth) needs none",
-     "source": null
-    },
-    "open": {
-     "label": "Open source or audited",
-     "points": 0,
-     "max": 10,
-     "note": "No public source code in our listing",
-     "source": null
-    },
-    "record": {
-     "label": "Incident record (last 12 months)",
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": null
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/coinrule/#safety",
-   "last_checked": "2026-12-14"
-  },
-  {
-   "slug": "cryptohopper",
-   "name": "Cryptohopper",
-   "category": "ai_bot_platform",
-   "category_label": "AI trading bot platforms",
-   "safety_score_pct": 50,
-   "points": 50,
-   "max": 100,
-   "partial": false,
-   "missing_inputs": [],
-   "inputs": {
-    "unattended": {
-     "label": "Human approval",
-     "points": 0,
-     "max": 25,
-     "note": "Can place live orders with no documented approval step",
-     "source": null
-    },
-    "approval": {
-     "label": "Guardrails outside the agent",
-     "points": 0,
-     "max": 15,
-     "note": "No approval or limit option in our listing",
-     "source": null
-    },
-    "paper": {
-     "label": "Test before real money",
-     "points": 15,
-     "max": 15,
-     "note": "Paper, demo or testnet mode available",
-     "source": null
-    },
-    "withdraw": {
-     "label": "Sending funds out",
-     "points": 15,
-     "max": 15,
-     "note": "Withdrawal not needed: No. Docs say keep it disabled",
-     "source": null
-    },
-    "keys": {
-     "label": "Who holds the keys",
-     "points": 10,
-     "max": 10,
-     "note": "IP whitelisting: Mandatory on almost all exchanges",
-     "source": null
-    },
-    "open": {
-     "label": "Open source or audited",
-     "points": 0,
-     "max": 10,
-     "note": "No public source code in our listing",
-     "source": null
-    },
-    "record": {
-     "label": "Incident record (last 12 months)",
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": null
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/cryptohopper/#safety",
-   "last_checked": "2026-12-14"
   },
   {
    "slug": "surmount",
@@ -3263,8 +3259,8 @@
    "last_checked": "2026-12-09"
   },
   {
-   "slug": "amaltash",
-   "name": "Amaltash",
+   "slug": "deskbot-for-topstepx",
+   "name": "DeskBot for TopstepX",
    "category": "ai_bot_platform",
    "category_label": "AI trading bot platforms",
    "safety_score_pct": 44,
@@ -3280,15 +3276,15 @@
      "label": "Human approval",
      "points": 0,
      "max": 25,
-     "note": "Can place live orders with no documented approval step",
-     "source": null
+     "note": "The engine starts stopped and needs an explicit Start, then trades with no per-order approval",
+     "source": "https://deskbot.store/products/deskbot-topstepx-evals"
     },
     "approval": {
      "label": "Guardrails outside the agent",
      "points": 8,
      "max": 15,
-     "note": "Only limits or read-only modes, no per-order approval",
-     "source": null
+     "note": "No per-order approval; only limits: sessions, direction, order size and risk budgets you set, plus Auto OCO brackets you must confirm in TopstepX (official docs)",
+     "source": "https://deskbot.store/products/deskbot-topstepx-evals"
     },
     "paper": {
      "label": "Test before real money",
@@ -3327,76 +3323,8 @@
     }
    },
    "incidents": [],
-   "page": "https://tradingagentstack.com/tool/amaltash/#safety",
-   "last_checked": "2026-12-07"
-  },
-  {
-   "slug": "gold-snap",
-   "name": "Gold Snap",
-   "category": "ai_bot_platform",
-   "category_label": "AI trading bot platforms",
-   "safety_score_pct": 44,
-   "points": 33,
-   "max": 75,
-   "partial": true,
-   "missing_inputs": [
-    "withdraw",
-    "keys"
-   ],
-   "inputs": {
-    "unattended": {
-     "label": "Human approval",
-     "points": 0,
-     "max": 25,
-     "note": "Can place live orders with no documented approval step",
-     "source": null
-    },
-    "approval": {
-     "label": "Guardrails outside the agent",
-     "points": 8,
-     "max": 15,
-     "note": "Only limits or read-only modes, no per-order approval",
-     "source": null
-    },
-    "paper": {
-     "label": "Test before real money",
-     "points": 15,
-     "max": 15,
-     "note": "Paper, demo or testnet mode available",
-     "source": null
-    },
-    "withdraw": {
-     "label": "Sending funds out",
-     "points": null,
-     "max": 15,
-     "note": "Missing: not documented",
-     "source": null
-    },
-    "keys": {
-     "label": "Who holds the keys",
-     "points": null,
-     "max": 10,
-     "note": "Missing: not documented",
-     "source": null
-    },
-    "open": {
-     "label": "Open source or audited",
-     "points": 0,
-     "max": 10,
-     "note": "No public source code in our listing",
-     "source": null
-    },
-    "record": {
-     "label": "Incident record (last 12 months)",
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": null
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/gold-snap/#safety",
-   "last_checked": "2026-12-14"
+   "page": "https://tradingagentstack.com/tool/deskbot-for-topstepx/#safety",
+   "last_checked": "2026-12-09"
   },
   {
    "slug": "tread-fi",
@@ -3535,8 +3463,8 @@
    "last_checked": "2026-12-14"
   },
   {
-   "slug": "deskbot-for-topstepx",
-   "name": "DeskBot for TopstepX",
+   "slug": "intellectia",
+   "name": "Intellectia",
    "category": "ai_bot_platform",
    "category_label": "AI trading bot platforms",
    "safety_score_pct": 33,
@@ -3599,8 +3527,8 @@
     }
    },
    "incidents": [],
-   "page": "https://tradingagentstack.com/tool/deskbot-for-topstepx/#safety",
-   "last_checked": "2026-12-09"
+   "page": "https://tradingagentstack.com/tool/intellectia/#safety",
+   "last_checked": "2026-12-16"
   },
   {
    "slug": "tickeron",
@@ -3806,6 +3734,75 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/deskbot-for-robinhood/#safety",
    "last_checked": "2026-12-16"
+  },
+  {
+   "slug": "gold-snap",
+   "name": "Gold Snap",
+   "category": "ai_bot_platform",
+   "category_label": "AI trading bot platforms",
+   "safety_score_pct": 30,
+   "points": 18,
+   "max": 60,
+   "partial": true,
+   "missing_inputs": [
+    "paper",
+    "withdraw",
+    "keys"
+   ],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 0,
+     "max": 25,
+     "note": "Can place live orders with no documented approval step",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 8,
+     "max": 15,
+     "note": "Only limits or read-only modes, no per-order approval",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": null,
+     "max": 15,
+     "note": "Missing: only a free demo in MT5's Strategy Tester on past prices is documented, which is a backtest, not a paper or demo account (official docs)",
+     "source": "https://www.mql5.com/en/market/product/172673"
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": null,
+     "max": 15,
+     "note": "Missing: not documented",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": null,
+     "max": 10,
+     "note": "Missing: not documented",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/gold-snap/#safety",
+   "last_checked": "2026-12-14"
   },
   {
    "slug": "composer",
@@ -4285,7 +4282,7 @@
      "label": "Human approval",
      "points": 25,
      "max": 25,
-     "note": "Cannot place real-money orders (listing: research and backtesting only)",
+     "note": "Cannot place real-money orders (listing: research only: since the 1.0 rewrite (npm…)",
      "source": null
     },
     "approval": {
@@ -4937,8 +4934,8 @@
    "name": "FxSocket",
    "category": "broker_api",
    "category_label": "Broker APIs",
-   "safety_score_pct": 58,
-   "points": 58,
+   "safety_score_pct": 53,
+   "points": 53,
    "max": 100,
    "partial": false,
    "missing_inputs": [],
@@ -4973,10 +4970,10 @@
     },
     "keys": {
      "label": "Who holds the keys",
-     "points": 10,
+     "points": 5,
      "max": 10,
-     "note": "Scoped access (scopes, read-only mode, dedicated or separate account)",
-     "source": null
+     "note": "Mixed: the API keys you give an app can be read-only and scoped to chosen accounts, but FxSocket itself keeps your MT4/MT5 trading password (encrypted at rest) to run a cloud terminal for each account; a MetaTrader trading password can trade but not withdraw (official docs)",
+     "source": "https://fxsocket.com/faq"
     },
     "open": {
      "label": "Open source or audited",
@@ -5079,8 +5076,8 @@
      "label": "Human approval",
      "points": 0,
      "max": 25,
-     "note": "Can place live orders with no documented approval step",
-     "source": null
+     "note": "Orders go straight to IBKR; order reply messages the client must confirm can be suppressed for the session, so they aren't a person's approval",
+     "source": "https://www.interactivebrokers.com/docs/web-api/trading/orders/new-order-example"
     },
     "approval": {
      "label": "Guardrails outside the agent",
@@ -5107,8 +5104,8 @@
      "label": "Who holds the keys",
      "points": 10,
      "max": 10,
-     "note": "TWS API has a Read-Only setting that blocks API orders, and it is enabled by default (official docs)",
-     "source": "https://interactivebrokers.github.io/tws-api/initial_setup.html"
+     "note": "Scoped access (scopes, read-only mode, dedicated or separate account)",
+     "source": null
     },
     "open": {
      "label": "Open source or audited",
@@ -5301,7 +5298,7 @@
      "label": "Sending funds out",
      "points": 15,
      "max": 15,
-     "note": "The API cannot access any money movement actions or endpoints, so the MCP is limited to reading and order placement if trade permissions are granted. Direct email confirmation from tastytrade API support (Connor, api.support@tastytrade.com), Oct 23, 2026.",
+     "note": "The API cannot access any money movement actions or endpoints, so the MCP is limited to reading and order placement if trade permissions are granted. Confirmed by tastytrade API support by email to TradingAgentStack, Oct 23, 2026.",
      "source": "mailto:api.support@tastytrade.com"
     },
     "keys": {
@@ -5661,6 +5658,71 @@
    "last_checked": "2026-12-16"
   },
   {
+   "slug": "longbridge-mcp",
+   "name": "Longbridge MCP",
+   "category": "broker_mcp",
+   "category_label": "Broker MCP servers",
+   "safety_score_pct": 85,
+   "points": 85,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 10,
+     "max": 25,
+     "note": "Approval optional: since v0.18.0 every money-moving write needs confirmation; clients that support MCP form input show you a confirmation form and only your approval sends the order, while other clients get a preview and a code the agent itself can send back",
+     "source": "https://open.longbridge.com/docs/changelog"
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Approval/confirmation step documented",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Paper account usable through the MCP service (official docs)",
+     "source": "https://github.com/longbridge/longbridge-mcp"
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Capability list (market data, account, trading, alerts) has no withdrawal or transfer tool (official docs)",
+     "source": "https://open.longbridge.com/docs/mcp"
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Scoped access (scopes, read-only mode, dedicated or separate account)",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 10,
+     "max": 10,
+     "note": "Open source",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/longbridge-mcp/#safety",
+   "last_checked": "2026-12-16"
+  },
+  {
    "slug": "axi-mcp-mt5",
    "name": "Axi MCP (MT5)",
    "category": "broker_mcp",
@@ -5730,13 +5792,11 @@
    "name": "Interactive Brokers AI Integration (MCP)",
    "category": "broker_mcp",
    "category_label": "Broker MCP servers",
-   "safety_score_pct": 71,
-   "points": 60,
-   "max": 85,
-   "partial": true,
-   "missing_inputs": [
-    "paper"
-   ],
+   "safety_score_pct": 75,
+   "points": 75,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
    "inputs": {
     "unattended": {
      "label": "Human approval",
@@ -5754,10 +5814,10 @@
     },
     "paper": {
      "label": "Test before real money",
-     "points": null,
+     "points": 15,
      "max": 15,
-     "note": "Missing: not documented",
-     "source": null
+     "note": "Review & Approve trading supports paper accounts (Autonomous Trading is live only at launch) (official docs)",
+     "source": "https://www.interactivebrokers.com/support/faq/content/1437187133"
     },
     "withdraw": {
      "label": "Sending funds out",
@@ -5860,6 +5920,73 @@
    "last_checked": "2026-12-16"
   },
   {
+   "slug": "ctrader-ai-agent-connect-mcp",
+   "name": "cTrader AI Agent Connect (MCP)",
+   "category": "broker_mcp",
+   "category_label": "Broker MCP servers",
+   "safety_score_pct": 71,
+   "points": 60,
+   "max": 85,
+   "partial": true,
+   "missing_inputs": [
+    "withdraw"
+   ],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 10,
+     "max": 25,
+     "note": "Live orders possible; an approval or preview step exists but is optional",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Approval/confirmation step documented",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Demo accounts: cTrader says to test every prompt, order flow and strategy on a demo account before live funds, and the MCP is demo-first by default (official docs)",
+     "source": "https://ctrader.com/mcp-ai-agent-connect"
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": null,
+     "max": 15,
+     "note": "Missing: not documented",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Scoped access (scopes, read-only mode, dedicated or separate account)",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/ctrader-ai-agent-connect-mcp/#safety",
+   "last_checked": "2026-12-16"
+  },
+  {
    "slug": "alpaca-mcp-server",
    "name": "Alpaca MCP Server",
    "category": "broker_mcp",
@@ -5925,8 +6052,8 @@
    "last_checked": "2026-12-16"
   },
   {
-   "slug": "longbridge-mcp",
-   "name": "Longbridge MCP",
+   "slug": "aries-mcp-server",
+   "name": "Aries MCP Server",
    "category": "broker_mcp",
    "category_label": "Broker MCP servers",
    "safety_score_pct": 68,
@@ -5937,99 +6064,31 @@
    "inputs": {
     "unattended": {
      "label": "Human approval",
-     "points": 0,
+     "points": 10,
      "max": 25,
-     "note": "Can place live orders with no documented approval step",
-     "source": null
+     "note": "Optional, instruction-based: Aries tells your AI to show you each order and wait for your OK, and tools that change your account are marked, but that confirmation runs in the AI client, not on Aries' servers",
+     "source": "https://www.aries.com/docs/mcp-server"
     },
     "approval": {
      "label": "Guardrails outside the agent",
      "points": 8,
      "max": 15,
-     "note": "Only limits or read-only modes, no per-order approval",
-     "source": null
+     "note": "No per-order approval enforced by Aries; the control outside the AI is the OAuth scope: only order:execution trades, and a connection approved without it is view-only, enforced on Aries' servers (official docs)",
+     "source": "https://www.aries.com/docs/guides/trading-mcp-servers"
     },
     "paper": {
      "label": "Test before real money",
      "points": 15,
      "max": 15,
-     "note": "Paper account usable through the MCP service (official docs)",
-     "source": "https://github.com/longbridge/longbridge-mcp"
+     "note": "Paper, demo or testnet mode available",
+     "source": null
     },
     "withdraw": {
      "label": "Sending funds out",
      "points": 15,
      "max": 15,
-     "note": "Capability list (market data, account, trading, alerts) has no withdrawal or transfer tool (official docs)",
-     "source": "https://open.longbridge.com/docs/mcp"
-    },
-    "keys": {
-     "label": "Who holds the keys",
-     "points": 10,
-     "max": 10,
-     "note": "Scoped access (scopes, read-only mode, dedicated or separate account)",
-     "source": null
-    },
-    "open": {
-     "label": "Open source or audited",
-     "points": 10,
-     "max": 10,
-     "note": "Open source",
-     "source": null
-    },
-    "record": {
-     "label": "Incident record (last 12 months)",
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": null
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/longbridge-mcp/#safety",
-   "last_checked": "2026-12-16"
-  },
-  {
-   "slug": "ctrader-ai-agent-connect-mcp",
-   "name": "cTrader AI Agent Connect (MCP)",
-   "category": "broker_mcp",
-   "category_label": "Broker MCP servers",
-   "safety_score_pct": 64,
-   "points": 45,
-   "max": 70,
-   "partial": true,
-   "missing_inputs": [
-    "paper",
-    "withdraw"
-   ],
-   "inputs": {
-    "unattended": {
-     "label": "Human approval",
-     "points": 10,
-     "max": 25,
-     "note": "Live orders possible; an approval or preview step exists but is optional",
-     "source": null
-    },
-    "approval": {
-     "label": "Guardrails outside the agent",
-     "points": 15,
-     "max": 15,
-     "note": "Approval/confirmation step documented",
-     "source": null
-    },
-    "paper": {
-     "label": "Test before real money",
-     "points": null,
-     "max": 15,
-     "note": "Missing: not documented",
-     "source": null
-    },
-    "withdraw": {
-     "label": "Sending funds out",
-     "points": null,
-     "max": 15,
-     "note": "Missing: not documented",
-     "source": null
+     "note": "No OAuth scope lets a connection withdraw cash, transfer funds or change your bank details (official docs)",
+     "source": "https://www.aries.com/docs/guides/trading-mcp-servers"
     },
     "keys": {
      "label": "Who holds the keys",
@@ -6054,7 +6113,7 @@
     }
    },
    "incidents": [],
-   "page": "https://tradingagentstack.com/tool/ctrader-ai-agent-connect-mcp/#safety",
+   "page": "https://tradingagentstack.com/tool/aries-mcp-server/#safety",
    "last_checked": "2026-12-16"
   },
   {
@@ -6253,6 +6312,71 @@
    "last_checked": "2026-12-16"
   },
   {
+   "slug": "public-hosted-mcp-server",
+   "name": "Public Hosted MCP Server",
+   "category": "broker_mcp",
+   "category_label": "Broker MCP servers",
+   "safety_score_pct": 43,
+   "points": 43,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 0,
+     "max": 25,
+     "note": "No server-enforced confirmation step: preflight shows an order's cost and impact without placing it, but whether a person approves each order depends on the AI client's own tool-approval settings (Public.com API team, email to TradingAgentStack, 2026-10-26). Public's disclosure: trades may be executed by your AI agent without your direct input on each transaction",
+     "source": "https://public.com/mcp-trading"
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 8,
+     "max": 15,
+     "note": "No per-order approval enforced by Public; the guardrail is the read-only connector in Claude's directory, which can't place trades (official docs)",
+     "source": "https://public.com/api/docs/templates/claude"
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 0,
+     "max": 15,
+     "note": "No paper or sandbox account for the MCP or the API today: every order is a real order in the user's Public account; preflight is the closest thing to a dry run. Public.com API team, email to TradingAgentStack, 2026-10-26.",
+     "source": "https://public.com/api/docs/templates/hosted-mcp"
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "The MCP covers account data, market data and trading (placing, previewing and cancelling orders). It can't deposit, withdraw or transfer funds. Public.com API team, email to TradingAgentStack, 2026-10-26.",
+     "source": "https://public.com/api/docs/templates/hosted-mcp"
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "A read-only route exists: the Public connector in Claude's connector directory can't place trades (trading needs a custom connector); other clients sign in with OAuth (official docs)",
+     "source": "https://public.com/api/docs/templates/claude"
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/public-hosted-mcp-server/#safety",
+   "last_checked": "2026-12-16"
+  },
+  {
    "slug": "b2trader-mcp-b2prime",
    "name": "B2Trader MCP (B2PRIME)",
    "category": "broker_mcp",
@@ -6318,141 +6442,6 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/b2trader-mcp-b2prime/#safety",
-   "last_checked": "2026-12-16"
-  },
-  {
-   "slug": "aries-mcp-server",
-   "name": "Aries MCP Server",
-   "category": "broker_mcp",
-   "category_label": "Broker MCP servers",
-   "safety_score_pct": 33,
-   "points": 25,
-   "max": 75,
-   "partial": true,
-   "missing_inputs": [
-    "withdraw",
-    "keys"
-   ],
-   "inputs": {
-    "unattended": {
-     "label": "Human approval",
-     "points": 0,
-     "max": 25,
-     "note": "Can place live orders with no documented approval step",
-     "source": null
-    },
-    "approval": {
-     "label": "Guardrails outside the agent",
-     "points": 0,
-     "max": 15,
-     "note": "No approval or limit option in our listing",
-     "source": null
-    },
-    "paper": {
-     "label": "Test before real money",
-     "points": 15,
-     "max": 15,
-     "note": "Paper, demo or testnet mode available",
-     "source": null
-    },
-    "withdraw": {
-     "label": "Sending funds out",
-     "points": null,
-     "max": 15,
-     "note": "Missing: not documented",
-     "source": null
-    },
-    "keys": {
-     "label": "Who holds the keys",
-     "points": null,
-     "max": 10,
-     "note": "Missing: not documented",
-     "source": null
-    },
-    "open": {
-     "label": "Open source or audited",
-     "points": 0,
-     "max": 10,
-     "note": "No public source code in our listing",
-     "source": null
-    },
-    "record": {
-     "label": "Incident record (last 12 months)",
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": null
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/aries-mcp-server/#safety",
-   "last_checked": "2026-12-16"
-  },
-  {
-   "slug": "public-hosted-mcp-server",
-   "name": "Public Hosted MCP Server",
-   "category": "broker_mcp",
-   "category_label": "Broker MCP servers",
-   "safety_score_pct": 28,
-   "points": 25,
-   "max": 90,
-   "partial": true,
-   "missing_inputs": [
-    "keys"
-   ],
-   "inputs": {
-    "unattended": {
-     "label": "Human approval",
-     "points": 0,
-     "max": 25,
-     "note": "No server-enforced confirmation step: preflight shows an order's cost and impact without placing it, but whether a person approves each order depends on the AI client's own tool-approval settings (Matthew Foster, Public.com, email to TradingAgentStack, 2026-10-26). Public's disclosure: trades may be executed by your AI agent without your direct input on each transaction",
-     "source": "https://public.com/mcp-trading"
-    },
-    "approval": {
-     "label": "Guardrails outside the agent",
-     "points": 0,
-     "max": 15,
-     "note": "No approval or limit option in our listing",
-     "source": null
-    },
-    "paper": {
-     "label": "Test before real money",
-     "points": 0,
-     "max": 15,
-     "note": "No paper or sandbox account for the MCP or the API today: every order is a real order in the user's Public account; preflight is the closest thing to a dry run. Matthew Foster (Director of API Trading, Public.com), email to TradingAgentStack, 2026-10-26.",
-     "source": "https://public.com/api/docs/templates/hosted-mcp"
-    },
-    "withdraw": {
-     "label": "Sending funds out",
-     "points": 15,
-     "max": 15,
-     "note": "The MCP covers account data, market data and trading (placing, previewing and cancelling orders). It can't deposit, withdraw or transfer funds. Matthew Foster (Director of API Trading, Public.com), email to TradingAgentStack, 2026-10-26.",
-     "source": "https://public.com/api/docs/templates/hosted-mcp"
-    },
-    "keys": {
-     "label": "Who holds the keys",
-     "points": null,
-     "max": 10,
-     "note": "Missing: not documented",
-     "source": null
-    },
-    "open": {
-     "label": "Open source or audited",
-     "points": 0,
-     "max": 10,
-     "note": "No public source code in our listing",
-     "source": null
-    },
-    "record": {
-     "label": "Incident record (last 12 months)",
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": null
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/public-hosted-mcp-server/#safety",
    "last_checked": "2026-12-16"
   },
   {
@@ -7313,6 +7302,71 @@
    "last_checked": "2026-12-13"
   },
   {
+   "slug": "pacifica",
+   "name": "Pacifica",
+   "category": "bot_exchange",
+   "category_label": "Exchanges & brokers for bots",
+   "safety_score_pct": 68,
+   "points": 68,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 0,
+     "max": 25,
+     "note": "API orders execute with no per-order approval step",
+     "source": "https://docs.pacifica.fi/api-documentation/api/signing/api-agent-keys"
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 8,
+     "max": 15,
+     "note": "No per-order approval; the official MCP server has a read-only mode (official docs)",
+     "source": "https://docs.pacifica.fi/api-documentation/api/mcp"
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Testnet API; the official MCP server defaults to testnet (official docs)",
+     "source": "https://docs.pacifica.fi/api-documentation/api/rest-api"
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "With two-factor authentication on, every withdrawal needs your 2FA proof, including withdrawals an agent key signs (without 2FA an agent key can request withdrawals) (official docs)",
+     "source": "https://docs.pacifica.fi/api-documentation/api/rest-api/account/request-withdrawal"
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Revocable agent keys bound to the account; subaccounts with their own keypairs (official docs)",
+     "source": "https://docs.pacifica.fi/api-documentation/api/signing/api-agent-keys"
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 10,
+     "max": 10,
+     "note": "BlockSec audit of the perp contracts; core contracts are not open source (official docs)",
+     "source": "https://docs.pacifica.fi/other/audits"
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/pacifica/#safety",
+   "last_checked": "2026-12-13"
+  },
+  {
    "slug": "paradex",
    "name": "Paradex",
    "category": "bot_exchange",
@@ -7652,73 +7706,6 @@
    "last_checked": "2026-12-07"
   },
   {
-   "slug": "pacifica",
-   "name": "Pacifica",
-   "category": "bot_exchange",
-   "category_label": "Exchanges & brokers for bots",
-   "safety_score_pct": 62,
-   "points": 53,
-   "max": 85,
-   "partial": true,
-   "missing_inputs": [
-    "withdraw"
-   ],
-   "inputs": {
-    "unattended": {
-     "label": "Human approval",
-     "points": 0,
-     "max": 25,
-     "note": "API orders execute with no per-order approval step",
-     "source": "https://docs.pacifica.fi/api-documentation/api/signing/api-agent-keys"
-    },
-    "approval": {
-     "label": "Guardrails outside the agent",
-     "points": 8,
-     "max": 15,
-     "note": "No per-order approval; the official MCP server has a read-only mode (official docs)",
-     "source": "https://docs.pacifica.fi/api-documentation/api/mcp"
-    },
-    "paper": {
-     "label": "Test before real money",
-     "points": 15,
-     "max": 15,
-     "note": "Testnet API; the official MCP server defaults to testnet (official docs)",
-     "source": "https://docs.pacifica.fi/api-documentation/api/rest-api"
-    },
-    "withdraw": {
-     "label": "Sending funds out",
-     "points": null,
-     "max": 15,
-     "note": "Missing: not documented",
-     "source": null
-    },
-    "keys": {
-     "label": "Who holds the keys",
-     "points": 10,
-     "max": 10,
-     "note": "Revocable agent keys bound to the account; subaccounts with their own keypairs (official docs)",
-     "source": "https://docs.pacifica.fi/api-documentation/api/signing/api-agent-keys"
-    },
-    "open": {
-     "label": "Open source or audited",
-     "points": 10,
-     "max": 10,
-     "note": "BlockSec audit of the perp contracts; core contracts are not open source (official docs)",
-     "source": "https://docs.pacifica.fi/other/audits"
-    },
-    "record": {
-     "label": "Incident record (last 12 months)",
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": null
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/pacifica/#safety",
-   "last_checked": "2026-12-13"
-  },
-  {
    "slug": "gemini",
    "name": "Gemini",
    "category": "bot_exchange",
@@ -7846,6 +7833,71 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/aster/#safety",
+   "last_checked": "2026-12-13"
+  },
+  {
+   "slug": "bydfi",
+   "name": "BYDFi",
+   "category": "bot_exchange",
+   "category_label": "Exchanges & brokers for bots",
+   "safety_score_pct": 50,
+   "points": 50,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 0,
+     "max": 25,
+     "note": "Can place live orders with no documented approval step",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 0,
+     "max": 15,
+     "note": "No approval or limit option in our listing",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Paper, demo or testnet mode available",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "API keys are made with Read, Perpetual Trading and Transfer (between your own BYDFi accounts) permissions; the API Quick Start offers no withdrawal permission (official docs)",
+     "source": "https://developers.bydfi.com/"
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Binding a key to IP addresses is strongly recommended (official docs)",
+     "source": "https://developers.bydfi.com/"
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/bydfi/#safety",
    "last_checked": "2026-12-13"
   },
   {
@@ -8124,85 +8176,16 @@
    "last_checked": "2026-12-13"
   },
   {
-   "slug": "bydfi",
-   "name": "BYDFi",
-   "category": "bot_exchange",
-   "category_label": "Exchanges & brokers for bots",
-   "safety_score_pct": 33,
-   "points": 25,
-   "max": 75,
-   "partial": true,
-   "missing_inputs": [
-    "withdraw",
-    "keys"
-   ],
-   "inputs": {
-    "unattended": {
-     "label": "Human approval",
-     "points": 0,
-     "max": 25,
-     "note": "Can place live orders with no documented approval step",
-     "source": null
-    },
-    "approval": {
-     "label": "Guardrails outside the agent",
-     "points": 0,
-     "max": 15,
-     "note": "No approval or limit option in our listing",
-     "source": null
-    },
-    "paper": {
-     "label": "Test before real money",
-     "points": 15,
-     "max": 15,
-     "note": "Paper, demo or testnet mode available",
-     "source": null
-    },
-    "withdraw": {
-     "label": "Sending funds out",
-     "points": null,
-     "max": 15,
-     "note": "Missing: not documented",
-     "source": null
-    },
-    "keys": {
-     "label": "Who holds the keys",
-     "points": null,
-     "max": 10,
-     "note": "Missing: not documented",
-     "source": null
-    },
-    "open": {
-     "label": "Open source or audited",
-     "points": 0,
-     "max": 10,
-     "note": "No public source code in our listing",
-     "source": null
-    },
-    "record": {
-     "label": "Incident record (last 12 months)",
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": null
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/bydfi/#safety",
-   "last_checked": "2026-12-13"
-  },
-  {
    "slug": "edgex",
    "name": "edgeX",
    "category": "bot_exchange",
    "category_label": "Exchanges & brokers for bots",
-   "safety_score_pct": 29,
+   "safety_score_pct": 24,
    "points": 20,
-   "max": 70,
+   "max": 85,
    "partial": true,
    "missing_inputs": [
-    "paper",
-    "withdraw"
+    "paper"
    ],
    "inputs": {
     "unattended": {
@@ -8228,16 +8211,16 @@
     },
     "withdraw": {
      "label": "Sending funds out",
-     "points": null,
+     "points": 0,
      "max": 15,
-     "note": "Missing: not documented",
-     "source": null
+     "note": "The signer key every order needs also signs withdrawals and transfers; no separate withdrawal key or withdraw-off permission is described (official docs)",
+     "source": "https://edgex-1.gitbook.io/edgeX-documentation/api-v2/authentication"
     },
     "keys": {
      "label": "Who holds the keys",
      "points": 10,
      "max": 10,
-     "note": "Orders need a separate trading (signer) key apart from the wallet key; up to 20 trading sub-accounts (official docs)",
+     "note": "Up to 20 trading sub-accounts, each with its own signer key (which can also withdraw) (official docs)",
      "source": "https://edgex-1.gitbook.io/edgeX-documentation/api-v2/authentication"
     },
     "open": {
@@ -9170,6 +9153,71 @@
    "last_checked": "2026-12-14"
   },
   {
+   "slug": "cryptoquant-mcp-server",
+   "name": "CryptoQuant MCP Server",
+   "category": "data_mcp",
+   "category_label": "Market data MCP servers",
+   "safety_score_pct": 100,
+   "points": 100,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 25,
+     "max": 25,
+     "note": "Cannot place real-money orders (listing: data only)",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 10,
+     "max": 10,
+     "note": "Open source",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/cryptoquant-mcp-server/#safety",
+   "last_checked": "2026-12-14"
+  },
+  {
    "slug": "databento-mcp-servers-dbn-go",
    "name": "Databento MCP servers (dbn-go)",
    "category": "data_mcp",
@@ -9557,71 +9605,6 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bitcoin-com-explorer-api-and-mcp/#safety",
-   "last_checked": "2026-12-14"
-  },
-  {
-   "slug": "cryptoquant-mcp-server",
-   "name": "CryptoQuant MCP Server",
-   "category": "data_mcp",
-   "category_label": "Market data MCP servers",
-   "safety_score_pct": 90,
-   "points": 90,
-   "max": 100,
-   "partial": false,
-   "missing_inputs": [],
-   "inputs": {
-    "unattended": {
-     "label": "Human approval",
-     "points": 25,
-     "max": 25,
-     "note": "Cannot place real-money orders (listing: data only)",
-     "source": null
-    },
-    "approval": {
-     "label": "Guardrails outside the agent",
-     "points": 15,
-     "max": 15,
-     "note": "Not applicable: no real-money orders",
-     "source": null
-    },
-    "paper": {
-     "label": "Test before real money",
-     "points": 15,
-     "max": 15,
-     "note": "Not applicable: no real-money orders",
-     "source": null
-    },
-    "withdraw": {
-     "label": "Sending funds out",
-     "points": 15,
-     "max": 15,
-     "note": "Not applicable: no real-money orders",
-     "source": null
-    },
-    "keys": {
-     "label": "Who holds the keys",
-     "points": 10,
-     "max": 10,
-     "note": "Not applicable: no real-money orders",
-     "source": null
-    },
-    "open": {
-     "label": "Open source or audited",
-     "points": 0,
-     "max": 10,
-     "note": "No public source code in our listing",
-     "source": null
-    },
-    "record": {
-     "label": "Incident record (last 12 months)",
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": null
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/cryptoquant-mcp-server/#safety",
    "last_checked": "2026-12-14"
   },
   {
@@ -10405,6 +10388,71 @@
    "last_checked": "2026-12-14"
   },
   {
+   "slug": "hashlock-markets",
+   "name": "Hashlock Markets",
+   "category": "defi_agent",
+   "category_label": "On-chain & DeFi trading agents",
+   "safety_score_pct": 85,
+   "points": 85,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 10,
+     "max": 25,
+     "note": "Approval optional: the hosted MCP server and REST API return every funding and claim transaction for your wallet to sign, but the local MCP server can sign and settle on its own with an agent key, and an agent with its own wallet can trade with no human",
+     "source": "https://docs.hashlock.markets/agents/mcp.md"
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Approval/confirmation step documented",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "A testnet sandbox runs each production release with the same API on Ethereum Sepolia, Base Sepolia, Robinhood Chain testnet, TRON Nile, Solana devnet and Bitcoin signet, with separate accounts and keys (official docs)",
+     "source": "https://github.com/Hashlock-Tech/hashlock-sdk"
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Each leg can only pay its fixed recipient or refund the funder, and payouts only go to wallets the account has proven, so a leaked API key can't redirect funds (official docs)",
+     "source": "https://docs.hashlock.markets/concepts/non-custodial.md"
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Non-custodial: the server holds no keys and builds unsigned transactions you sign with your own key, wallet or HSM (official docs)",
+     "source": "https://docs.hashlock.markets/concepts/non-custodial.md"
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 10,
+     "max": 10,
+     "note": "Independent audit published: QuillAudits reviewed the HTLC contracts (HTLCFactory, HTLCImplementation, SharedHTLC) and the Bitcoin settlement logic in Aug to Sep 2026 and marks every critical and high finding resolved; the contracts in use were deployed on Nov 5, 2026, after that review (official docs)",
+     "source": "https://github.com/Quillhash/QuillAudit_smart_contract_audit_Reports/blob/master/HashLock%20Smart%20Contract%20Audit%20Report%20-%20QuillAudits.pdf"
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/hashlock-markets/#safety",
+   "last_checked": "2026-12-14"
+  },
+  {
    "slug": "craic-hub-exchange",
    "name": "Craic Hub Exchange",
    "category": "defi_agent",
@@ -10535,71 +10583,6 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/1inch-swap-api/#safety",
    "last_checked": "2026-12-07"
-  },
-  {
-   "slug": "hashlock-markets",
-   "name": "Hashlock Markets",
-   "category": "defi_agent",
-   "category_label": "On-chain & DeFi trading agents",
-   "safety_score_pct": 70,
-   "points": 70,
-   "max": 100,
-   "partial": false,
-   "missing_inputs": [],
-   "inputs": {
-    "unattended": {
-     "label": "Human approval",
-     "points": 10,
-     "max": 25,
-     "note": "Approval optional: the hosted MCP server and REST API return every funding and claim transaction for your wallet to sign, but the local MCP server can sign and settle on its own with an agent key, and an agent with its own wallet can trade with no human",
-     "source": "https://docs.hashlock.markets/agents/mcp.md"
-    },
-    "approval": {
-     "label": "Guardrails outside the agent",
-     "points": 15,
-     "max": 15,
-     "note": "Approval/confirmation step documented",
-     "source": null
-    },
-    "paper": {
-     "label": "Test before real money",
-     "points": 0,
-     "max": 15,
-     "note": "Live only: the supported networks are all mainnets, and Hashlock confirmed there is no public sandbox (email to TradingAgentStack, 2026-11-13)",
-     "source": "https://docs.hashlock.markets/concepts/networks.md"
-    },
-    "withdraw": {
-     "label": "Sending funds out",
-     "points": 15,
-     "max": 15,
-     "note": "Each leg can only pay its fixed recipient or refund the funder, and payouts only go to wallets the account has proven, so a leaked API key can't redirect funds (official docs)",
-     "source": "https://docs.hashlock.markets/concepts/non-custodial.md"
-    },
-    "keys": {
-     "label": "Who holds the keys",
-     "points": 10,
-     "max": 10,
-     "note": "Non-custodial: the server holds no keys and builds unsigned transactions you sign with your own key, wallet or HSM (official docs)",
-     "source": "https://docs.hashlock.markets/concepts/non-custodial.md"
-    },
-    "open": {
-     "label": "Open source or audited",
-     "points": 10,
-     "max": 10,
-     "note": "Independent audit published: QuillAudits reviewed the HTLC contracts (HTLCFactory, HTLCImplementation, SharedHTLC) and the Bitcoin settlement logic in Aug to Sep 2026 and marks every critical and high finding resolved; the contracts in use were deployed on Nov 5, 2026, after that review (official docs)",
-     "source": "https://github.com/Quillhash/QuillAudit_smart_contract_audit_Reports/blob/master/HashLock%20Smart%20Contract%20Audit%20Report%20-%20QuillAudits.pdf"
-    },
-    "record": {
-     "label": "Incident record (last 12 months)",
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": null
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/hashlock-markets/#safety",
-   "last_checked": "2026-12-14"
   },
   {
    "slug": "0x-swap-api",
@@ -11065,6 +11048,71 @@
    "last_checked": "2026-12-09"
   },
   {
+   "slug": "hummingbot",
+   "name": "Hummingbot",
+   "category": "open_source_bot",
+   "category_label": "Open-source trading bots",
+   "safety_score_pct": 85,
+   "points": 85,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 10,
+     "max": 25,
+     "note": "Approval optional: in Condor, Hummingbot's agent harness, fund-spending tools (create executor, execute swap) wait for your confirmation in a chat, while in a loop a risk gate checks each one against the session's limits instead",
+     "source": "https://condor.hummingbot.org/trading-agents/mcp-tools"
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Approval/confirmation step documented",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Paper, demo or testnet mode available",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Hummingbot has no deposit or withdrawal functionality and says withdraw/transfer permissions are not needed on exchange keys (official docs)",
+     "source": "https://hummingbot.org/client/connect/"
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Docs recommend exchange API keys with only read and trade permissions enabled (official docs)",
+     "source": "https://hummingbot.org/client/connect/"
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 10,
+     "max": 10,
+     "note": "Open source",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/hummingbot/#safety",
+   "last_checked": "2026-12-09"
+  },
+  {
    "slug": "vibe-trading",
    "name": "Vibe-Trading",
    "category": "open_source_bot",
@@ -11194,71 +11242,6 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/freqtrade/#safety",
-   "last_checked": "2026-12-09"
-  },
-  {
-   "slug": "hummingbot",
-   "name": "Hummingbot",
-   "category": "open_source_bot",
-   "category_label": "Open-source trading bots",
-   "safety_score_pct": 60,
-   "points": 60,
-   "max": 100,
-   "partial": false,
-   "missing_inputs": [],
-   "inputs": {
-    "unattended": {
-     "label": "Human approval",
-     "points": 0,
-     "max": 25,
-     "note": "Can place live orders with no documented approval step",
-     "source": null
-    },
-    "approval": {
-     "label": "Guardrails outside the agent",
-     "points": 0,
-     "max": 15,
-     "note": "No approval or limit option in our listing",
-     "source": null
-    },
-    "paper": {
-     "label": "Test before real money",
-     "points": 15,
-     "max": 15,
-     "note": "Paper, demo or testnet mode available",
-     "source": null
-    },
-    "withdraw": {
-     "label": "Sending funds out",
-     "points": 15,
-     "max": 15,
-     "note": "Hummingbot has no deposit or withdrawal functionality and says withdraw/transfer permissions are not needed on exchange keys (official docs)",
-     "source": "https://hummingbot.org/client/connect/"
-    },
-    "keys": {
-     "label": "Who holds the keys",
-     "points": 10,
-     "max": 10,
-     "note": "Docs recommend exchange API keys with only read and trade permissions enabled (official docs)",
-     "source": "https://hummingbot.org/client/connect/"
-    },
-    "open": {
-     "label": "Open source or audited",
-     "points": 10,
-     "max": 10,
-     "note": "Open source",
-     "source": null
-    },
-    "record": {
-     "label": "Incident record (last 12 months)",
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": null
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/hummingbot/#safety",
    "last_checked": "2026-12-09"
   },
   {
@@ -12126,71 +12109,6 @@
    "last_checked": "2026-12-14"
   },
   {
-   "slug": "agent-market-arena-ama",
-   "name": "Agent Market Arena (AMA)",
-   "category": "risk_tool",
-   "category_label": "Risk, safety & paper trading",
-   "safety_score_pct": 100,
-   "points": 100,
-   "max": 100,
-   "partial": false,
-   "missing_inputs": [],
-   "inputs": {
-    "unattended": {
-     "label": "Human approval",
-     "points": 25,
-     "max": 25,
-     "note": "Cannot place real-money orders (listing: live market data, paper (simulated) trading: the…)",
-     "source": null
-    },
-    "approval": {
-     "label": "Guardrails outside the agent",
-     "points": 15,
-     "max": 15,
-     "note": "Not applicable: no real-money orders",
-     "source": null
-    },
-    "paper": {
-     "label": "Test before real money",
-     "points": 15,
-     "max": 15,
-     "note": "Not applicable: no real-money orders",
-     "source": null
-    },
-    "withdraw": {
-     "label": "Sending funds out",
-     "points": 15,
-     "max": 15,
-     "note": "Not applicable: no real-money orders",
-     "source": null
-    },
-    "keys": {
-     "label": "Who holds the keys",
-     "points": 10,
-     "max": 10,
-     "note": "Not applicable: no real-money orders",
-     "source": null
-    },
-    "open": {
-     "label": "Open source or audited",
-     "points": 10,
-     "max": 10,
-     "note": "Open source",
-     "source": null
-    },
-    "record": {
-     "label": "Incident record (last 12 months)",
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": null
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/agent-market-arena-ama/#safety",
-   "last_checked": "2026-12-14"
-  },
-  {
    "slug": "guardrails-ai",
    "name": "Guardrails AI",
    "category": "risk_tool",
@@ -12449,6 +12367,71 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/policygate-capital/#safety",
    "last_checked": "2026-12-07"
+  },
+  {
+   "slug": "agent-market-arena-ama",
+   "name": "Agent Market Arena (AMA)",
+   "category": "risk_tool",
+   "category_label": "Risk, safety & paper trading",
+   "safety_score_pct": 90,
+   "points": 90,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 25,
+     "max": 25,
+     "note": "Cannot place real-money orders (listing: live market data, paper (simulated) trading: the…)",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "The repository has no licence file and its README says it is provided as-is for research and evaluation, so it isn't open source (official docs)",
+     "source": "https://github.com/The-FinAI/Agent_Market_Arena"
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/agent-market-arena-ama/#safety",
+   "last_checked": "2026-12-14"
   },
   {
    "slug": "alpaca-paper-trading",

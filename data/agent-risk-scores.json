@@ -585,64 +585,6 @@
    "last_checked": "2026-12-07"
   },
   {
-   "slug": "coinbase-agentkit",
-   "name": "Coinbase AgentKit",
-   "category": "agent_wallet",
-   "category_label": "AI agent wallets",
-   "agent_risk_score_pct": 65,
-   "points": 65,
-   "max": 100,
-   "partial": false,
-   "missing_inputs": [],
-   "inputs": {
-    "custody": {
-     "points": 5,
-     "max": 10,
-     "note": "Wallet providers include CDP and Privy server wallets, where keys stay in the provider's secure environment (a local Viem key is also possible) (official docs)",
-     "source": "https://github.com/coinbase/agentkit"
-    },
-    "limits": {
-     "points": 15,
-     "max": 15,
-     "note": "Approval/confirmation step documented",
-     "source": "https://github.com/coinbase/agentkit"
-    },
-    "approval": {
-     "points": 10,
-     "max": 25,
-     "note": "Optional: not built in; the README points to LangChain middleware and a guardrails example that adds human approval for transfers in your agent code (official docs)",
-     "source": "https://github.com/coinbase/agentkit"
-    },
-    "withdraw": {
-     "points": 0,
-     "max": 15,
-     "note": "The README says AgentKit does not allowlist destinations; transfer actions can send anywhere (official docs)",
-     "source": "https://github.com/coinbase/agentkit"
-    },
-    "preview": {
-     "points": 15,
-     "max": 15,
-     "note": "Paper, demo or testnet mode available",
-     "source": "https://github.com/coinbase/agentkit"
-    },
-    "open": {
-     "points": 10,
-     "max": 10,
-     "note": "Open source",
-     "source": "https://github.com/coinbase/agentkit"
-    },
-    "record": {
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": "https://tradingagentstack.com/incidents/"
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/coinbase-agentkit/#safety",
-   "last_checked": "2026-12-07"
-  },
-  {
    "slug": "privy-server-wallets",
    "name": "Privy server wallets",
    "category": "agent_wallet",
@@ -875,6 +817,122 @@
    "last_checked": "2026-12-07"
   },
   {
+   "slug": "coinbase-agentkit",
+   "name": "Coinbase AgentKit",
+   "category": "agent_wallet",
+   "category_label": "AI agent wallets",
+   "agent_risk_score_pct": 50,
+   "points": 50,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "custody": {
+     "points": 5,
+     "max": 10,
+     "note": "Wallet providers include CDP and Privy server wallets, where keys stay in the provider's secure environment (a local Viem key is also possible) (official docs)",
+     "source": "https://github.com/coinbase/agentkit"
+    },
+    "limits": {
+     "points": 0,
+     "max": 15,
+     "note": "The README says AgentKit does not enforce spend caps or allowlist destinations (official docs)",
+     "source": "https://github.com/coinbase/agentkit"
+    },
+    "approval": {
+     "points": 10,
+     "max": 25,
+     "note": "Optional: not built in; the README points to LangChain middleware and a guardrails example that adds human approval for transfers in your agent code (official docs)",
+     "source": "https://github.com/coinbase/agentkit"
+    },
+    "withdraw": {
+     "points": 0,
+     "max": 15,
+     "note": "The README says AgentKit does not allowlist destinations; transfer actions can send anywhere (official docs)",
+     "source": "https://github.com/coinbase/agentkit"
+    },
+    "preview": {
+     "points": 15,
+     "max": 15,
+     "note": "Paper, demo or testnet mode available",
+     "source": "https://github.com/coinbase/agentkit"
+    },
+    "open": {
+     "points": 10,
+     "max": 10,
+     "note": "Open source",
+     "source": "https://github.com/coinbase/agentkit"
+    },
+    "record": {
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": "https://tradingagentstack.com/incidents/"
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/coinbase-agentkit/#safety",
+   "last_checked": "2026-12-07"
+  },
+  {
+   "slug": "circuit",
+   "name": "Circuit",
+   "category": "ai_trading_agent",
+   "category_label": "AI trading agents",
+   "agent_risk_score_pct": 70,
+   "points": 70,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "custody": {
+     "points": 5,
+     "max": 10,
+     "note": "Mixed: each wallet's key is created or sealed inside attested hardware enclaves that Circuit's staff can't read, every wallet operation needs your passkey and you can export the key, but an agent you start signs trades for 30 days through Circuit, and exchange API secrets sit in Circuit's key management service (official docs)",
+     "source": "https://docs.circuit.org/agent-users/wallets-and-security"
+    },
+    "limits": {
+     "points": 15,
+     "max": 15,
+     "note": "Approval/confirmation step documented",
+     "source": "https://docs.circuit.org/agent-users/wallets-and-security"
+    },
+    "approval": {
+     "points": 10,
+     "max": 25,
+     "note": "Optional: trades you ask for in chat need your confirmation each time unless Auto-approve is on (up to an hour), but one passkey signature starts an agent for 30 days and it then trades without asking again (official docs)",
+     "source": "https://circuit.org/articles/safety"
+    },
+    "withdraw": {
+     "points": 15,
+     "max": 15,
+     "note": "Funds leave a Circuit wallet only through a transfer card you confirm each time (or by exporting your key); wallet-bound venues return funds only to the account's own wallet, and connected exchange keys can't withdraw through Circuit, except Kraken with its optional Withdraw permission and only to addresses already verified in Kraken (official docs)",
+     "source": "https://docs.circuit.org/agent-users/wallets-and-security"
+    },
+    "preview": {
+     "points": 15,
+     "max": 15,
+     "note": "Paper, demo or testnet mode available",
+     "source": "https://docs.circuit.org/agent-users/wallets-and-security"
+    },
+    "open": {
+     "points": 0,
+     "max": 10,
+     "note": "The agent SDK is proprietary and no audit report was found (official docs)",
+     "source": "https://pypi.org/project/circuit-agent-sdk/"
+    },
+    "record": {
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": "https://tradingagentstack.com/incidents/"
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/circuit/#safety",
+   "last_checked": "2026-12-14"
+  },
+  {
    "slug": "binance-agentic-wallet",
    "name": "Binance Agentic Wallet",
    "category": "ai_trading_agent",
@@ -933,53 +991,51 @@
    "last_checked": "2026-12-07"
   },
   {
-   "slug": "circuit",
-   "name": "Circuit",
+   "slug": "mangrove",
+   "name": "Mangrove",
    "category": "ai_trading_agent",
    "category_label": "AI trading agents",
-   "agent_risk_score_pct": 65,
-   "points": 55,
-   "max": 85,
-   "partial": true,
-   "missing_inputs": [
-    "withdraw"
-   ],
+   "agent_risk_score_pct": 63,
+   "points": 63,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
    "inputs": {
     "custody": {
-     "points": 5,
+     "points": 10,
      "max": 10,
-     "note": "Mixed: each wallet's key is created or sealed inside attested hardware enclaves that Circuit's staff can't read, every wallet operation needs your passkey and you can export the key, but an agent you start signs trades for 30 days through Circuit, and exchange API secrets sit in Circuit's key management service (official docs)",
-     "source": "https://docs.circuit.org/agent-users/wallets-and-security"
+     "note": "Isolated custody: wallet creation and signing run under a separate OS identity, the agent holds only public wallet metadata and talks to a socket, and the old key-reveal and import endpoints are gone (official docs)",
+     "source": "https://github.com/MangroveTechnologies/mangrove-agent/blob/main/docs/custody.md"
     },
     "limits": {
-     "points": 15,
+     "points": 8,
      "max": 15,
-     "note": "Approval/confirmation step documented",
-     "source": "https://docs.circuit.org/agent-users/wallets-and-security"
+     "note": "No per-order approval from Mangrove; only limits: a per-order cap and limit prices within 0.25% of Mangrove's evaluation price on Robinhood, and deterministic risk gates run on MangroveAI (official docs)",
+     "source": "https://github.com/MangroveTechnologies/mangrove-agent/blob/main/docs/robinhood-execution.md"
     },
     "approval": {
-     "points": 10,
+     "points": 0,
      "max": 25,
-     "note": "Optional: trades you ask for in chat need your confirmation each time unless Auto-approve is on (up to an hour), but one passkey signature starts an agent for 30 days and it then trades without asking again (official docs)",
-     "source": "https://circuit.org/articles/safety"
+     "note": "Live swaps and strategy activation take confirm=true from the agent, not a human; Robinhood orders run without approval unless your Robinhood approval setting requires it",
+     "source": "https://github.com/MangroveTechnologies/mangrove-agent/blob/main/docs/robinhood-execution.md"
     },
     "withdraw": {
-     "points": null,
+     "points": 10,
      "max": 15,
-     "note": "Missing: not documented",
-     "source": null
+     "note": "Local swap signing is limited to 1inch router calls and their approvals, and live swaps need a backup-confirmed wallet; the check is in local code the machine owner can change (official docs)",
+     "source": "https://github.com/MangroveTechnologies/mangrove-agent"
     },
     "preview": {
      "points": 15,
      "max": 15,
      "note": "Paper, demo or testnet mode available",
-     "source": "https://docs.circuit.org/agent-users/wallets-and-security"
+     "source": "https://github.com/MangroveTechnologies/mangrove-agent"
     },
     "open": {
-     "points": 0,
+     "points": 10,
      "max": 10,
-     "note": "The agent SDK is proprietary and no audit report was found (official docs)",
-     "source": "https://pypi.org/project/circuit-agent-sdk/"
+     "note": "The local agent is open source (MIT); the hosted MangroveAI service is not, and no audit report was found (official docs)",
+     "source": "https://github.com/MangroveTechnologies/mangrove-agent"
     },
     "record": {
      "points": 10,
@@ -989,7 +1045,7 @@
     }
    },
    "incidents": [],
-   "page": "https://tradingagentstack.com/tool/circuit/#safety",
+   "page": "https://tradingagentstack.com/tool/mangrove/#safety",
    "last_checked": "2026-12-14"
   },
   {
@@ -1048,64 +1104,6 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/farao-orus/#safety",
-   "last_checked": "2026-12-14"
-  },
-  {
-   "slug": "mangrove",
-   "name": "Mangrove",
-   "category": "ai_trading_agent",
-   "category_label": "AI trading agents",
-   "agent_risk_score_pct": 58,
-   "points": 58,
-   "max": 100,
-   "partial": false,
-   "missing_inputs": [],
-   "inputs": {
-    "custody": {
-     "points": 5,
-     "max": 10,
-     "note": "Mixed: DEX swaps are signed by an encrypted wallet the local agent decrypts on your machine; with keyless Kraken OAuth the Mangrove platform holds the grant and places orders; Robinhood uses broker OAuth (official docs)",
-     "source": "https://github.com/MangroveTechnologies/mangrove-agent"
-    },
-    "limits": {
-     "points": 8,
-     "max": 15,
-     "note": "No per-order approval from Mangrove; only limits: a per-order cap and limit prices within 0.25% of Mangrove's evaluation price on Robinhood, and deterministic risk gates run on MangroveAI (official docs)",
-     "source": "https://github.com/MangroveTechnologies/mangrove-agent/blob/main/docs/robinhood-execution.md"
-    },
-    "approval": {
-     "points": 0,
-     "max": 25,
-     "note": "Live swaps and strategy activation take confirm=true from the agent, not a human; Robinhood orders run without approval unless your Robinhood approval setting requires it",
-     "source": "https://github.com/MangroveTechnologies/mangrove-agent/blob/main/docs/robinhood-execution.md"
-    },
-    "withdraw": {
-     "points": 10,
-     "max": 15,
-     "note": "Local swap signing is limited to 1inch router calls and their approvals, and live swaps need a backup-confirmed wallet; the check is in local code the machine owner can change (official docs)",
-     "source": "https://github.com/MangroveTechnologies/mangrove-agent"
-    },
-    "preview": {
-     "points": 15,
-     "max": 15,
-     "note": "Paper, demo or testnet mode available",
-     "source": "https://github.com/MangroveTechnologies/mangrove-agent"
-    },
-    "open": {
-     "points": 10,
-     "max": 10,
-     "note": "The local agent is open source (MIT); the hosted MangroveAI service is not, and no audit report was found (official docs)",
-     "source": "https://github.com/MangroveTechnologies/mangrove-agent"
-    },
-    "record": {
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": "https://tradingagentstack.com/incidents/"
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/mangrove/#safety",
    "last_checked": "2026-12-14"
   },
   {
@@ -1927,6 +1925,64 @@
    "last_checked": "2026-12-13"
   },
   {
+   "slug": "pacifica",
+   "name": "Pacifica",
+   "category": "bot_exchange",
+   "category_label": "Exchanges & brokers for bots",
+   "agent_risk_score_pct": 68,
+   "points": 68,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "custody": {
+     "points": 10,
+     "max": 10,
+     "note": "Revocable agent keys bound to the account; subaccounts with their own keypairs (official docs)",
+     "source": "https://docs.pacifica.fi/api-documentation/api/signing/api-agent-keys"
+    },
+    "limits": {
+     "points": 8,
+     "max": 15,
+     "note": "No per-order approval; the official MCP server has a read-only mode (official docs)",
+     "source": "https://docs.pacifica.fi/api-documentation/api/mcp"
+    },
+    "approval": {
+     "points": 0,
+     "max": 25,
+     "note": "API orders execute with no per-order approval step",
+     "source": "https://docs.pacifica.fi/api-documentation/api/signing/api-agent-keys"
+    },
+    "withdraw": {
+     "points": 15,
+     "max": 15,
+     "note": "With two-factor authentication on, every withdrawal needs your 2FA proof, including withdrawals an agent key signs (without 2FA an agent key can request withdrawals) (official docs)",
+     "source": "https://docs.pacifica.fi/api-documentation/api/rest-api/account/request-withdrawal"
+    },
+    "preview": {
+     "points": 15,
+     "max": 15,
+     "note": "Testnet API; the official MCP server defaults to testnet (official docs)",
+     "source": "https://docs.pacifica.fi/api-documentation/api/rest-api"
+    },
+    "open": {
+     "points": 10,
+     "max": 10,
+     "note": "BlockSec audit of the perp contracts; core contracts are not open source (official docs)",
+     "source": "https://docs.pacifica.fi/other/audits"
+    },
+    "record": {
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": "https://tradingagentstack.com/incidents/"
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/pacifica/#safety",
+   "last_checked": "2026-12-13"
+  },
+  {
    "slug": "paradex",
    "name": "Paradex",
    "category": "bot_exchange",
@@ -2231,66 +2287,6 @@
    "last_checked": "2026-12-07"
   },
   {
-   "slug": "pacifica",
-   "name": "Pacifica",
-   "category": "bot_exchange",
-   "category_label": "Exchanges & brokers for bots",
-   "agent_risk_score_pct": 62,
-   "points": 53,
-   "max": 85,
-   "partial": true,
-   "missing_inputs": [
-    "withdraw"
-   ],
-   "inputs": {
-    "custody": {
-     "points": 10,
-     "max": 10,
-     "note": "Revocable agent keys bound to the account; subaccounts with their own keypairs (official docs)",
-     "source": "https://docs.pacifica.fi/api-documentation/api/signing/api-agent-keys"
-    },
-    "limits": {
-     "points": 8,
-     "max": 15,
-     "note": "No per-order approval; the official MCP server has a read-only mode (official docs)",
-     "source": "https://docs.pacifica.fi/api-documentation/api/mcp"
-    },
-    "approval": {
-     "points": 0,
-     "max": 25,
-     "note": "API orders execute with no per-order approval step",
-     "source": "https://docs.pacifica.fi/api-documentation/api/signing/api-agent-keys"
-    },
-    "withdraw": {
-     "points": null,
-     "max": 15,
-     "note": "Missing: not documented",
-     "source": null
-    },
-    "preview": {
-     "points": 15,
-     "max": 15,
-     "note": "Testnet API; the official MCP server defaults to testnet (official docs)",
-     "source": "https://docs.pacifica.fi/api-documentation/api/rest-api"
-    },
-    "open": {
-     "points": 10,
-     "max": 10,
-     "note": "BlockSec audit of the perp contracts; core contracts are not open source (official docs)",
-     "source": "https://docs.pacifica.fi/other/audits"
-    },
-    "record": {
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": "https://tradingagentstack.com/incidents/"
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/pacifica/#safety",
-   "last_checked": "2026-12-13"
-  },
-  {
    "slug": "gemini",
    "name": "Gemini",
    "category": "bot_exchange",
@@ -2404,6 +2400,64 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/aster/#safety",
+   "last_checked": "2026-12-13"
+  },
+  {
+   "slug": "bydfi",
+   "name": "BYDFi",
+   "category": "bot_exchange",
+   "category_label": "Exchanges & brokers for bots",
+   "agent_risk_score_pct": 50,
+   "points": 50,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "custody": {
+     "points": 10,
+     "max": 10,
+     "note": "Binding a key to IP addresses is strongly recommended (official docs)",
+     "source": "https://developers.bydfi.com/"
+    },
+    "limits": {
+     "points": 0,
+     "max": 15,
+     "note": "No approval or limit option in our listing",
+     "source": "https://www.bydfi.com/support/article/transaction-fee-calculation-420626952122912768"
+    },
+    "approval": {
+     "points": 0,
+     "max": 25,
+     "note": "Can place live orders with no documented approval step",
+     "source": "https://www.bydfi.com/support/article/transaction-fee-calculation-420626952122912768"
+    },
+    "withdraw": {
+     "points": 15,
+     "max": 15,
+     "note": "API keys are made with Read, Perpetual Trading and Transfer (between your own BYDFi accounts) permissions; the API Quick Start offers no withdrawal permission (official docs)",
+     "source": "https://developers.bydfi.com/"
+    },
+    "preview": {
+     "points": 15,
+     "max": 15,
+     "note": "Paper, demo or testnet mode available",
+     "source": "https://www.bydfi.com/support/article/transaction-fee-calculation-420626952122912768"
+    },
+    "open": {
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": "https://www.bydfi.com/support/article/transaction-fee-calculation-420626952122912768"
+    },
+    "record": {
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": "https://tradingagentstack.com/incidents/"
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/bydfi/#safety",
    "last_checked": "2026-12-13"
   },
   {
@@ -2646,84 +2700,22 @@
    "last_checked": "2026-12-13"
   },
   {
-   "slug": "bydfi",
-   "name": "BYDFi",
-   "category": "bot_exchange",
-   "category_label": "Exchanges & brokers for bots",
-   "agent_risk_score_pct": 33,
-   "points": 25,
-   "max": 75,
-   "partial": true,
-   "missing_inputs": [
-    "custody",
-    "withdraw"
-   ],
-   "inputs": {
-    "custody": {
-     "points": null,
-     "max": 10,
-     "note": "Missing: not documented",
-     "source": null
-    },
-    "limits": {
-     "points": 0,
-     "max": 15,
-     "note": "No approval or limit option in our listing",
-     "source": "https://www.bydfi.com/support/article/transaction-fee-calculation-420626952122912768"
-    },
-    "approval": {
-     "points": 0,
-     "max": 25,
-     "note": "Can place live orders with no documented approval step",
-     "source": "https://www.bydfi.com/support/article/transaction-fee-calculation-420626952122912768"
-    },
-    "withdraw": {
-     "points": null,
-     "max": 15,
-     "note": "Missing: not documented",
-     "source": null
-    },
-    "preview": {
-     "points": 15,
-     "max": 15,
-     "note": "Paper, demo or testnet mode available",
-     "source": "https://www.bydfi.com/support/article/transaction-fee-calculation-420626952122912768"
-    },
-    "open": {
-     "points": 0,
-     "max": 10,
-     "note": "No public source code in our listing",
-     "source": "https://www.bydfi.com/support/article/transaction-fee-calculation-420626952122912768"
-    },
-    "record": {
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": "https://tradingagentstack.com/incidents/"
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/bydfi/#safety",
-   "last_checked": "2026-12-13"
-  },
-  {
    "slug": "edgex",
    "name": "edgeX",
    "category": "bot_exchange",
    "category_label": "Exchanges & brokers for bots",
-   "agent_risk_score_pct": 29,
+   "agent_risk_score_pct": 24,
    "points": 20,
-   "max": 70,
+   "max": 85,
    "partial": true,
    "missing_inputs": [
-    "withdraw",
     "preview"
    ],
    "inputs": {
     "custody": {
      "points": 10,
      "max": 10,
-     "note": "Orders need a separate trading (signer) key apart from the wallet key; up to 20 trading sub-accounts (official docs)",
+     "note": "Up to 20 trading sub-accounts, each with its own signer key (which can also withdraw) (official docs)",
      "source": "https://edgex-1.gitbook.io/edgeX-documentation/api-v2/authentication"
     },
     "limits": {
@@ -2739,10 +2731,10 @@
      "source": "https://edgex-1.gitbook.io/edgeX-documentation/api-v2/authentication"
     },
     "withdraw": {
-     "points": null,
+     "points": 0,
      "max": 15,
-     "note": "Missing: not documented",
-     "source": null
+     "note": "The signer key every order needs also signs withdrawals and transfers; no separate withdrawal key or withdraw-off permission is described (official docs)",
+     "source": "https://edgex-1.gitbook.io/edgeX-documentation/api-v2/authentication"
     },
     "preview": {
      "points": null,
@@ -2823,6 +2815,64 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bitpont-bot/#safety",
+   "last_checked": "2026-12-14"
+  },
+  {
+   "slug": "hashlock-markets",
+   "name": "Hashlock Markets",
+   "category": "defi_agent",
+   "category_label": "On-chain & DeFi trading agents",
+   "agent_risk_score_pct": 85,
+   "points": 85,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "custody": {
+     "points": 10,
+     "max": 10,
+     "note": "Non-custodial: the server holds no keys and builds unsigned transactions you sign with your own key, wallet or HSM (official docs)",
+     "source": "https://docs.hashlock.markets/concepts/non-custodial.md"
+    },
+    "limits": {
+     "points": 15,
+     "max": 15,
+     "note": "Approval/confirmation step documented",
+     "source": "https://docs.hashlock.markets/"
+    },
+    "approval": {
+     "points": 10,
+     "max": 25,
+     "note": "Approval optional: the hosted MCP server and REST API return every funding and claim transaction for your wallet to sign, but the local MCP server can sign and settle on its own with an agent key, and an agent with its own wallet can trade with no human",
+     "source": "https://docs.hashlock.markets/agents/mcp.md"
+    },
+    "withdraw": {
+     "points": 15,
+     "max": 15,
+     "note": "Each leg can only pay its fixed recipient or refund the funder, and payouts only go to wallets the account has proven, so a leaked API key can't redirect funds (official docs)",
+     "source": "https://docs.hashlock.markets/concepts/non-custodial.md"
+    },
+    "preview": {
+     "points": 15,
+     "max": 15,
+     "note": "A testnet sandbox runs each production release with the same API on Ethereum Sepolia, Base Sepolia, Robinhood Chain testnet, TRON Nile, Solana devnet and Bitcoin signet, with separate accounts and keys (official docs)",
+     "source": "https://github.com/Hashlock-Tech/hashlock-sdk"
+    },
+    "open": {
+     "points": 10,
+     "max": 10,
+     "note": "Independent audit published: QuillAudits reviewed the HTLC contracts (HTLCFactory, HTLCImplementation, SharedHTLC) and the Bitcoin settlement logic in Aug to Sep 2026 and marks every critical and high finding resolved; the contracts in use were deployed on Nov 5, 2026, after that review (official docs)",
+     "source": "https://github.com/Quillhash/QuillAudit_smart_contract_audit_Reports/blob/master/HashLock%20Smart%20Contract%20Audit%20Report%20-%20QuillAudits.pdf"
+    },
+    "record": {
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": "https://tradingagentstack.com/incidents/"
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/hashlock-markets/#safety",
    "last_checked": "2026-12-14"
   },
   {
@@ -2942,64 +2992,6 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/1inch-swap-api/#safety",
    "last_checked": "2026-12-07"
-  },
-  {
-   "slug": "hashlock-markets",
-   "name": "Hashlock Markets",
-   "category": "defi_agent",
-   "category_label": "On-chain & DeFi trading agents",
-   "agent_risk_score_pct": 70,
-   "points": 70,
-   "max": 100,
-   "partial": false,
-   "missing_inputs": [],
-   "inputs": {
-    "custody": {
-     "points": 10,
-     "max": 10,
-     "note": "Non-custodial: the server holds no keys and builds unsigned transactions you sign with your own key, wallet or HSM (official docs)",
-     "source": "https://docs.hashlock.markets/concepts/non-custodial.md"
-    },
-    "limits": {
-     "points": 15,
-     "max": 15,
-     "note": "Approval/confirmation step documented",
-     "source": "https://docs.hashlock.markets/"
-    },
-    "approval": {
-     "points": 10,
-     "max": 25,
-     "note": "Approval optional: the hosted MCP server and REST API return every funding and claim transaction for your wallet to sign, but the local MCP server can sign and settle on its own with an agent key, and an agent with its own wallet can trade with no human",
-     "source": "https://docs.hashlock.markets/agents/mcp.md"
-    },
-    "withdraw": {
-     "points": 15,
-     "max": 15,
-     "note": "Each leg can only pay its fixed recipient or refund the funder, and payouts only go to wallets the account has proven, so a leaked API key can't redirect funds (official docs)",
-     "source": "https://docs.hashlock.markets/concepts/non-custodial.md"
-    },
-    "preview": {
-     "points": 0,
-     "max": 15,
-     "note": "Live only: the supported networks are all mainnets, and Hashlock confirmed there is no public sandbox (email to TradingAgentStack, 2026-11-13)",
-     "source": "https://docs.hashlock.markets/concepts/networks.md"
-    },
-    "open": {
-     "points": 10,
-     "max": 10,
-     "note": "Independent audit published: QuillAudits reviewed the HTLC contracts (HTLCFactory, HTLCImplementation, SharedHTLC) and the Bitcoin settlement logic in Aug to Sep 2026 and marks every critical and high finding resolved; the contracts in use were deployed on Nov 5, 2026, after that review (official docs)",
-     "source": "https://github.com/Quillhash/QuillAudit_smart_contract_audit_Reports/blob/master/HashLock%20Smart%20Contract%20Audit%20Report%20-%20QuillAudits.pdf"
-    },
-    "record": {
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": "https://tradingagentstack.com/incidents/"
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/hashlock-markets/#safety",
-   "last_checked": "2026-12-14"
   },
   {
    "slug": "0x-swap-api",
