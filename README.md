@@ -200,11 +200,11 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [Lighter](https://tradingagentstack.com/tool/lighter/#safety) | 63% | none |
 | [Gemini](https://tradingagentstack.com/tool/gemini/#safety) | 60% | none |
 | [Aster](https://tradingagentstack.com/tool/aster/#safety) | 58% | none |
+| [Extended](https://tradingagentstack.com/tool/extended/#safety) | 58% | none |
 | [BYDFi](https://tradingagentstack.com/tool/bydfi/#safety) | 50% | none |
 | [Hyperliquid](https://tradingagentstack.com/tool/hyperliquid/#safety) | 50% | none |
 | [Binance](https://tradingagentstack.com/tool/binance/#safety) | 49% | none |
 | [Markets.xyz](https://tradingagentstack.com/tool/markets-xyz/#safety) | 48% | none |
-| [Extended](https://tradingagentstack.com/tool/extended/#safety) | 43% | none |
 | [edgeX](https://tradingagentstack.com/tool/edgex/#safety) | 24% (partial) | paper |
 
 ### Market data APIs

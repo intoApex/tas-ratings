@@ -1262,8 +1262,8 @@
     "preview": {
      "points": 5,
      "max": 15,
-     "note": "Demo mode in the app trades $10,000 of play money; RXN's agents.md says paper mode for agents is built but not released yet (official docs)",
-     "source": "https://rxn.gg/agents.md"
+     "note": "Demo mode in the app trades $10,000 of play money; connected agent proposals are paper only, but RXN's agent docs still mark connecting an agent as not switched on yet (Dec 17) (official docs)",
+     "source": "https://rxn.gg/docs/agents"
     },
     "open": {
      "points": 0,
@@ -1280,7 +1280,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/rxn/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-17"
   },
   {
    "slug": "milo",
@@ -2403,6 +2403,64 @@
    "last_checked": "2026-12-13"
   },
   {
+   "slug": "extended",
+   "name": "Extended",
+   "category": "bot_exchange",
+   "category_label": "Exchanges & brokers for bots",
+   "agent_risk_score_pct": 58,
+   "points": 58,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "custody": {
+     "points": 10,
+     "max": 10,
+     "note": "Up to 10 sub-accounts per wallet, each with its own API key and Stark key (official docs)",
+     "source": "https://api.docs.extended.exchange/"
+    },
+    "limits": {
+     "points": 8,
+     "max": 15,
+     "note": "No per-order approval; a dead-man's switch and per-market order and position caps (official docs)",
+     "source": "https://docs.extended.exchange/extended-resources/trading/crypto-markets/trading-rules"
+    },
+    "approval": {
+     "points": 0,
+     "max": 25,
+     "note": "API orders execute with no per-order approval step",
+     "source": "https://api.docs.extended.exchange/"
+    },
+    "withdraw": {
+     "points": 15,
+     "max": 15,
+     "note": "The Stark key every order needs also signs withdrawals and transfers, but withdrawals go only to the wallet linked to the account and transfers only between its own sub-accounts (official docs)",
+     "source": "https://api.docs.extended.exchange/#withdrawals"
+    },
+    "preview": {
+     "points": 15,
+     "max": 15,
+     "note": "Sepolia testnet with daily test USDC (official docs)",
+     "source": "https://docs.extended.exchange/extended-resources/more/testnet"
+    },
+    "open": {
+     "points": 0,
+     "max": 10,
+     "note": "Audits cover the earlier Starknet contracts; none found yet for the Arc settlement contracts (migrated 2026-10-22) (official docs)",
+     "source": "https://docs.extended.exchange/extended-resources/more/smart-contract-audits"
+    },
+    "record": {
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": "https://tradingagentstack.com/incidents/"
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/extended/#safety",
+   "last_checked": "2026-12-17"
+  },
+  {
    "slug": "bydfi",
    "name": "BYDFi",
    "category": "bot_exchange",
@@ -2640,64 +2698,6 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/markets-xyz/#safety",
    "last_checked": "2026-12-07"
-  },
-  {
-   "slug": "extended",
-   "name": "Extended",
-   "category": "bot_exchange",
-   "category_label": "Exchanges & brokers for bots",
-   "agent_risk_score_pct": 43,
-   "points": 43,
-   "max": 100,
-   "partial": false,
-   "missing_inputs": [],
-   "inputs": {
-    "custody": {
-     "points": 10,
-     "max": 10,
-     "note": "Up to 10 sub-accounts per wallet, each with its own API key and Stark key (official docs)",
-     "source": "https://api.docs.extended.exchange/"
-    },
-    "limits": {
-     "points": 8,
-     "max": 15,
-     "note": "No per-order approval; a dead-man's switch and per-market order and position caps (official docs)",
-     "source": "https://docs.extended.exchange/extended-resources/trading/crypto-markets/trading-rules"
-    },
-    "approval": {
-     "points": 0,
-     "max": 25,
-     "note": "API orders execute with no per-order approval step",
-     "source": "https://api.docs.extended.exchange/"
-    },
-    "withdraw": {
-     "points": 0,
-     "max": 15,
-     "note": "The Stark key every order needs can also withdraw and transfer (official docs)",
-     "source": "https://api.docs.extended.exchange/"
-    },
-    "preview": {
-     "points": 15,
-     "max": 15,
-     "note": "Sepolia testnet with daily test USDC (official docs)",
-     "source": "https://docs.extended.exchange/extended-resources/more/testnet"
-    },
-    "open": {
-     "points": 0,
-     "max": 10,
-     "note": "Audits cover the earlier Starknet contracts; none found yet for the Arc settlement contracts (migrated 2026-10-22) (official docs)",
-     "source": "https://docs.extended.exchange/extended-resources/more/smart-contract-audits"
-    },
-    "record": {
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": "https://tradingagentstack.com/incidents/"
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/extended/#safety",
-   "last_checked": "2026-12-13"
   },
   {
    "slug": "edgex",
