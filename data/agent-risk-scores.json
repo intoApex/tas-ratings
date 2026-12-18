@@ -5,8 +5,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "TradingAgentStack (tradingagentstack.com)",
-  "generated": "2026-12-16",
-  "count": 57,
+  "generated": "2026-12-18",
+  "count": 58,
   "safety_formula": "https://tradingagentstack.com/safety-score/",
   "safety_model": "One Safety score since 2026-11-01 (the Agent Risk Score v2 is merged in; risk_v2 is a deprecated alias equal to it)",
   "safety_inputs": [
@@ -873,6 +873,66 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/coinbase-agentkit/#safety",
    "last_checked": "2026-12-07"
+  },
+  {
+   "slug": "coinbase-wallet-mcp",
+   "name": "Coinbase Wallet MCP",
+   "category": "agent_wallet",
+   "category_label": "AI agent wallets",
+   "agent_risk_score_pct": 28,
+   "points": 25,
+   "max": 90,
+   "partial": true,
+   "missing_inputs": [
+    "custody"
+   ],
+   "inputs": {
+    "custody": {
+     "points": null,
+     "max": 10,
+     "note": "Missing: not documented",
+     "source": null
+    },
+    "limits": {
+     "points": 0,
+     "max": 15,
+     "note": "No approval or limit option in our listing",
+     "source": "https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/wallet-mcp.md"
+    },
+    "approval": {
+     "points": 0,
+     "max": 25,
+     "note": "Can place live orders with no documented approval step",
+     "source": "https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/wallet-mcp.md"
+    },
+    "withdraw": {
+     "points": 0,
+     "max": 15,
+     "note": "Holds or can move funds (custodial wallet or transfer actions)",
+     "source": "https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/wallet-mcp.md"
+    },
+    "preview": {
+     "points": 15,
+     "max": 15,
+     "note": "Paper, demo or testnet mode available",
+     "source": "https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/wallet-mcp.md"
+    },
+    "open": {
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": "https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/wallet-mcp.md"
+    },
+    "record": {
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": "https://tradingagentstack.com/incidents/"
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/coinbase-wallet-mcp/#safety",
+   "last_checked": "2026-12-18"
   },
   {
    "slug": "circuit",
