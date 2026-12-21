@@ -2,10 +2,10 @@
 
 Open data from [TradingAgentStack](https://tradingagentstack.com). One question drives every score: **if a tool, or an AI agent using it, is wrong, hacked or prompt-injected, how much money can it lose?**
 
-- **204 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
+- **210 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
 - **29 incidents** from official disclosures
 
-Generated 2026-12-18 from the live site. Updated automatically on every site release; do not edit by hand.
+Generated 2026-12-21 from the live site. Updated automatically on every site release; do not edit by hand.
 
 ## Files
 
@@ -56,8 +56,10 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [Kaito](https://tradingagentstack.com/tool/kaito/#safety) | 90% | none |
 | [Kavout](https://tradingagentstack.com/tool/kavout/#safety) | 90% | none |
 | [LevelFields](https://tradingagentstack.com/tool/levelfields/#safety) | 90% | none |
+| [LiveCharts.AI](https://tradingagentstack.com/tool/livecharts-ai/#safety) | 90% | none |
 | [LunarCrush](https://tradingagentstack.com/tool/lunarcrush/#safety) | 90% | none |
 | [Meridian Engine](https://tradingagentstack.com/tool/meridian-engine/#safety) | 90% | none |
+| [PredictIndicators.AI](https://tradingagentstack.com/tool/predictindicators-ai/#safety) | 90% | none |
 | [Prospero.ai](https://tradingagentstack.com/tool/prospero-ai/#safety) | 90% | none |
 | [Santiment](https://tradingagentstack.com/tool/santiment/#safety) | 90% | none |
 | [Nansen](https://tradingagentstack.com/tool/nansen/#safety) | 70% | none |
@@ -83,6 +85,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 |---|---|---|
 | [TradersPost](https://tradingagentstack.com/tool/traderspost/#safety) | 72% (partial) | keys |
 | [3Commas](https://tradingagentstack.com/tool/3commas/#safety) | 58% | none |
+| [Aberteos](https://tradingagentstack.com/tool/aberteos/#safety) | 58% | none |
 | [Autoview](https://tradingagentstack.com/tool/autoview/#safety) | 58% | none |
 | [Coinrule](https://tradingagentstack.com/tool/coinrule/#safety) | 58% | none |
 | [Cryptohopper](https://tradingagentstack.com/tool/cryptohopper/#safety) | 58% | none |
@@ -132,6 +135,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | Tool | Safety score | Missing inputs |
 |---|---|---|
 | [Backtesting.py](https://tradingagentstack.com/tool/backtesting-py/#safety) | 100% | none |
+| [MyPropEdge](https://tradingagentstack.com/tool/mypropedge/#safety) | 90% | none |
 | [VectorBT](https://tradingagentstack.com/tool/vectorbt/#safety) | 90% | none |
 | [Vesper](https://tradingagentstack.com/tool/vesper/#safety) | 90% | none |
 | [QuantConnect / LEAN](https://tradingagentstack.com/tool/quantconnect-lean/#safety) | 60% | none |
@@ -288,6 +292,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [Limitless Exchange](https://tradingagentstack.com/tool/limitless-exchange/#safety) | 100% | none |
 | [Prediction.Markets API](https://tradingagentstack.com/tool/prediction-markets-api/#safety) | 100% | none |
 | [Manifold Markets API](https://tradingagentstack.com/tool/manifold-markets-api/#safety) | 90% | none |
+| [PolyOdds AI](https://tradingagentstack.com/tool/polyodds-ai/#safety) | 90% | none |
 | [Kalshi MCP Server (community)](https://tradingagentstack.com/tool/kalshi-mcp-server-community/#safety) | 85% | none |
 | [Polymarket US API](https://tradingagentstack.com/tool/polymarket-us-api/#safety) | 67% (partial) | withdraw, keys |
 | [Kalshi API](https://tradingagentstack.com/tool/kalshi-api/#safety) | 50% | none |
@@ -308,6 +313,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [Canopii Trust Index](https://tradingagentstack.com/tool/canopii-trust-index/#safety) | 90% | none |
 | [IBKR Paper Trading Account](https://tradingagentstack.com/tool/ibkr-paper-trading-account/#safety) | 90% | none |
 | [Insight](https://tradingagentstack.com/tool/insight/#safety) | 90% | none |
+| [MyPropGuard](https://tradingagentstack.com/tool/mypropguard/#safety) | 90% | none |
 | [TradingView Paper Trading](https://tradingagentstack.com/tool/tradingview-paper-trading/#safety) | 90% | none |
 
 ### VPS & hosting for bots

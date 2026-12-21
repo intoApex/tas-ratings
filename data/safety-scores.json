@@ -5,8 +5,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "TradingAgentStack (tradingagentstack.com)",
-  "generated": "2026-12-18",
-  "count": 204,
+  "generated": "2026-12-21",
+  "count": 210,
   "safety_formula": "https://tradingagentstack.com/safety-score/",
   "safety_model": "One Safety score since 2026-11-01 (the Agent Risk Score v2 is merged in; risk_v2 is a deprecated alias equal to it)",
   "safety_inputs": [
@@ -579,7 +579,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/safe-smart-account/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "zerodev",
@@ -969,7 +969,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/coinbase-agentkit/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "coinbase-wallet-mcp",
@@ -1299,6 +1299,71 @@
    "last_checked": "2026-12-18"
   },
   {
+   "slug": "livecharts-ai",
+   "name": "LiveCharts.AI",
+   "category": "ai_signals",
+   "category_label": "AI signals & research copilots",
+   "safety_score_pct": 90,
+   "points": 90,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 25,
+     "max": 25,
+     "note": "Cannot place real-money orders (listing: research only: AI chart predictions and an AI chart chat on…)",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/livecharts-ai/#safety",
+   "last_checked": "2026-12-21"
+  },
+  {
    "slug": "lunarcrush",
    "name": "LunarCrush",
    "category": "ai_signals",
@@ -1427,6 +1492,71 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/meridian-engine/#safety",
    "last_checked": "2026-12-09"
+  },
+  {
+   "slug": "predictindicators-ai",
+   "name": "PredictIndicators.AI",
+   "category": "ai_signals",
+   "category_label": "AI signals & research copilots",
+   "safety_score_pct": 90,
+   "points": 90,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 25,
+     "max": 25,
+     "note": "Cannot place real-money orders (listing: research only: indicators that draw AI predictions on your…)",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/predictindicators-ai/#safety",
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "prospero-ai",
@@ -2406,6 +2536,71 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/3commas/#safety",
    "last_checked": "2026-12-14"
+  },
+  {
+   "slug": "aberteos",
+   "name": "Aberteos",
+   "category": "ai_bot_platform",
+   "category_label": "AI trading bot platforms",
+   "safety_score_pct": 58,
+   "points": 58,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 0,
+     "max": 25,
+     "note": "Can place live orders with no documented approval step",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 8,
+     "max": 15,
+     "note": "Only limits or read-only modes, no per-order approval",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Paper, demo or testnet mode available",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Can't withdraw or move your funds (you sign or withdrawals stay off)",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Scoped access (scopes, read-only mode, dedicated or separate account)",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/aberteos/#safety",
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "autoview",
@@ -4397,7 +4592,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/tradingagents/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "siebly-exchange-sdks",
@@ -4529,7 +4724,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/virtuals-acp-acp-cli/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "olas-pearl",
@@ -4664,6 +4859,71 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/backtesting-py/#safety",
    "last_checked": "2026-12-14"
+  },
+  {
+   "slug": "mypropedge",
+   "name": "MyPropEdge",
+   "category": "backtest_platform",
+   "category_label": "Backtesting",
+   "safety_score_pct": 90,
+   "points": 90,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 25,
+     "max": 25,
+     "note": "Cannot place real-money orders (listing: backtest/research only for live money: research,…)",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/mypropedge/#safety",
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "vectorbt",
@@ -5722,7 +5982,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/ccxt-mcp-server/#safety",
-   "last_checked": "2026-12-16"
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "longbridge-mcp",
@@ -6116,7 +6376,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/alpaca-mcp-server/#safety",
-   "last_checked": "2026-12-18"
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "aries-mcp-server",
@@ -6248,7 +6508,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/public-local-mcp-server/#safety",
-   "last_checked": "2026-12-18"
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "ninjatrader-mcp",
@@ -9612,7 +9872,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/dexpaprika-mcp/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "massive-formerly-polygon-mcp",
@@ -11048,7 +11308,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/solana-agent-kit/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "bonkbot",
@@ -11377,7 +11637,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/hummingbot/#safety",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "vibe-trading",
@@ -11444,7 +11704,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/vibe-trading/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "freqtrade",
@@ -11509,7 +11769,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/freqtrade/#safety",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "octobot",
@@ -11773,7 +12033,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/lumibot/#safety",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "limitless-exchange",
@@ -11969,6 +12229,71 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/manifold-markets-api/#safety",
    "last_checked": "2026-12-18"
+  },
+  {
+   "slug": "polyodds-ai",
+   "name": "PolyOdds AI",
+   "category": "prediction_market",
+   "category_label": "Prediction market APIs & agents",
+   "safety_score_pct": 90,
+   "points": 90,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 25,
+     "max": 25,
+     "note": "Cannot place real-money orders (listing: research and paper trading only (virtual USDC, a $100,000…)",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/polyodds-ai/#safety",
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "kalshi-mcp-server-community",
@@ -12959,6 +13284,71 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/insight/#safety",
    "last_checked": "2026-12-14"
+  },
+  {
+   "slug": "mypropguard",
+   "name": "MyPropGuard",
+   "category": "risk_tool",
+   "category_label": "Risk, safety & paper trading",
+   "safety_score_pct": 90,
+   "points": 90,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 25,
+     "max": 25,
+     "note": "Cannot place real-money orders (listing: live and demo MT5 accounts (the free trial suggests…)",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/mypropguard/#safety",
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "tradingview-paper-trading",

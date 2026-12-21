@@ -5,7 +5,7 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "TradingAgentStack (tradingagentstack.com)",
-  "generated": "2026-12-18",
+  "generated": "2026-12-21",
   "count": 58,
   "safety_formula": "https://tradingagentstack.com/safety-score/",
   "safety_model": "One Safety score since 2026-11-01 (the Agent Risk Score v2 is merged in; risk_v2 is a deprecated alias equal to it)",
@@ -524,7 +524,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/safe-smart-account/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "zerodev",
@@ -872,7 +872,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/coinbase-agentkit/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "coinbase-wallet-mcp",
@@ -1572,7 +1572,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/virtuals-acp-acp-cli/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "olas-pearl",
@@ -3229,7 +3229,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/solana-agent-kit/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "bonkbot",
