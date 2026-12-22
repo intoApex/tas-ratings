@@ -2,7 +2,7 @@
 
 Open data from [TradingAgentStack](https://tradingagentstack.com). One question drives every score: **if a tool, or an AI agent using it, is wrong, hacked or prompt-injected, how much money can it lose?**
 
-- **210 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
+- **215 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
 - **29 incidents** from official disclosures
 
 Generated 2026-12-21 from the live site. Updated automatically on every site release; do not edit by hand.
@@ -68,6 +68,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 
 | Tool | Safety score | Missing inputs |
 |---|---|---|
+| [Zevrant Forge](https://tradingagentstack.com/tool/zevrant-forge/#safety) | 71% (partial) | withdraw |
 | [Circuit](https://tradingagentstack.com/tool/circuit/#safety) | 70% | none |
 | [Binance Agentic Wallet](https://tradingagentstack.com/tool/binance-agentic-wallet/#safety) | 65% | none |
 | [Mangrove](https://tradingagentstack.com/tool/mangrove/#safety) | 63% | none |
@@ -244,6 +245,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [Massive (formerly Polygon) MCP](https://tradingagentstack.com/tool/massive-formerly-polygon-mcp/#safety) | 100% | none |
 | [Pulse Verity](https://tradingagentstack.com/tool/pulse-verity/#safety) | 100% | none |
 | [SiftingIO MCP](https://tradingagentstack.com/tool/siftingio-mcp/#safety) | 100% | none |
+| [AI K-Stock Data](https://tradingagentstack.com/tool/ai-k-stock-data/#safety) | 90% | none |
 | [Bitcoin.com Explorer API and MCP](https://tradingagentstack.com/tool/bitcoin-com-explorer-api-and-mcp/#safety) | 90% | none |
 | [DEBYKO MCP](https://tradingagentstack.com/tool/debyko-mcp/#safety) | 90% | none |
 | [Lava MCP (A-share news heat)](https://tradingagentstack.com/tool/lava-mcp-a-share-news-heat/#safety) | 90% | none |
@@ -252,6 +254,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [Pyth Pro MCP Server](https://tradingagentstack.com/tool/pyth-pro-mcp-server/#safety) | 90% | none |
 | [Redstone MCP](https://tradingagentstack.com/tool/redstone-mcp/#safety) | 90% | none |
 | [Reslyce Flow MCP](https://tradingagentstack.com/tool/reslyce-flow-mcp/#safety) | 90% | none |
+| [SleuthXBT](https://tradingagentstack.com/tool/sleuthxbt/#safety) | 90% | none |
 | [Stock Analysis by ValuEdge](https://tradingagentstack.com/tool/stock-analysis-by-valuedge/#safety) | 90% | none |
 | [TickerLayer](https://tradingagentstack.com/tool/tickerlayer/#safety) | 90% | none |
 | [TradingView MCP Server](https://tradingagentstack.com/tool/tradingview-mcp-server/#safety) | 90% | none |
@@ -261,10 +264,12 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 
 | Tool | Safety score | Missing inputs |
 |---|---|---|
+| [Lanova](https://tradingagentstack.com/tool/lanova/#safety) | 90% | none |
 | [Bitpont Bot](https://tradingagentstack.com/tool/bitpont-bot/#safety) | 85% | none |
 | [Hashlock Markets](https://tradingagentstack.com/tool/hashlock-markets/#safety) | 85% | none |
 | [Craic Hub Exchange](https://tradingagentstack.com/tool/craic-hub-exchange/#safety) | 80% | none |
 | [1inch Swap API](https://tradingagentstack.com/tool/1inch-swap-api/#safety) | 71% (partial) | paper |
+| [HelmSwap](https://tradingagentstack.com/tool/helmswap/#safety) | 60% | none |
 | [0x Swap API](https://tradingagentstack.com/tool/0x-swap-api/#safety) | 41% (partial) | paper |
 | [Jupiter API](https://tradingagentstack.com/tool/jupiter-api/#safety) | 41% (partial) | paper |
 | [Solana Agent Kit](https://tradingagentstack.com/tool/solana-agent-kit/#safety) | 35% | none |

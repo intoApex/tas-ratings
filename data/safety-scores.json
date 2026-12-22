@@ -6,7 +6,7 @@
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "TradingAgentStack (tradingagentstack.com)",
   "generated": "2026-12-21",
-  "count": 210,
+  "count": 215,
   "safety_formula": "https://tradingagentstack.com/safety-score/",
   "safety_model": "One Safety score since 2026-11-01 (the Agent Risk Score v2 is merged in; risk_v2 is a deprecated alias equal to it)",
   "safety_inputs": [
@@ -1752,6 +1752,73 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/nansen/#safety",
    "last_checked": "2026-12-14"
+  },
+  {
+   "slug": "zevrant-forge",
+   "name": "Zevrant Forge",
+   "category": "ai_trading_agent",
+   "category_label": "AI trading agents",
+   "safety_score_pct": 71,
+   "points": 60,
+   "max": 85,
+   "partial": true,
+   "missing_inputs": [
+    "withdraw"
+   ],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 10,
+     "max": 25,
+     "note": "Optional: Proposal mode waits for your approval of each trade (no answer means nothing is placed), but Auto mode trades within your limits without asking (official docs)",
+     "source": "https://www.zevrant.com/safety/"
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Approval/confirmation step documented",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Setup ends with a test on your Alpaca practice (paper) account, and you choose whether the agent trades the practice or the real account (official docs)",
+     "source": "https://www.zevrant.com/"
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": null,
+     "max": 15,
+     "note": "Missing: not documented",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Zevrant never asks for, sees or stores your keys or logins: you create the Alpaca API keys and type them into your own Claude account, and Alpaca holds the money (official docs)",
+     "source": "https://www.zevrant.com/terms/"
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/zevrant-forge/#safety",
+   "last_checked": "2026-12-22"
   },
   {
    "slug": "circuit",
@@ -10070,6 +10137,71 @@
    "last_checked": "2026-12-14"
   },
   {
+   "slug": "ai-k-stock-data",
+   "name": "AI K-Stock Data",
+   "category": "data_mcp",
+   "category_label": "Market data MCP servers",
+   "safety_score_pct": 90,
+   "points": 90,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 25,
+     "max": 25,
+     "note": "Cannot place real-money orders (listing: data only)",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/ai-k-stock-data/#safety",
+   "last_checked": "2026-12-22"
+  },
+  {
    "slug": "bitcoin-com-explorer-api-and-mcp",
    "name": "Bitcoin.com Explorer API and MCP",
    "category": "data_mcp",
@@ -10590,6 +10722,71 @@
    "last_checked": "2026-12-09"
   },
   {
+   "slug": "sleuthxbt",
+   "name": "SleuthXBT",
+   "category": "data_mcp",
+   "category_label": "Market data MCP servers",
+   "safety_score_pct": 90,
+   "points": 90,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 25,
+     "max": 25,
+     "note": "Cannot place real-money orders (listing: data only)",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/sleuthxbt/#safety",
+   "last_checked": "2026-12-22"
+  },
+  {
    "slug": "stock-analysis-by-valuedge",
    "name": "Stock Analysis by ValuEdge",
    "category": "data_mcp",
@@ -10848,6 +11045,71 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/xrpl-to-api-and-mcp/#safety",
    "last_checked": "2026-12-07"
+  },
+  {
+   "slug": "lanova",
+   "name": "Lanova",
+   "category": "defi_agent",
+   "category_label": "On-chain & DeFi trading agents",
+   "safety_score_pct": 90,
+   "points": 90,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 25,
+     "max": 25,
+     "note": "Any transaction a Lanova tool prepares is signed by you in your own wallet; Lanova never trades for you (official docs)",
+     "source": "https://lanovacrypto.com/terms/"
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Approval/confirmation step documented",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Trading bots run in a paper-trading arena with simulated results (official docs)",
+     "source": "https://lanovacrypto.com/about/"
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Nothing moves without a transaction you sign in your own wallet (official docs)",
+     "source": "https://lanovacrypto.com/terms/"
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Non-custodial: Lanova never holds your funds, wallet or private keys (official docs)",
+     "source": "https://lanovacrypto.com/terms/"
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/lanova/#safety",
+   "last_checked": "2026-12-22"
   },
   {
    "slug": "bitpont-bot",
@@ -11110,6 +11372,71 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/1inch-swap-api/#safety",
    "last_checked": "2026-12-07"
+  },
+  {
+   "slug": "helmswap",
+   "name": "HelmSwap",
+   "category": "defi_agent",
+   "category_label": "On-chain & DeFi trading agents",
+   "safety_score_pct": 60,
+   "points": 60,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 10,
+     "max": 25,
+     "note": "Optional: market swaps are signed in your own wallet each time, but Instant Trade, Telegram one-tap and server-run limit orders fill without asking, within limits you approved (official docs)",
+     "source": "https://helmswap.com/about"
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "The restricted signer can only sign swaps that pay back into your own wallet, enforced by the wallet's own rules, plus per-trade and daily dollar limits on HelmSwap's server; Solana keeper approvals are capped at the order amount (official docs)",
+     "source": "https://helmswap.com/about"
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 10,
+     "max": 15,
+     "note": "Every quote shows the fee and the minimum you would receive before you sign (official docs)",
+     "source": "https://helmswap.com/terms"
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 10,
+     "max": 15,
+     "note": "The restricted signer cannot withdraw, export or transfer elsewhere, but a Solana keeper's token-delegate approval could move up to the approved amount if the keeper key were compromised (you cancel by revoking it) (official docs)",
+     "source": "https://helmswap.com/limits"
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 5,
+     "max": 10,
+     "note": "Mixed: your email wallet's keys are kept by an embedded-wallet provider in an account only you own, but HelmSwap's service holds a restricted delegated signer and a keeper key for the features you turn on (official docs)",
+     "source": "https://helmswap.com/about"
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/helmswap/#safety",
+   "last_checked": "2026-12-22"
   },
   {
    "slug": "0x-swap-api",
