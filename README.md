@@ -170,9 +170,9 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [cTrader AI Agent Connect (MCP)](https://tradingagentstack.com/tool/ctrader-ai-agent-connect-mcp/#safety) | 71% (partial) | withdraw |
 | [Alpaca MCP Server](https://tradingagentstack.com/tool/alpaca-mcp-server/#safety) | 68% | none |
 | [Aries MCP Server](https://tradingagentstack.com/tool/aries-mcp-server/#safety) | 68% | none |
-| [Public Local MCP Server](https://tradingagentstack.com/tool/public-local-mcp-server/#safety) | 62% (partial) | withdraw |
 | [NinjaTrader MCP](https://tradingagentstack.com/tool/ninjatrader-mcp/#safety) | 58% | none |
 | [moomoo MCP](https://tradingagentstack.com/tool/moomoo-mcp/#safety) | 58% | none |
+| [Public Local MCP Server](https://tradingagentstack.com/tool/public-local-mcp-server/#safety) | 54% (partial) | paper, withdraw |
 | [Tradier MCP Server](https://tradingagentstack.com/tool/tradier-mcp-server/#safety) | 50% | none |
 | [Public Hosted MCP Server](https://tradingagentstack.com/tool/public-hosted-mcp-server/#safety) | 43% | none |
 | [B2Trader MCP (B2PRIME)](https://tradingagentstack.com/tool/b2trader-mcp-b2prime/#safety) | 40% (partial) | paper, withdraw |

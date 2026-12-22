@@ -6511,73 +6511,6 @@
    "last_checked": "2026-12-18"
   },
   {
-   "slug": "public-local-mcp-server",
-   "name": "Public Local MCP Server",
-   "category": "broker_mcp",
-   "category_label": "Broker MCP servers",
-   "safety_score_pct": 62,
-   "points": 53,
-   "max": 85,
-   "partial": true,
-   "missing_inputs": [
-    "withdraw"
-   ],
-   "inputs": {
-    "unattended": {
-     "label": "Human approval",
-     "points": 0,
-     "max": 25,
-     "note": "Can place live orders with no documented approval step",
-     "source": null
-    },
-    "approval": {
-     "label": "Guardrails outside the agent",
-     "points": 8,
-     "max": 15,
-     "note": "Only limits or read-only modes, no per-order approval",
-     "source": null
-    },
-    "paper": {
-     "label": "Test before real money",
-     "points": 15,
-     "max": 15,
-     "note": "Paper, demo or testnet mode available",
-     "source": null
-    },
-    "withdraw": {
-     "label": "Sending funds out",
-     "points": null,
-     "max": 15,
-     "note": "Missing: not documented",
-     "source": null
-    },
-    "keys": {
-     "label": "Who holds the keys",
-     "points": 10,
-     "max": 10,
-     "note": "Scoped access (scopes, read-only mode, dedicated or separate account)",
-     "source": null
-    },
-    "open": {
-     "label": "Open source or audited",
-     "points": 10,
-     "max": 10,
-     "note": "Open source",
-     "source": null
-    },
-    "record": {
-     "label": "Incident record (last 12 months)",
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": null
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/public-local-mcp-server/#safety",
-   "last_checked": "2026-12-21"
-  },
-  {
    "slug": "ninjatrader-mcp",
    "name": "NinjaTrader MCP",
    "category": "broker_mcp",
@@ -6706,6 +6639,74 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/moomoo-mcp/#safety",
    "last_checked": "2026-12-18"
+  },
+  {
+   "slug": "public-local-mcp-server",
+   "name": "Public Local MCP Server",
+   "category": "broker_mcp",
+   "category_label": "Broker MCP servers",
+   "safety_score_pct": 54,
+   "points": 38,
+   "max": 70,
+   "partial": true,
+   "missing_inputs": [
+    "paper",
+    "withdraw"
+   ],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 0,
+     "max": 25,
+     "note": "Can place live orders with no documented approval step",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 8,
+     "max": 15,
+     "note": "Only limits or read-only modes, no per-order approval",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": null,
+     "max": 15,
+     "note": "Missing: no paper or demo mode documented",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": null,
+     "max": 15,
+     "note": "Missing: not documented",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Scoped access (scopes, read-only mode, dedicated or separate account)",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 10,
+     "max": 10,
+     "note": "Open source",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/public-local-mcp-server/#safety",
+   "last_checked": "2026-12-21"
   },
   {
    "slug": "tradier-mcp-server",
