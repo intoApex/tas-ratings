@@ -2,10 +2,10 @@
 
 Open data from [TradingAgentStack](https://tradingagentstack.com). One question drives every score: **if a tool, or an AI agent using it, is wrong, hacked or prompt-injected, how much money can it lose?**
 
-- **215 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
+- **219 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
 - **29 incidents** from official disclosures
 
-Generated 2026-12-21 from the live site. Updated automatically on every site release; do not edit by hand.
+Generated 2026-12-23 from the live site. Updated automatically on every site release; do not edit by hand.
 
 ## Files
 
@@ -91,6 +91,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [Coinrule](https://tradingagentstack.com/tool/coinrule/#safety) | 58% | none |
 | [Cryptohopper](https://tradingagentstack.com/tool/cryptohopper/#safety) | 58% | none |
 | [Nyria](https://tradingagentstack.com/tool/nyria/#safety) | 58% | none |
+| [QuantPulse AI v2](https://tradingagentstack.com/tool/quantpulse-ai-v2/#safety) | 58% | none |
 | [Tradeture](https://tradingagentstack.com/tool/tradeture/#safety) | 58% | none |
 | [Trend0x](https://tradingagentstack.com/tool/trend0x/#safety) | 58% | none |
 | [Tritonix](https://tradingagentstack.com/tool/tritonix/#safety) | 58% | none |
@@ -147,6 +148,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 
 | Tool | Safety score | Missing inputs |
 |---|---|---|
+| [Tickwire](https://tradingagentstack.com/tool/tickwire/#safety) | 58% | none |
 | [FxSocket](https://tradingagentstack.com/tool/fxsocket/#safety) | 53% | none |
 | [Alpaca Trading API](https://tradingagentstack.com/tool/alpaca-trading-api/#safety) | 50% | none |
 | [Interactive Brokers API](https://tradingagentstack.com/tool/interactive-brokers-api/#safety) | 41% (partial) | withdraw |
@@ -214,6 +216,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [Hyperliquid](https://tradingagentstack.com/tool/hyperliquid/#safety) | 50% | none |
 | [Binance](https://tradingagentstack.com/tool/binance/#safety) | 49% | none |
 | [Markets.xyz](https://tradingagentstack.com/tool/markets-xyz/#safety) | 48% | none |
+| [Phemex AI Agent](https://tradingagentstack.com/tool/phemex-ai-agent/#safety) | 29% (partial) | paper, withdraw |
 | [edgeX](https://tradingagentstack.com/tool/edgex/#safety) | 24% (partial) | paper |
 
 ### Market data APIs
@@ -248,6 +251,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [AI K-Stock Data](https://tradingagentstack.com/tool/ai-k-stock-data/#safety) | 90% | none |
 | [Bitcoin.com Explorer API and MCP](https://tradingagentstack.com/tool/bitcoin-com-explorer-api-and-mcp/#safety) | 90% | none |
 | [DEBYKO MCP](https://tradingagentstack.com/tool/debyko-mcp/#safety) | 90% | none |
+| [HPSILab](https://tradingagentstack.com/tool/hpsilab/#safety) | 90% | none |
 | [Lava MCP (A-share news heat)](https://tradingagentstack.com/tool/lava-mcp-a-share-news-heat/#safety) | 90% | none |
 | [Polycool Polymarket MCP](https://tradingagentstack.com/tool/polycool-polymarket-mcp/#safety) | 90% | none |
 | [PredixLab MCP](https://tradingagentstack.com/tool/predixlab-mcp/#safety) | 90% | none |

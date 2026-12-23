@@ -5,8 +5,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "TradingAgentStack (tradingagentstack.com)",
-  "generated": "2026-12-21",
-  "count": 61,
+  "generated": "2026-12-23",
+  "count": 62,
   "safety_formula": "https://tradingagentstack.com/safety-score/",
   "safety_model": "One Safety score since 2026-11-01 (the Agent Risk Score v2 is merged in; risk_v2 is a deprecated alias equal to it)",
   "safety_inputs": [
@@ -2818,6 +2818,67 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/markets-xyz/#safety",
    "last_checked": "2026-12-07"
+  },
+  {
+   "slug": "phemex-ai-agent",
+   "name": "Phemex AI Agent",
+   "category": "bot_exchange",
+   "category_label": "Exchanges & brokers for bots",
+   "agent_risk_score_pct": 29,
+   "points": 20,
+   "max": 70,
+   "partial": true,
+   "missing_inputs": [
+    "withdraw",
+    "preview"
+   ],
+   "inputs": {
+    "custody": {
+     "points": 10,
+     "max": 10,
+     "note": "Scoped access (scopes, read-only mode, dedicated or separate account)",
+     "source": "https://phemex.com/help-center/what-is-phemex-ai-agent"
+    },
+    "limits": {
+     "points": 0,
+     "max": 15,
+     "note": "No approval or limit option in our listing",
+     "source": "https://phemex.com/help-center/what-is-phemex-ai-agent"
+    },
+    "approval": {
+     "points": 0,
+     "max": 25,
+     "note": "Can place live orders with no documented approval step",
+     "source": "https://phemex.com/help-center/what-is-phemex-ai-agent"
+    },
+    "withdraw": {
+     "points": null,
+     "max": 15,
+     "note": "Missing: not documented",
+     "source": null
+    },
+    "preview": {
+     "points": null,
+     "max": 15,
+     "note": "Missing: no paper or demo mode documented",
+     "source": null
+    },
+    "open": {
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": "https://phemex.com/help-center/what-is-phemex-ai-agent"
+    },
+    "record": {
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": "https://tradingagentstack.com/incidents/"
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/phemex-ai-agent/#safety",
+   "last_checked": "2026-12-18"
   },
   {
    "slug": "edgex",
