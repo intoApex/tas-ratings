@@ -159,7 +159,6 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 
 | Tool | Safety score | Missing inputs |
 |---|---|---|
-| [tastytrade MCP Server](https://tradingagentstack.com/tool/tastytrade-mcp-server/#safety) | 100% | none |
 | [PrimeXBT MCP](https://tradingagentstack.com/tool/primexbt-mcp/#safety) | 90% | none |
 | [eToro MCP Connectors](https://tradingagentstack.com/tool/etoro-mcp-connectors/#safety) | 90% | none |
 | [Webull Cloud MCP Server](https://tradingagentstack.com/tool/webull-cloud-mcp-server/#safety) | 88% (partial) | paper |
@@ -172,6 +171,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [cTrader AI Agent Connect (MCP)](https://tradingagentstack.com/tool/ctrader-ai-agent-connect-mcp/#safety) | 71% (partial) | withdraw |
 | [Alpaca MCP Server](https://tradingagentstack.com/tool/alpaca-mcp-server/#safety) | 68% | none |
 | [Aries MCP Server](https://tradingagentstack.com/tool/aries-mcp-server/#safety) | 68% | none |
+| [tastytrade MCP Server](https://tradingagentstack.com/tool/tastytrade-mcp-server/#safety) | 68% | none |
 | [NinjaTrader MCP](https://tradingagentstack.com/tool/ninjatrader-mcp/#safety) | 58% | none |
 | [moomoo MCP](https://tradingagentstack.com/tool/moomoo-mcp/#safety) | 58% | none |
 | [Public Local MCP Server](https://tradingagentstack.com/tool/public-local-mcp-server/#safety) | 54% (partial) | paper, withdraw |
