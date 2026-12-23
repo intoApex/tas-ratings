@@ -1758,13 +1758,11 @@
    "name": "Zevrant Forge",
    "category": "ai_trading_agent",
    "category_label": "AI trading agents",
-   "safety_score_pct": 71,
-   "points": 60,
-   "max": 85,
-   "partial": true,
-   "missing_inputs": [
-    "withdraw"
-   ],
+   "safety_score_pct": 75,
+   "points": 75,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
    "inputs": {
     "unattended": {
      "label": "Human approval",
@@ -1789,10 +1787,10 @@
     },
     "withdraw": {
      "label": "Sending funds out",
-     "points": null,
+     "points": 15,
      "max": 15,
-     "note": "Missing: not documented",
-     "source": null
+     "note": "The Alpaca Trading API keys the agent uses can't withdraw: Alpaca ended the API's only withdrawal request (crypto) in October 2026, and withdrawals start in its web app. Forge itself has no code to move money (official docs)",
+     "source": "https://docs.alpaca.markets/us/changelog/2026-07-10-crypto-withdrawal-fe07e7d"
     },
     "keys": {
      "label": "Who holds the keys",
@@ -1818,7 +1816,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/zevrant-forge/#safety",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "circuit",
@@ -2537,7 +2535,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/traderspost/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "3commas",
@@ -2862,7 +2860,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/cryptohopper/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "nyria",
@@ -2928,71 +2926,6 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/nyria/#safety",
    "last_checked": "2026-12-14"
-  },
-  {
-   "slug": "quantpulse-ai-v2",
-   "name": "QuantPulse AI v2",
-   "category": "ai_bot_platform",
-   "category_label": "AI trading bot platforms",
-   "safety_score_pct": 58,
-   "points": 58,
-   "max": 100,
-   "partial": false,
-   "missing_inputs": [],
-   "inputs": {
-    "unattended": {
-     "label": "Human approval",
-     "points": 0,
-     "max": 25,
-     "note": "Can place live orders with no documented approval step",
-     "source": null
-    },
-    "approval": {
-     "label": "Guardrails outside the agent",
-     "points": 8,
-     "max": 15,
-     "note": "Only limits or read-only modes, no per-order approval",
-     "source": null
-    },
-    "paper": {
-     "label": "Test before real money",
-     "points": 15,
-     "max": 15,
-     "note": "Paper, demo or testnet mode available",
-     "source": null
-    },
-    "withdraw": {
-     "label": "Sending funds out",
-     "points": 15,
-     "max": 15,
-     "note": "Can't withdraw or move your funds (you sign or withdrawals stay off)",
-     "source": null
-    },
-    "keys": {
-     "label": "Who holds the keys",
-     "points": 10,
-     "max": 10,
-     "note": "Scoped access (scopes, read-only mode, dedicated or separate account)",
-     "source": null
-    },
-    "open": {
-     "label": "Open source or audited",
-     "points": 0,
-     "max": 10,
-     "note": "No public source code in our listing",
-     "source": null
-    },
-    "record": {
-     "label": "Incident record (last 12 months)",
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": null
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/quantpulse-ai-v2/#safety",
-   "last_checked": "2026-12-22"
   },
   {
    "slug": "tradeture",
@@ -3123,6 +3056,71 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/trend0x/#safety",
    "last_checked": "2026-12-07"
+  },
+  {
+   "slug": "tridrift",
+   "name": "Tridrift",
+   "category": "ai_bot_platform",
+   "category_label": "AI trading bot platforms",
+   "safety_score_pct": 58,
+   "points": 58,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 0,
+     "max": 25,
+     "note": "Can place live orders with no documented approval step",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 8,
+     "max": 15,
+     "note": "Only limits or read-only modes, no per-order approval",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Paper, demo or testnet mode available",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Can't withdraw or move your funds (you sign or withdrawals stay off)",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Scoped access (scopes, read-only mode, dedicated or separate account)",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/tridrift/#safety",
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "tritonix",
@@ -3650,7 +3648,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/wundertrading/#safety",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "deskbot-for-topstepx",
@@ -6114,7 +6112,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/tradestation-mcp/#safety",
-   "last_checked": "2026-12-18"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "ccxt-mcp-server",
@@ -7167,7 +7165,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/darwinex-zero/#safety",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "algo-trader-tools",
@@ -7434,7 +7432,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/zulutrade/#safety",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "mql5-signals",
@@ -7499,7 +7497,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/mql5-signals/#safety",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "collective2",
@@ -7566,7 +7564,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/collective2/#safety",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "bitget-copy-trading",
@@ -7634,7 +7632,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bitget-copy-trading/#safety",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "bitget",
@@ -7699,7 +7697,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bitget/#safety",
-   "last_checked": "2026-12-16"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "bybit",
@@ -8219,7 +8217,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/veranta-mcp-formerly-avantis/#safety",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "dydx",
@@ -9881,6 +9879,71 @@
    "last_checked": "2026-12-14"
   },
   {
+   "slug": "ai-k-stock-data",
+   "name": "AI K-Stock Data",
+   "category": "data_mcp",
+   "category_label": "Market data MCP servers",
+   "safety_score_pct": 100,
+   "points": 100,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 25,
+     "max": 25,
+     "note": "Cannot place real-money orders (listing: data only)",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 10,
+     "max": 10,
+     "note": "Open source",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/ai-k-stock-data/#safety",
+   "last_checked": "2026-12-23"
+  },
+  {
    "slug": "alpha-vantage-mcp",
    "name": "Alpha Vantage MCP",
    "category": "data_mcp",
@@ -10334,71 +10397,6 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/siftingio-mcp/#safety",
    "last_checked": "2026-12-14"
-  },
-  {
-   "slug": "ai-k-stock-data",
-   "name": "AI K-Stock Data",
-   "category": "data_mcp",
-   "category_label": "Market data MCP servers",
-   "safety_score_pct": 90,
-   "points": 90,
-   "max": 100,
-   "partial": false,
-   "missing_inputs": [],
-   "inputs": {
-    "unattended": {
-     "label": "Human approval",
-     "points": 25,
-     "max": 25,
-     "note": "Cannot place real-money orders (listing: data only)",
-     "source": null
-    },
-    "approval": {
-     "label": "Guardrails outside the agent",
-     "points": 15,
-     "max": 15,
-     "note": "Not applicable: no real-money orders",
-     "source": null
-    },
-    "paper": {
-     "label": "Test before real money",
-     "points": 15,
-     "max": 15,
-     "note": "Not applicable: no real-money orders",
-     "source": null
-    },
-    "withdraw": {
-     "label": "Sending funds out",
-     "points": 15,
-     "max": 15,
-     "note": "Not applicable: no real-money orders",
-     "source": null
-    },
-    "keys": {
-     "label": "Who holds the keys",
-     "points": 10,
-     "max": 10,
-     "note": "Not applicable: no real-money orders",
-     "source": null
-    },
-    "open": {
-     "label": "Open source or audited",
-     "points": 0,
-     "max": 10,
-     "note": "No public source code in our listing",
-     "source": null
-    },
-    "record": {
-     "label": "Incident record (last 12 months)",
-     "points": 10,
-     "max": 10,
-     "note": "No incident naming this tool in our incident tracker in the last 12 months",
-     "source": null
-    }
-   },
-   "incidents": [],
-   "page": "https://tradingagentstack.com/tool/ai-k-stock-data/#safety",
-   "last_checked": "2026-12-22"
   },
   {
    "slug": "bitcoin-com-explorer-api-and-mcp",
@@ -12228,7 +12226,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/hummingbot/#safety",
-   "last_checked": "2026-12-21"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "vibe-trading",
@@ -12295,7 +12293,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/vibe-trading/#safety",
-   "last_checked": "2026-12-21"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "freqtrade",
@@ -12360,7 +12358,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/freqtrade/#safety",
-   "last_checked": "2026-12-21"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "octobot",
@@ -12425,7 +12423,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/octobot/#safety",
-   "last_checked": "2026-12-16"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "superalgos",
@@ -12490,7 +12488,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/superalgos/#safety",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "jesse",
@@ -12557,7 +12555,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/jesse/#safety",
-   "last_checked": "2026-12-16"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "lumibot",
@@ -12624,7 +12622,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/lumibot/#safety",
-   "last_checked": "2026-12-21"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "limitless-exchange",
@@ -14069,7 +14067,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/aws-lightsail/#safety",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "chocoping",
@@ -14134,7 +14132,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/chocoping/#safety",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "digitalocean-droplets",
@@ -14199,7 +14197,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/digitalocean-droplets/#safety",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "forexvps-net",
@@ -14264,7 +14262,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/forexvps-net/#safety",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "hetzner-cloud",
@@ -14329,7 +14327,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/hetzner-cloud/#safety",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "quantvps",
@@ -14394,7 +14392,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/quantvps/#safety",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "vultr",
@@ -14459,7 +14457,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/vultr/#safety",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-23"
   }
  ]
 }

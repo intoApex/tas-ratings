@@ -68,7 +68,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 
 | Tool | Safety score | Missing inputs |
 |---|---|---|
-| [Zevrant Forge](https://tradingagentstack.com/tool/zevrant-forge/#safety) | 71% (partial) | withdraw |
+| [Zevrant Forge](https://tradingagentstack.com/tool/zevrant-forge/#safety) | 75% | none |
 | [Circuit](https://tradingagentstack.com/tool/circuit/#safety) | 70% | none |
 | [Binance Agentic Wallet](https://tradingagentstack.com/tool/binance-agentic-wallet/#safety) | 65% | none |
 | [Mangrove](https://tradingagentstack.com/tool/mangrove/#safety) | 63% | none |
@@ -91,9 +91,9 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [Coinrule](https://tradingagentstack.com/tool/coinrule/#safety) | 58% | none |
 | [Cryptohopper](https://tradingagentstack.com/tool/cryptohopper/#safety) | 58% | none |
 | [Nyria](https://tradingagentstack.com/tool/nyria/#safety) | 58% | none |
-| [QuantPulse AI v2](https://tradingagentstack.com/tool/quantpulse-ai-v2/#safety) | 58% | none |
 | [Tradeture](https://tradingagentstack.com/tool/tradeture/#safety) | 58% | none |
 | [Trend0x](https://tradingagentstack.com/tool/trend0x/#safety) | 58% | none |
+| [Tridrift](https://tradingagentstack.com/tool/tridrift/#safety) | 58% | none |
 | [Tritonix](https://tradingagentstack.com/tool/tritonix/#safety) | 58% | none |
 | [Amaltash](https://tradingagentstack.com/tool/amaltash/#safety) | 53% (partial) | keys |
 | [Nova Trading App](https://tradingagentstack.com/tool/nova-trading-app/#safety) | 53% (partial) | keys |
@@ -241,6 +241,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 
 | Tool | Safety score | Missing inputs |
 |---|---|---|
+| [AI K-Stock Data](https://tradingagentstack.com/tool/ai-k-stock-data/#safety) | 100% | none |
 | [Alpha Vantage MCP](https://tradingagentstack.com/tool/alpha-vantage-mcp/#safety) | 100% | none |
 | [CryptoQuant MCP Server](https://tradingagentstack.com/tool/cryptoquant-mcp-server/#safety) | 100% | none |
 | [Databento MCP servers (dbn-go)](https://tradingagentstack.com/tool/databento-mcp-servers-dbn-go/#safety) | 100% | none |
@@ -248,7 +249,6 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [Massive (formerly Polygon) MCP](https://tradingagentstack.com/tool/massive-formerly-polygon-mcp/#safety) | 100% | none |
 | [Pulse Verity](https://tradingagentstack.com/tool/pulse-verity/#safety) | 100% | none |
 | [SiftingIO MCP](https://tradingagentstack.com/tool/siftingio-mcp/#safety) | 100% | none |
-| [AI K-Stock Data](https://tradingagentstack.com/tool/ai-k-stock-data/#safety) | 90% | none |
 | [Bitcoin.com Explorer API and MCP](https://tradingagentstack.com/tool/bitcoin-com-explorer-api-and-mcp/#safety) | 90% | none |
 | [DEBYKO MCP](https://tradingagentstack.com/tool/debyko-mcp/#safety) | 90% | none |
 | [HPSILab](https://tradingagentstack.com/tool/hpsilab/#safety) | 90% | none |

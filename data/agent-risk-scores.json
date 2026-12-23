@@ -939,13 +939,11 @@
    "name": "Zevrant Forge",
    "category": "ai_trading_agent",
    "category_label": "AI trading agents",
-   "agent_risk_score_pct": 71,
-   "points": 60,
-   "max": 85,
-   "partial": true,
-   "missing_inputs": [
-    "withdraw"
-   ],
+   "agent_risk_score_pct": 75,
+   "points": 75,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
    "inputs": {
     "custody": {
      "points": 10,
@@ -966,10 +964,10 @@
      "source": "https://www.zevrant.com/safety/"
     },
     "withdraw": {
-     "points": null,
+     "points": 15,
      "max": 15,
-     "note": "Missing: not documented",
-     "source": null
+     "note": "The Alpaca Trading API keys the agent uses can't withdraw: Alpaca ended the API's only withdrawal request (crypto) in October 2026, and withdrawals start in its web app. Forge itself has no code to move money (official docs)",
+     "source": "https://docs.alpaca.markets/us/changelog/2026-07-10-crypto-withdrawal-fe07e7d"
     },
     "preview": {
      "points": 15,
@@ -992,7 +990,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/zevrant-forge/#safety",
-   "last_checked": "2026-12-22"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "circuit",
@@ -1752,7 +1750,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bitget/#safety",
-   "last_checked": "2026-12-16"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "bybit",
@@ -2216,7 +2214,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/veranta-mcp-formerly-avantis/#safety",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-23"
   },
   {
    "slug": "dydx",
