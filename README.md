@@ -2,7 +2,7 @@
 
 Open data from [TradingAgentStack](https://tradingagentstack.com). One question drives every score: **if a tool, or an AI agent using it, is wrong, hacked or prompt-injected, how much money can it lose?**
 
-- **219 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
+- **220 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
 - **29 incidents** from official disclosures
 
 Generated 2026-12-23 from the live site. Updated automatically on every site release; do not edit by hand.
@@ -263,6 +263,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [TickerLayer](https://tradingagentstack.com/tool/tickerlayer/#safety) | 90% | none |
 | [TradingView MCP Server](https://tradingagentstack.com/tool/tradingview-mcp-server/#safety) | 90% | none |
 | [XRPL.to API and MCP](https://tradingagentstack.com/tool/xrpl-to-api-and-mcp/#safety) | 90% | none |
+| [PNL](https://tradingagentstack.com/tool/pnl/#safety) | 60% | none |
 
 ### On-chain & DeFi trading agents
 

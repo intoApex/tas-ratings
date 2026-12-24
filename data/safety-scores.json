@@ -6,7 +6,7 @@
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "TradingAgentStack (tradingagentstack.com)",
   "generated": "2026-12-23",
-  "count": 219,
+  "count": 220,
   "safety_formula": "https://tradingagentstack.com/safety-score/",
   "safety_model": "One Safety score since 2026-11-01 (the Agent Risk Score v2 is merged in; risk_v2 is a deprecated alias equal to it)",
   "safety_inputs": [
@@ -11307,6 +11307,71 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/xrpl-to-api-and-mcp/#safety",
    "last_checked": "2026-12-07"
+  },
+  {
+   "slug": "pnl",
+   "name": "PNL",
+   "category": "data_mcp",
+   "category_label": "Market data MCP servers",
+   "safety_score_pct": 60,
+   "points": 60,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 10,
+     "max": 25,
+     "note": "Approval optional: PNL's agents page says 'Choose who signs: Your agent's own signer, or you, in the terminal'. With the agent's own signer, no person sees the order",
+     "source": "https://pnl.social/agents"
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "The approval option is your signature: the trade tools only prepare a swap or an order, and a PNL key can't sign one. No size, daily or loss caps are documented (official docs)",
+     "source": "https://github.com/0motionguy/pnl-trader-kit#data-tools"
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 0,
+     "max": 15,
+     "note": "No paper or test mode: the trade tools prepare real Solana swaps and Hyperliquid orders (official docs)",
+     "source": "https://github.com/0motionguy/pnl-trader-kit#data-tools"
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "PNL can't move funds: its terms say a key 'can never pay, sign or withdraw', and it holds no deposits. An agent that holds your wallet's own key can (official docs)",
+     "source": "https://pnl.social/terms"
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "A PNL key only reads. Trades are signed by your own wallet, whose key PNL never receives (official docs)",
+     "source": "https://pnl.social/terms"
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/pnl/#safety",
+   "last_checked": "2026-12-24"
   },
   {
    "slug": "lanova",
