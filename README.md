@@ -2,7 +2,7 @@
 
 Open data from [TradingAgentStack](https://tradingagentstack.com). One question drives every score: **if a tool, or an AI agent using it, is wrong, hacked or prompt-injected, how much money can it lose?**
 
-- **220 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
+- **221 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
 - **29 incidents** from official disclosures
 
 Generated 2026-12-23 from the live site. Updated automatically on every site release; do not edit by hand.
@@ -292,6 +292,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [Freqtrade](https://tradingagentstack.com/tool/freqtrade/#safety) | 60% | none |
 | [OctoBot](https://tradingagentstack.com/tool/octobot/#safety) | 60% | none |
 | [Superalgos](https://tradingagentstack.com/tool/superalgos/#safety) | 60% | none |
+| [Monte](https://tradingagentstack.com/tool/monte/#safety) | 57% (partial) | withdraw, keys |
 | [Jesse](https://tradingagentstack.com/tool/jesse/#safety) | 53% (partial) | withdraw |
 | [LumiBot](https://tradingagentstack.com/tool/lumibot/#safety) | 53% (partial) | withdraw |
 

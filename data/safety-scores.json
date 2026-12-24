@@ -6,7 +6,7 @@
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "TradingAgentStack (tradingagentstack.com)",
   "generated": "2026-12-23",
-  "count": 220,
+  "count": 221,
   "safety_formula": "https://tradingagentstack.com/safety-score/",
   "safety_model": "One Safety score since 2026-11-01 (the Agent Risk Score v2 is merged in; risk_v2 is a deprecated alias equal to it)",
   "safety_inputs": [
@@ -12554,6 +12554,74 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/superalgos/#safety",
    "last_checked": "2026-12-23"
+  },
+  {
+   "slug": "monte",
+   "name": "Monte",
+   "category": "open_source_bot",
+   "category_label": "Open-source trading bots",
+   "safety_score_pct": 57,
+   "points": 43,
+   "max": 75,
+   "partial": true,
+   "missing_inputs": [
+    "withdraw",
+    "keys"
+   ],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 0,
+     "max": 25,
+     "note": "No per-order approval: a live run loads as Stopped and sends nothing until an operator switches it to Normal in LiveViewer; from then on it places orders by itself",
+     "source": "https://github.com/monad-xyz/monte/blob/main/docs/operations/live-strategies.md"
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 8,
+     "max": 15,
+     "note": "Limits you set in the bot's own config, not enforced by the exchange: position limits, how far an order may sit from the reference price, and a loss limit that stops trading (official docs)",
+     "source": "https://github.com/monad-xyz/monte/blob/main/docs/reference/config-schema.md"
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Shadow mode and live simulation run on live prices without sending orders, and many venues have a testnet setting (official docs)",
+     "source": "https://github.com/monad-xyz/monte/blob/main/docs/operations/live-strategies.md"
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": null,
+     "max": 15,
+     "note": "Not scored, it depends on the venue: its docs use keys that can trade but not withdraw on Hyperliquid and Lighter, say nothing about withdrawal rights on Binance, OKX or Bybit keys, and need the wallet's own private key on Crystal and Uniswap (official docs)",
+     "source": "https://github.com/monad-xyz/monte/blob/main/docs/venues/order-entry/hyperliquid.md"
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": null,
+     "max": 10,
+     "note": "Not scored, it depends on the venue: a separate trading key on Hyperliquid and Lighter, the wallet's own private key on Crystal and Uniswap (official docs)",
+     "source": "https://github.com/monad-xyz/monte/blob/main/docs/venues/order-entry/univ3.md"
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 10,
+     "max": 10,
+     "note": "Open source",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/monte/#safety",
+   "last_checked": "2026-12-24"
   },
   {
    "slug": "jesse",
