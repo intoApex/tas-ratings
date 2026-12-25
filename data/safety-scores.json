@@ -5,7 +5,7 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "TradingAgentStack (tradingagentstack.com)",
-  "generated": "2026-12-23",
+  "generated": "2026-12-25",
   "count": 221,
   "safety_formula": "https://tradingagentstack.com/safety-score/",
   "safety_model": "One Safety score since 2026-11-01 (the Agent Risk Score v2 is merged in; risk_v2 is a deprecated alias equal to it)",
@@ -6092,8 +6092,8 @@
      "label": "Who holds the keys",
      "points": 10,
      "max": 10,
-     "note": "Per-account opt-in capability tiers (market, trading, funds, implicitWrites) that a conversation cannot change, plus symbol allowlists (official docs)",
-     "source": "https://github.com/ccxt/ccxt/tree/master/mcp"
+     "note": "Scoped access (scopes, read-only mode, dedicated or separate account)",
+     "source": null
     },
     "open": {
      "label": "Open source or audited",
@@ -6112,7 +6112,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/ccxt-mcp-server/#safety",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-25"
   },
   {
    "slug": "longbridge-mcp",
@@ -6506,7 +6506,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/alpaca-mcp-server/#safety",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-25"
   },
   {
    "slug": "aries-mcp-server",
@@ -6834,7 +6834,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/public-local-mcp-server/#safety",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-25"
   },
   {
    "slug": "tradier-mcp-server",
