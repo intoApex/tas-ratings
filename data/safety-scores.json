@@ -11330,7 +11330,7 @@
      "label": "Guardrails outside the agent",
      "points": 15,
      "max": 15,
-     "note": "The approval option is your signature: the trade tools only prepare a swap or an order, and a PNL key can't sign one. No size, daily or loss caps are documented (official docs)",
+     "note": "The approval option is your signature: the trade tools only prepare a swap or an order, and a PNL key can't sign one. No size, daily or loss caps are documented for an agent's orders (official docs)",
      "source": "https://github.com/0motionguy/pnl-trader-kit#data-tools"
     },
     "paper": {
@@ -11371,7 +11371,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/pnl/#safety",
-   "last_checked": "2026-12-24"
+   "last_checked": "2026-12-25"
   },
   {
    "slug": "lanova",
