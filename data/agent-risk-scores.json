@@ -5,7 +5,7 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "TradingAgentStack (tradingagentstack.com)",
-  "generated": "2026-12-25",
+  "generated": "2026-12-28",
   "count": 62,
   "safety_formula": "https://tradingagentstack.com/safety-score/",
   "safety_model": "One Safety score since 2026-11-01 (the Agent Risk Score v2 is merged in; risk_v2 is a deprecated alias equal to it)",
@@ -292,7 +292,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/lightning-agent-tools/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "coinbase-agentic-wallet",
@@ -466,7 +466,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/gloam/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "safe-smart-account",
@@ -1164,7 +1164,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/mangrove/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "farao-orus",
@@ -1340,7 +1340,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bitget-wallet-skill/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "rxn",
@@ -1808,7 +1808,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bybit/#safety",
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "kraken",
@@ -1924,7 +1924,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/okx/#safety",
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "coinbase-advanced",

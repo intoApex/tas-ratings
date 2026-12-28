@@ -5,8 +5,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "TradingAgentStack (tradingagentstack.com)",
-  "generated": "2026-12-25",
-  "count": 221,
+  "generated": "2026-12-28",
+  "count": 222,
   "safety_formula": "https://tradingagentstack.com/safety-score/",
   "safety_model": "One Safety score since 2026-11-01 (the Agent Risk Score v2 is merged in; risk_v2 is a deprecated alias equal to it)",
   "safety_inputs": [
@@ -319,7 +319,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/lightning-agent-tools/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "coinbase-agentic-wallet",
@@ -514,7 +514,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/gloam/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "safe-smart-account",
@@ -2011,7 +2011,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/mangrove/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "farao-orus",
@@ -2208,7 +2208,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bitget-wallet-skill/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "rxn",
@@ -4988,7 +4988,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/backtesting-py/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "mypropedge",
@@ -5118,7 +5118,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/vectorbt/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "vesper",
@@ -5316,7 +5316,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/nautilustrader/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "tactfolio",
@@ -6112,7 +6112,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/ccxt-mcp-server/#safety",
-   "last_checked": "2026-12-25"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "longbridge-mcp",
@@ -6177,7 +6177,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/longbridge-mcp/#safety",
-   "last_checked": "2026-12-18"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "axi-mcp-mt5",
@@ -6506,7 +6506,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/alpaca-mcp-server/#safety",
-   "last_checked": "2026-12-25"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "aries-mcp-server",
@@ -6636,7 +6636,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/tastytrade-mcp-server/#safety",
-   "last_checked": "2026-12-23"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "ninjatrader-mcp",
@@ -6834,7 +6834,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/public-local-mcp-server/#safety",
-   "last_checked": "2026-12-25"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "tradier-mcp-server",
@@ -7762,7 +7762,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/bybit/#safety",
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "kraken",
@@ -7892,7 +7892,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/okx/#safety",
-   "last_checked": "2026-12-13"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "coinbase-advanced",
@@ -9161,7 +9161,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/yfinance/#safety",
-   "last_checked": "2026-12-16"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "alpha-vantage-api",
@@ -10006,7 +10006,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/alpha-vantage-mcp/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "cryptoquant-mcp-server",
@@ -10071,7 +10071,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/cryptoquant-mcp-server/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "databento-mcp-servers-dbn-go",
@@ -10136,7 +10136,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/databento-mcp-servers-dbn-go/#safety",
-   "last_checked": "2026-12-14"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "dexpaprika-mcp",
@@ -10331,7 +10331,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/pulse-verity/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "siftingio-mcp",
@@ -11111,7 +11111,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/stock-analysis-by-valuedge/#safety",
-   "last_checked": "2026-12-09"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "tickerlayer",
@@ -11242,6 +11242,71 @@
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/tradingview-mcp-server/#safety",
    "last_checked": "2026-12-14"
+  },
+  {
+   "slug": "us-stock-sense",
+   "name": "US Stock Sense",
+   "category": "data_mcp",
+   "category_label": "Market data MCP servers",
+   "safety_score_pct": 90,
+   "points": 90,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 25,
+     "max": 25,
+     "note": "Cannot place real-money orders (listing: data only (research)",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/us-stock-sense/#safety",
+   "last_checked": "2026-12-24"
   },
   {
    "slug": "xrpl-to-api-and-mcp",
@@ -13080,7 +13145,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/kalshi-mcp-server-community/#safety",
-   "last_checked": "2026-12-18"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "polymarket-us-api",
@@ -13280,7 +13345,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/polymarket-agents/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "deskbot-for-kalshi",
@@ -13485,7 +13550,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/guardrails-ai/#safety",
-   "last_checked": "2026-12-18"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "invariant-guardrails",
@@ -13550,7 +13615,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/invariant-guardrails/#safety",
-   "last_checked": "2026-12-18"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "nemo-guardrails",
@@ -13615,7 +13680,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/nemo-guardrails/#safety",
-   "last_checked": "2026-12-18"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "policygate-capital",
@@ -13680,7 +13745,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/policygate-capital/#safety",
-   "last_checked": "2026-12-18"
+   "last_checked": "2026-12-28"
   },
   {
    "slug": "agent-market-arena-ama",
