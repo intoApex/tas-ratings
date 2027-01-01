@@ -5,8 +5,8 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "TradingAgentStack (tradingagentstack.com)",
-  "generated": "2026-12-30",
-  "count": 222,
+  "generated": "2027-01-01",
+  "count": 223,
   "safety_formula": "https://tradingagentstack.com/safety-score/",
   "safety_model": "One Safety score since 2026-11-01 (the Agent Risk Score v2 is merged in; risk_v2 is a deprecated alias equal to it)",
   "safety_inputs": [
@@ -384,7 +384,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/coinbase-agentic-wallet/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2027-01-01"
   },
   {
    "slug": "stripe-issuing-for-agents",
@@ -1946,7 +1946,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/binance-agentic-wallet/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2027-01-01"
   },
   {
    "slug": "mangrove",
@@ -6112,7 +6112,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/ccxt-mcp-server/#safety",
-   "last_checked": "2026-12-30"
+   "last_checked": "2027-01-01"
   },
   {
    "slug": "longbridge-mcp",
@@ -6177,7 +6177,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/longbridge-mcp/#safety",
-   "last_checked": "2026-12-30"
+   "last_checked": "2027-01-01"
   },
   {
    "slug": "axi-mcp-mt5",
@@ -6506,7 +6506,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/alpaca-mcp-server/#safety",
-   "last_checked": "2026-12-30"
+   "last_checked": "2027-01-01"
   },
   {
    "slug": "aries-mcp-server",
@@ -6636,7 +6636,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/tastytrade-mcp-server/#safety",
-   "last_checked": "2026-12-30"
+   "last_checked": "2027-01-01"
   },
   {
    "slug": "ninjatrader-mcp",
@@ -6834,7 +6834,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/public-local-mcp-server/#safety",
-   "last_checked": "2026-12-30"
+   "last_checked": "2027-01-01"
   },
   {
    "slug": "tradier-mcp-server",
@@ -10984,6 +10984,71 @@
    "last_checked": "2026-12-09"
   },
   {
+   "slug": "selltape",
+   "name": "SellTape",
+   "category": "data_mcp",
+   "category_label": "Market data MCP servers",
+   "safety_score_pct": 90,
+   "points": 90,
+   "max": 100,
+   "partial": false,
+   "missing_inputs": [],
+   "inputs": {
+    "unattended": {
+     "label": "Human approval",
+     "points": 25,
+     "max": 25,
+     "note": "Cannot place real-money orders (listing: data only)",
+     "source": null
+    },
+    "approval": {
+     "label": "Guardrails outside the agent",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "paper": {
+     "label": "Test before real money",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "withdraw": {
+     "label": "Sending funds out",
+     "points": 15,
+     "max": 15,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "keys": {
+     "label": "Who holds the keys",
+     "points": 10,
+     "max": 10,
+     "note": "Not applicable: no real-money orders",
+     "source": null
+    },
+    "open": {
+     "label": "Open source or audited",
+     "points": 0,
+     "max": 10,
+     "note": "No public source code in our listing",
+     "source": null
+    },
+    "record": {
+     "label": "Incident record (last 12 months)",
+     "points": 10,
+     "max": 10,
+     "note": "No incident naming this tool in our incident tracker in the last 12 months",
+     "source": null
+    }
+   },
+   "incidents": [],
+   "page": "https://tradingagentstack.com/tool/selltape/#safety",
+   "last_checked": "2027-01-01"
+  },
+  {
    "slug": "sleuthxbt",
    "name": "SleuthXBT",
    "category": "data_mcp",
@@ -11439,8 +11504,8 @@
    "last_checked": "2026-12-25"
   },
   {
-   "slug": "lanova",
-   "name": "Lanova",
+   "slug": "lanovacrypto",
+   "name": "LanovaCrypto",
    "category": "defi_agent",
    "category_label": "On-chain & DeFi trading agents",
    "safety_score_pct": 90,
@@ -11500,8 +11565,8 @@
     }
    },
    "incidents": [],
-   "page": "https://tradingagentstack.com/tool/lanova/#safety",
-   "last_checked": "2026-12-31"
+   "page": "https://tradingagentstack.com/tool/lanovacrypto/#safety",
+   "last_checked": "2027-01-01"
   },
   {
    "slug": "bitpont-bot",

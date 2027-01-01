@@ -5,7 +5,7 @@
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0/",
   "attribution": "TradingAgentStack (tradingagentstack.com)",
-  "generated": "2026-12-30",
+  "generated": "2027-01-01",
   "count": 62,
   "safety_formula": "https://tradingagentstack.com/safety-score/",
   "safety_model": "One Safety score since 2026-11-01 (the Agent Risk Score v2 is merged in; risk_v2 is a deprecated alias equal to it)",
@@ -350,7 +350,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/coinbase-agentic-wallet/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2027-01-01"
   },
   {
    "slug": "stripe-issuing-for-agents",
@@ -1106,7 +1106,7 @@
    },
    "incidents": [],
    "page": "https://tradingagentstack.com/tool/binance-agentic-wallet/#safety",
-   "last_checked": "2026-12-07"
+   "last_checked": "2027-01-01"
   },
   {
    "slug": "mangrove",
@@ -2939,8 +2939,8 @@
    "last_checked": "2026-12-07"
   },
   {
-   "slug": "lanova",
-   "name": "Lanova",
+   "slug": "lanovacrypto",
+   "name": "LanovaCrypto",
    "category": "defi_agent",
    "category_label": "On-chain & DeFi trading agents",
    "agent_risk_score_pct": 90,
@@ -2959,7 +2959,7 @@
      "points": 15,
      "max": 15,
      "note": "Approval/confirmation step documented",
-     "source": "https://lanovacrypto.com/terms/"
+     "source": "https://lanovacrypto.com/developers/"
     },
     "approval": {
      "points": 25,
@@ -2983,7 +2983,7 @@
      "points": 0,
      "max": 10,
      "note": "No public source code in our listing",
-     "source": "https://lanovacrypto.com/terms/"
+     "source": "https://lanovacrypto.com/developers/"
     },
     "record": {
      "points": 10,
@@ -2993,8 +2993,8 @@
     }
    },
    "incidents": [],
-   "page": "https://tradingagentstack.com/tool/lanova/#safety",
-   "last_checked": "2026-12-31"
+   "page": "https://tradingagentstack.com/tool/lanovacrypto/#safety",
+   "last_checked": "2027-01-01"
   },
   {
    "slug": "bitpont-bot",

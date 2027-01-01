@@ -2,10 +2,10 @@
 
 Open data from [TradingAgentStack](https://tradingagentstack.com). One question drives every score: **if a tool, or an AI agent using it, is wrong, hacked or prompt-injected, how much money can it lose?**
 
-- **222 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
+- **223 Safety scores**, one for every tool in the directory: agent wallets, exchanges for bots, on-chain and DeFi agents, agent payment rails, AI trading agents, broker MCP servers, bots and more, with sources and last-checked dates
 - **29 incidents** from official disclosures
 
-Generated 2026-12-30 from the live site. Updated automatically on every site release; do not edit by hand.
+Generated 2027-01-01 from the live site. Updated automatically on every site release; do not edit by hand.
 
 ## Files
 
@@ -258,6 +258,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 | [Pyth Pro MCP Server](https://tradingagentstack.com/tool/pyth-pro-mcp-server/#safety) | 90% | none |
 | [Redstone MCP](https://tradingagentstack.com/tool/redstone-mcp/#safety) | 90% | none |
 | [Reslyce Flow MCP](https://tradingagentstack.com/tool/reslyce-flow-mcp/#safety) | 90% | none |
+| [SellTape](https://tradingagentstack.com/tool/selltape/#safety) | 90% | none |
 | [SleuthXBT](https://tradingagentstack.com/tool/sleuthxbt/#safety) | 90% | none |
 | [Stock Analysis by ValuEdge](https://tradingagentstack.com/tool/stock-analysis-by-valuedge/#safety) | 90% | none |
 | [TickerLayer](https://tradingagentstack.com/tool/tickerlayer/#safety) | 90% | none |
@@ -270,7 +271,7 @@ Seven inputs, 100 points: human approval (25), guardrails outside the agent (15)
 
 | Tool | Safety score | Missing inputs |
 |---|---|---|
-| [Lanova](https://tradingagentstack.com/tool/lanova/#safety) | 90% | none |
+| [LanovaCrypto](https://tradingagentstack.com/tool/lanovacrypto/#safety) | 90% | none |
 | [Bitpont Bot](https://tradingagentstack.com/tool/bitpont-bot/#safety) | 85% | none |
 | [Hashlock Markets](https://tradingagentstack.com/tool/hashlock-markets/#safety) | 85% | none |
 | [Craic Hub Exchange](https://tradingagentstack.com/tool/craic-hub-exchange/#safety) | 80% | none |
